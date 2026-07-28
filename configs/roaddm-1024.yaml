@@ -1,0 +1,10 @@
+name: RoadDM-1024
+resolution: 1024
+diffusion:
+  family: SDXL 1.0 Base
+  model_id: stabilityai/stable-diffusion-xl-base-1.0
+  sampling_steps: 60
+prompt:
+  content_word_budget: 15
+  style: highway photo
+decoder_config: configs/decoder.yaml

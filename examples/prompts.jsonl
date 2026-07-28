@@ -1,0 +1,7 @@
+{"category": "pavement_pothole", "resolution": 512, "request": "a shallow alligator-cracked pavement pothole on the asphalt road surface"}
+{"category": "pavement_crack", "resolution": 768, "request": "a long longitudinal crack parallel to the road direction"}
+{"category": "stones", "resolution": 1024, "request": "multiple small stones and gravel scattered across the driving area"}
+{"category": "traffic_cones", "resolution": 768, "request": "three dilapidated traffic cones blocking part of the lane"}
+{"category": "traffic_accident", "resolution": 1024, "request": "vehicles involved in a rear-end collision on the highway"}
+{"category": "thrown_objects", "resolution": 512, "request": "a broken construction helmet lying in the driving lane"}
+{"category": "fog", "resolution": 768, "request": "dense fog with visibility decreasing rapidly over distance"}

@@ -1,0 +1,4 @@
+decoder:
+  use_dfpq: false
+  use_hrca: false
+  note: "Neither module; hold feature bundles fixed."

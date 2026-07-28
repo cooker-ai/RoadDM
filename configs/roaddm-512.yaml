@@ -1,0 +1,10 @@
+name: RoadDM-512
+resolution: 512
+diffusion:
+  family: Stable Diffusion 2.1
+  model_id: stabilityai/stable-diffusion-2-1
+  sampling_steps: 60
+prompt:
+  content_word_budget: 15
+  style: highway photo
+decoder_config: configs/decoder.yaml

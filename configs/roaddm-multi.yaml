@@ -1,0 +1,17 @@
+name: RoadDM-512+768+1024
+resolutions: [512, 768, 1024]
+router:
+  512: Stable Diffusion 2.1
+  768: Stable Diffusion 2.1
+  1024: SDXL 1.0 Base
+sampling_steps: 60
+content_word_budget: 15
+categories:
+  - pavement_pothole
+  - pavement_crack
+  - stones
+  - traffic_cones
+  - traffic_accident
+  - thrown_objects
+  - fog
+decoder_config: configs/decoder.yaml

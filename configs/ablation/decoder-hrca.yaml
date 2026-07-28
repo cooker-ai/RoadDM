@@ -1,0 +1,4 @@
+decoder:
+  use_dfpq: false
+  use_hrca: true
+  note: "HRCA-only controlled decoder variant."
