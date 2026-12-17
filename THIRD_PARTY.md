@@ -8,7 +8,7 @@ repository and keep the licenses and terms of use of their providers.
 | Dataset | Used for | How to obtain |
 |---|---|---|
 | RAOD (Xu et al., IEEE Access, 2024) | thrown objects: frames and human bounding boxes | from the dataset authors; `r1/data_v3/thrown/` lists the frames used |
-| TUMTraf-Accid3nD (Zimmer et al., ICCV, 2025) | pedestrians: frames and pedestrian polygons | from the dataset authors; `r1/rdm/rangezip.py` transfers only the frames listed in `r1/data_v3/pedestrian/` |
+| TUMTraf-Accid3nD (Zimmer et al., ICCV Workshops, 2025) | pedestrians: frames and pedestrian polygons | from the dataset authors; `r1/rdm/rangezip.py` transfers only the frames listed in `r1/data_v3/pedestrian/` |
 
 Only frame identifiers, selection rules, split manifests, and results computed on the frames are released.
 

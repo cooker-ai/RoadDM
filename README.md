@@ -24,7 +24,7 @@ All quantitative results use public datasets recorded by highway surveillance ca
 * **Thrown objects** - RAOD (Xu et al., IEEE Access 2024): frames from the cameras of an intelligent transportation
   system. The public release provides human bounding boxes; masks are obtained with box-prompted SAM ViT-H by
   `r1/rdm/prep_v3.py`.
-* **Pedestrians** - TUMTraf-Accid3nD (Zimmer et al., ICCV 2025): cameras on two gantry bridges of the A9 motorway.
+* **Pedestrians** - TUMTraf-Accid3nD (Zimmer et al., ICCV Workshops 2025): cameras on two gantry bridges of the A9 motorway.
 
 No frame of either dataset is redistributed in this repository; download the data from the providers under their
 licenses. The frame
