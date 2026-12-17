@@ -1,12 +1,13 @@
 """Result figures of the R1 revision, drawn only from the results branch and the aggregated facts.
 
 usage: python tools/make_figures.py RESULTS_DIR AGG_DIR OUT_DIR
-fig4.pdf  predictions of every label branch on held-out real test images (scores in the decoder table);
+fig6.pdf  predictions of every label branch on held-out real test images (Figure 6 of the revised manuscript;
+          scores in Table 9);
           the first saved held-out test image of each category.
-fig6.pdf  first two generated image-mask pairs of each category at each routed resolution.
-fig5.pdf  (a) KID and (b) downstream IoU of both backbone families across resolutions, (c) prompt conditions,
+figS_pairs.pdf  first two generated image-mask pairs of each category at each routed resolution.
+figS_settings.pdf  (a) KID and (b) downstream IoU of both backbone families across resolutions, (c) prompt conditions,
           (d) sampling steps.
-fig7.pdf  domain adapter: the same prompts and seeds with the frozen backbones and with the adapters, and real frames.
+figS_adapter.pdf  domain adapter: the same prompts and seeds with the frozen backbones and with the adapters, and real frames.
 Images are never selected by hand: the first saved items of each set are shown.
 """
 from __future__ import annotations
@@ -63,7 +64,7 @@ def fig4(res: Path, F: dict, out: Path):
         for j, (key, name) in enumerate(cols):
             ax = axes[r, j]
             if sid is None:
-                empty_tile(ax, f"fig4:{c}:{key}")
+                empty_tile(ax, f"fig6:{c}:{key}")
             else:
                 img = Image.open(q / f"{sid}_img.jpg")
                 if key == "img":
@@ -75,13 +76,13 @@ def fig4(res: Path, F: dict, out: Path):
                     if mp.exists():
                         ax.imshow(overlay(img, Image.open(mp)))
                     else:
-                        empty_tile(ax, f"fig4:{c}:{key}")
+                        empty_tile(ax, f"fig6:{c}:{key}")
             if r == 0:
                 ax.set_title(name, fontsize=6.5, pad=2)
             if j == 0:
                 ax.set_ylabel(CAT[c], fontsize=7)
-    fig.savefig(out / "fig4.pdf", bbox_inches="tight", pad_inches=0.02)
-    fig.savefig(out / "fig4.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
+    fig.savefig(out / "fig6.pdf", bbox_inches="tight", pad_inches=0.02)
+    fig.savefig(out / "fig6.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
@@ -139,14 +140,14 @@ def fig5(res: Path, out: Path):
                     mp = q / "road_full_s0" / f"{i}_mask.png"
                     ax.imshow(overlay(img, Image.open(mp)) if mp.exists() else img)
                 else:
-                    empty_tile(ax, f"fig6:{c}:{bb}_{rs}:{t}")
+                    empty_tile(ax, f"figS_pairs:{c}:{bb}_{rs}:{t}")
                 if r == 0 and t == 0:
                     ax.set_title(f"${rs}^2$ ({'SD 2.1-base' if bb == 'sd21b' else 'SD 2.1' if bb == 'sd21v' else 'SDXL 1.0'})", fontsize=7,
                                  loc="left", pad=2)
                 if k == 0 and t == 0:
                     ax.set_ylabel(CAT[c], fontsize=7)
-    fig.savefig(out / "fig6.pdf", bbox_inches="tight", pad_inches=0.02, dpi=300)
-    fig.savefig(out / "fig6.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
+    fig.savefig(out / "figS_pairs.pdf", bbox_inches="tight", pad_inches=0.02, dpi=300)
+    fig.savefig(out / "figS_pairs.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
@@ -172,7 +173,7 @@ def fig7(res: Path, out: Path):
                     if t < len(ids) and (q / f"{ids[t]}_img.jpg").exists():
                         ax.imshow(Image.open(q / f"{ids[t]}_img.jpg"))
                     else:
-                        empty_tile(ax, f"fig7:{c}:{tag}:{bb}_{rs}:{t}")
+                        empty_tile(ax, f"figS_adapter:{c}:{tag}:{bb}_{rs}:{t}")
                     if r == 0 and t == 0:
                         ax.set_title(f"${rs}^2$ ({'SD 2.1-base' if bb == 'sd21b' else 'SD 2.1' if bb == 'sd21v' else 'SDXL 1.0'})",
                                      fontsize=7, loc="left", pad=2)
@@ -186,8 +187,8 @@ def fig7(res: Path, out: Path):
                 ax.imshow(Image.open(real / f"{rids[vi]}_img.jpg"))
             if r == 0:
                 ax.set_title("Real test frame", fontsize=7, pad=2)
-    fig.savefig(out / "fig7.pdf", bbox_inches="tight", pad_inches=0.02, dpi=300)
-    fig.savefig(out / "fig7.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
+    fig.savefig(out / "figS_adapter.pdf", bbox_inches="tight", pad_inches=0.02, dpi=300)
+    fig.savefig(out / "figS_adapter.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
@@ -236,8 +237,8 @@ def fig6(F: dict, out: Path):
     ax.set_ylabel("KID $\\times$1000 (thrown objects)")
     ax.grid(lw=0.3, alpha=0.5)
     panel(ax, "d")
-    fig.savefig(out / "fig5.pdf", bbox_inches="tight", pad_inches=0.02)
-    fig.savefig(out / "fig5.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
+    fig.savefig(out / "figS_settings.pdf", bbox_inches="tight", pad_inches=0.02)
+    fig.savefig(out / "figS_settings.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 

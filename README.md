@@ -3,18 +3,32 @@
 Code, prompts, and per-run results of the manuscript *RoadDM: Multi-resolution Highway Anomaly Synthesis with
 Text-Guided Diffusion and Mask Decoding* (Pattern Recognition, manuscript PR-D-26-13777, first revision).
 
-RoadDM synthesizes highway surveillance images at 512², 768², and 1024² together with pixel masks of the anomaly.
-A resolution-aware router selects the diffusion branch pre-trained at the requested scale (Stable Diffusion 2.1-base,
-Stable Diffusion 2.1, SDXL 1.0), a low-rank domain adapter fitted on the labeled frames adapts each branch to the
-target cameras, RoadPrompt turns brief requests into standardized scene descriptions with retrieved domain knowledge,
-and the Road-Decoder predicts masks from frozen diffusion features with dynamic focus-aware positional queries (DFPQ)
-and high-resolution cross-attention (HRCA).
+RoadDM synthesizes highway anomaly images at 512², 768², and 1024² together with pixel masks of the anomaly.
+A resolution-aware router selects the diffusion branch for the requested scale (Stable Diffusion 2.1 for 512² and 768²,
+SDXL 1.0 for 1024²), the ChatGPT5-Road prompt pipeline turns brief requests into standardized scene descriptions with
+retrieved domain knowledge, and the Road-Decoder predicts masks from frozen diffusion features with dynamic focus-aware
+positional queries (DFPQ) and high-resolution cross-attention (HRCA).
+
+This repository releases the controlled evaluation of the revised manuscript (Section 5.6: Tables 9-12 and Figure 6),
+which repeats the main comparisons on public highway-surveillance recordings with reference masks and three seeds.
+In this release, the ChatGPT5-Road pipeline is implemented in `r1/rdm/prompts.py` (named RoadPrompt in the code) and
+is executed with the open-weight Qwen2.5-7B-Instruct so that every prompt can be regenerated, and the utility
+experiments sample the routed backbones with a low-rank adapter fitted on the labeled frames (`r1/rdm/adapt.py`).
+
+| Revised manuscript | Produced by |
+|---|---|
+| Table 9 (mask quality, DFPQ/HRCA ablation, label branches) | `r1/aggregated/tables/tab_masks.tex` |
+| Table 10 (backbone, resolution, routing; time and memory) | `r1/aggregated/tables/tab_e2.tex` (costs: `tab_cost.tex`) |
+| Table 11 (components of ChatGPT5-Road) | `r1/aggregated/tables/tab_e3.tex` |
+| Table 12 (downstream utility) | `r1/aggregated/tables/tab_e0.tex` |
+| Figure 6 (masks of the label branches on real test frames) | `r1/tools/make_figures.py` -> `fig6.pdf` |
+| Every number quoted in Section 5.6 | `r1/aggregated/facts.json` |
 
 ## Contents
 
 | Folder | Content |
 |---|---|
-| [`r1/`](r1/) | The code, prompts, knowledge base, job plan, split manifests, per-run results and logs, and the scripts that produce every table and result figure of the revised manuscript. Start with [`r1/README.md`](r1/README.md). |
+| [`r1/`](r1/) | The code, prompts, knowledge base, job plan, split manifests, per-run results and logs, and the scripts that produce Tables 9-12 and Figure 6 of the revised manuscript. Start with [`r1/README.md`](r1/README.md). |
 | [`archive/2026-07-reference/`](archive/2026-07-reference/) | An earlier reference implementation written from the first manuscript. It is superseded by `r1/` and kept only for the record; no result of the revised manuscript uses it. |
 
 ## Data
