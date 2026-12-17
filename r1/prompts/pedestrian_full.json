@@ -1,0 +1,611 @@
+{
+ "category": "pedestrian",
+ "condition": "full",
+ "llm": "Qwen2.5-7B-Instruct Q4_K_M (llama.cpp)",
+ "n": 40,
+ "mean_content_words": 26.775,
+ "prompts": [
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daylight clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daytime, clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, sharp, pedestrian on the highway, daylight conditions, clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daytime clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the center lane converging towards the horizon, highly detailed, pedestrian on the highway, daytime clear weather, bright sunlight, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, small and upright near the bottom of the image, highly detailed, pedestrian on the highway, daytime, clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian walking across the lanes, appearing small and upright in the distance, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, appearing small and upright in the distance, highly detailed, pedestrian on the highway, daytime, clear weather, bright sunlight, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, highly detailed, pedestrian on the highway, bright daylight, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, sharp, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, next to a stopped vehicle, highly detailed, pedestrian on the highway, daytime clear weather, high-angle surveillance view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, near a stopped vehicle, highly detailed, pedestrian on the highway, daytime, clear weather, bright lighting, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small next to a stopped vehicle on the hard shoulder, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing upright and small in the lane, highly detailed, pedestrian on the highway, daytime surveillance footage with natural lighting, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in the lane, highly detailed, pedestrian on the highway, clear daylight, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, highly detailed, pedestrian on the highway, clear daytime lighting, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in the lane appear small near the top of the image, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a driver in a helmet standing next to a stopped car, with, sharp, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, highly detailed, pedestrian on the highway, daytime overcast, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car with lane markings converging, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a driver in a safety vest standing next to a stopped car, highly detailed, pedestrian on the highway, daytime clear weather, high-angle surveillance camera view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, highly detailed, pedestrian on the highway, daylight, clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing in the lane, near a crashed vehicle, with cars in the background, highly detailed, pedestrian on the highway, daytime, clear weather, sharp lighting, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing in the center lane, near a disabled vehicle, sharp, pedestrian on the highway, daytime, clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing in the lane, near a wrecked vehicle, with, highly detailed, pedestrian on the highway, clear daytime lighting, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright in the right lane, near a wrecked vehicle, highly detailed, pedestrian on the highway, daytime, overcast conditions, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing in the lane, near a damaged vehicle, with, highly detailed, pedestrian on the highway, daytime surveillance footage with clear lighting, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, sharp, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, sharp, pedestrian on the highway, daytime sunny conditions, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, sharp, pedestrian on the highway, daytime, clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, visible near the bottom of the image forming a converging lane, sharp, pedestrian on the highway, daytime, clear weather, high-angle surveillance view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, highly detailed, pedestrian on the highway, clear daytime lighting, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, firefighter standing in a lane, near a stopped vehicle, highly detailed, pedestrian on the highway, daytime, clear weather, bright sunlight, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, firefighter standing in a lane, highly detailed, pedestrian on the highway, daytime clear weather, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in a lane, partially blocking traffic, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in the lane, near a stopped vehicle, highly detailed, pedestrian on the highway, daytime, clear weather, natural lighting, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, firefighter standing in a lane, dressed in reflective clothing and helmet, partially visible as a small figure, highly detailed, pedestrian on the highway, daytime, clear weather, bright sunlight, cars in the distance"
+ ],
+ "provenance": [
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1187964042,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A person walking in the lane, cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daylight clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daylight clear weather, cars in the distance",
+   "content_words": 22
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2484241455,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A person walking in the lane, cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daytime, clear weather, cars in the distance",
+   "content_words": 22
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 220463032,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A person walking in the lane, cars in the distance\nRESOLUTION: sharp\nCATEGORY: pedestrian on the highway\nSTYLE: daylight conditions, clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, sharp, pedestrian on the highway, daylight conditions, clear weather, cars in the distance",
+   "content_words": 22
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2384413847,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A person walking in the lane, cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daytime clear weather, cars in the distance",
+   "content_words": 22
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3116420450,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A person walking in the center lane, cars in the distance converging towards the horizon\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime clear weather, bright sunlight",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the center lane converging towards the horizon, highly detailed, pedestrian on the highway, daytime clear weather, bright sunlight, cars in the distance",
+   "content_words": 28
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, cars in the distance",
+   "cond": "full",
+   "seed": 2840717863,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A pedestrian crossing the lanes, cars in the distance\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, high-angle view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+   "content_words": 25
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, cars in the distance",
+   "cond": "full",
+   "seed": 2949407743,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A pedestrian crossing the lanes, small and upright near the bottom of the image\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, small and upright near the bottom of the image, highly detailed, pedestrian on the highway, daytime, clear weather, cars in the distance",
+   "content_words": 27
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, cars in the distance",
+   "cond": "full",
+   "seed": 678933331,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A pedestrian walking across the lanes, appearing small and upright in the distance\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, high-angle surveillance camera view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian walking across the lanes, appearing small and upright in the distance, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+   "content_words": 32
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, cars in the distance",
+   "cond": "full",
+   "seed": 3472200427,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A pedestrian crossing the lanes, appearing small and upright in the distance\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, bright sunlight",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, appearing small and upright in the distance, highly detailed, pedestrian on the highway, daytime, clear weather, bright sunlight, cars in the distance",
+   "content_words": 28
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, cars in the distance",
+   "cond": "full",
+   "seed": 1495271396,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A pedestrian crossing the lanes, cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: bright daylight",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, highly detailed, pedestrian on the highway, bright daylight, cars in the distance",
+   "content_words": 21
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing on the hard shoulder, cars in the distance",
+   "cond": "full",
+   "seed": 2049078368,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person standing upright and small on the hard shoulder, cars in the distance\nRESOLUTION: sharp\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather, high-angle view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, sharp, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+   "content_words": 27
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing on the hard shoulder, cars in the distance",
+   "cond": "full",
+   "seed": 1676349523,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person standing upright and small on the hard shoulder, next to a stopped vehicle\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime clear weather, high-angle surveillance view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, next to a stopped vehicle, highly detailed, pedestrian on the highway, daytime clear weather, high-angle surveillance view, cars in the distance",
+   "content_words": 32
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing on the hard shoulder, cars in the distance",
+   "cond": "full",
+   "seed": 186487069,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person standing upright and small on the hard shoulder, near a stopped vehicle\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, bright lighting",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, near a stopped vehicle, highly detailed, pedestrian on the highway, daytime, clear weather, bright lighting, cars in the distance",
+   "content_words": 30
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing on the hard shoulder, cars in the distance",
+   "cond": "full",
+   "seed": 876793241,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person standing upright and small on the hard shoulder, cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather, high-angle view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+   "content_words": 28
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing on the hard shoulder, cars in the distance",
+   "cond": "full",
+   "seed": 238895257,
+   "tries": 2,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person standing upright and small next to a stopped vehicle on the hard shoulder\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, high-angle surveillance camera view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small next to a stopped vehicle on the hard shoulder, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+   "content_words": 33
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2590909404,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A road worker in a high-visibility vest standing upright and small in the lane\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime surveillance footage with natural lighting",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing upright and small in the lane, highly detailed, pedestrian on the highway, daytime surveillance footage with natural lighting, cars in the distance",
+   "content_words": 30
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1389004171,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A road worker in a high-visibility vest standing in the lane, cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: clear daylight",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in the lane, highly detailed, pedestrian on the highway, clear daylight, cars in the distance",
+   "content_words": 25
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3306977496,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A road worker in a high-visibility vest standing in a lane\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: clear daytime lighting",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, highly detailed, pedestrian on the highway, clear daytime lighting, cars in the distance",
+   "content_words": 26
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1779132727,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A road worker in a high-visibility vest standing in the lane, cars in the distance appear small near the top of the image\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather, high-angle view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in the lane appear small near the top of the image, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+   "content_words": 34
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2520164396,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A road worker in a high-visibility vest standing in a lane\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, high-angle view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a road worker in a high-visibility vest standing in a lane, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+   "content_words": 29
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, cars in the distance",
+   "cond": "full",
+   "seed": 3889055011,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A driver in a helmet standing next to a stopped car, with cars in the distance\nRESOLUTION: sharp\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather, high-angle view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver in a helmet standing next to a stopped car, with, sharp, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+   "content_words": 27
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, cars in the distance",
+   "cond": "full",
+   "seed": 2981761524,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A driver standing next to a stopped car\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime overcast",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, highly detailed, pedestrian on the highway, daytime overcast, cars in the distance",
+   "content_words": 23
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, cars in the distance",
+   "cond": "full",
+   "seed": 3912777758,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A driver standing next to a stopped car, cars in the distance with lane markings converging\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather, high-angle surveillance camera view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car with lane markings converging, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+   "content_words": 32
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, cars in the distance",
+   "cond": "full",
+   "seed": 3855775557,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A driver in a safety vest standing next to a stopped car\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime clear weather, high-angle surveillance camera view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver in a safety vest standing next to a stopped car, highly detailed, pedestrian on the highway, daytime clear weather, high-angle surveillance camera view, cars in the distance",
+   "content_words": 31
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, cars in the distance",
+   "cond": "full",
+   "seed": 2295903409,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "ANOMALY: A driver standing next to a stopped car\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daylight, clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a driver standing next to a stopped car, highly detailed, pedestrian on the highway, daylight, clear weather, cars in the distance",
+   "content_words": 24
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, people standing in a lane after a crash, cars in the distance",
+   "cond": "full",
+   "seed": 3676616277,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: A person standing in the lane, near a crashed vehicle, with cars in the background\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather, sharp lighting",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing in the lane, near a crashed vehicle, with cars in the background, highly detailed, pedestrian on the highway, daytime, clear weather, sharp lighting, cars in the distance",
+   "content_words": 29
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, people standing in a lane after a crash, cars in the distance",
+   "cond": "full",
+   "seed": 3019827859,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: A person standing in the center lane, near a disabled vehicle\nRESOLUTION: sharp\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing in the center lane, near a disabled vehicle, sharp, pedestrian on the highway, daytime, clear weather, cars in the distance",
+   "content_words": 25
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, people standing in a lane after a crash, cars in the distance",
+   "cond": "full",
+   "seed": 2905914954,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: A person standing in the lane, near a wrecked vehicle, with cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: clear daytime lighting",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing in the lane, near a wrecked vehicle, with, highly detailed, pedestrian on the highway, clear daytime lighting, cars in the distance",
+   "content_words": 25
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, people standing in a lane after a crash, cars in the distance",
+   "cond": "full",
+   "seed": 3330836177,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: A person standing upright in the right lane, near a wrecked vehicle\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, overcast conditions",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright in the right lane, near a wrecked vehicle, highly detailed, pedestrian on the highway, daytime, overcast conditions, cars in the distance",
+   "content_words": 27
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, people standing in a lane after a crash, cars in the distance",
+   "cond": "full",
+   "seed": 3218923439,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: A person standing in the lane, near a damaged vehicle, with cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: daytime surveillance footage with clear lighting",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing in the lane, near a damaged vehicle, with, highly detailed, pedestrian on the highway, daytime surveillance footage with clear lighting, cars in the distance",
+   "content_words": 27
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, cars in the distance",
+   "cond": "full",
+   "seed": 2971831057,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person walking along the guardrail, cars in the distance\nRESOLUTION: Sharp\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, high-angle view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, sharp, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+   "content_words": 24
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, cars in the distance",
+   "cond": "full",
+   "seed": 1570137236,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person walking along the guardrail, cars in the distance\nRESOLUTION: sharp\nCATEGORY: pedestrian on the highway\nSTYLE: daytime sunny conditions",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, sharp, pedestrian on the highway, daytime sunny conditions, cars in the distance",
+   "content_words": 21
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, cars in the distance",
+   "cond": "full",
+   "seed": 1518512624,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person walking along the guardrail, cars in the distance\nRESOLUTION: sharp\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, sharp, pedestrian on the highway, daytime, clear weather, cars in the distance",
+   "content_words": 21
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, cars in the distance",
+   "cond": "full",
+   "seed": 1496876014,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person walking along the guardrail, visible near the bottom of the image, cars in the distance forming a converging lane.\nRESOLUTION: sharp\nCATEGORY: pedestrian on the highway\nSTYLE: daytime, clear weather, high-angle surveillance view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, visible near the bottom of the image forming a converging lane, sharp, pedestrian on the highway, daytime, clear weather, high-angle surveillance view, cars in the distance",
+   "content_words": 32
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, cars in the distance",
+   "cond": "full",
+   "seed": 917820328,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "ANOMALY: A person walking along the guardrail, cars in the distance\nRESOLUTION: highly detailed\nCATEGORY: pedestrian on the highway\nSTYLE: clear daytime lighting",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking along the guardrail, highly detailed, pedestrian on the highway, clear daytime lighting, cars in the distance",
+   "content_words": 22
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2039737885,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: Firefighter standing in a lane, near a stopped vehicle\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, bright sunlight",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, firefighter standing in a lane, near a stopped vehicle, highly detailed, pedestrian on the highway, daytime, clear weather, bright sunlight, cars in the distance",
+   "content_words": 27
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3285523780,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: Firefighter standing in a lane\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime clear weather",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, firefighter standing in a lane, highly detailed, pedestrian on the highway, daytime clear weather, cars in the distance",
+   "content_words": 22
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2374674135,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: A firefighter standing in a lane, partially blocking traffic\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, high-angle surveillance camera view",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in a lane, partially blocking traffic, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+   "content_words": 30
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3401660617,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: A firefighter standing in the lane, near a stopped vehicle\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, natural lighting",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in the lane, near a stopped vehicle, highly detailed, pedestrian on the highway, daytime, clear weather, natural lighting, cars in the distance",
+   "content_words": 27
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a firefighter standing in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 602984059,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving."
+   ],
+   "raw": "ANOMALY: Firefighter standing in a lane, dressed in reflective clothing and helmet, partially visible as a small figure\nRESOLUTION: Highly detailed\nCATEGORY: Pedestrian on the highway\nSTYLE: Daytime, clear weather, bright sunlight",
+   "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, firefighter standing in a lane, dressed in reflective clothing and helmet, partially visible as a small figure, highly detailed, pedestrian on the highway, daytime, clear weather, bright sunlight, cars in the distance",
+   "content_words": 32
+  }
+ ]
+}

@@ -1,0 +1,651 @@
+{
+ "category": "thrown",
+ "condition": "full",
+ "llm": "Qwen2.5-7B-Instruct Q4_K_M (llama.cpp)",
+ "n": 40,
+ "mean_content_words": 13.825,
+ "prompts": [
+  "sharp highway traffic camera image, high-angle view: cardboard box in lane, cars in distance, thrown object",
+  "Sharp highway traffic camera image shows cardboard box in lane near cars in distance.",
+  "Highly detailed highway traffic camera image shows a small cardboard box on the lane near cars in the distance.",
+  "Sharp highway traffic camera image, high-angle view: a small cardboard box on the lane, cars in the distance.",
+  "Sharp highway traffic camera image, high-angle view, small cardboard box on lane, cars in the distance, thrown object category",
+  "Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+  "Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+  "Sharp highway traffic camera image, car tyre on lane surface, high-angle view along multi-lane expressway, cars in the distance",
+  "Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+  "Sharp highway traffic camera image, high-angle view, car tyre on lane, thrown object",
+  "Sharp highway traffic camera image, high-angle view, small plastic bag on lane, cars in distance, thrown object category",
+  "Sharp highway traffic camera image, high-angle view, small plastic bag on lane, cars in distance",
+  "Sharp highway traffic camera image, high-angle view, plastic bag in lane, cars in distance, thrown object category",
+  "highly detailed plastic bag on lane, seen by highway traffic camera high-angle view",
+  "sharp highway traffic camera image, high-angle view, small plastic bag in lane, cars in distance",
+  "Highly detailed highway traffic camera image shows scattered cargo covering lane marking from a high-angle view.",
+  "sharp highway traffic camera image, high-angle view, scattered cargo in lane, cars in the distance",
+  "sharp highway traffic camera image shows scattered cargo in a lane, high-angle view along multi-lane expressway.",
+  "sharp highway traffic camera image shows scattered cargo covering lane markings from a high-angle view along the lanes.",
+  "Sharp highway traffic camera image shows scattered cargo covering lane markings from a high-angle view.",
+  "sharp highway traffic camera image, piece of car bumper on lane, high-angle view along the lanes, thrown object",
+  "sharp highway traffic camera image, high-angle view along lanes, piece of car bumper on lane, cars in the distance",
+  "A piece of car bumper lies on the lane, viewed by a highway traffic camera, highly detailed.",
+  "sharp highway traffic camera image, high-angle view along lanes, piece of car bumper on lane, sharp",
+  "Sharp highway traffic camera image, high-angle view, car bumper piece on lane, thrown object",
+  "sharp highway traffic camera image, high-angle view along lanes, a barrel in a lane, cars in the distance",
+  "Sharp highway traffic camera image, high-angle view, barrel in lane, cars in distance, thrown object category",
+  "Sharp highway traffic camera image, high-angle view: a barrel in a lane, cars in the distance, thrown object category",
+  "Sharp highway traffic camera view, barrel in lane, cars in distance, thrown object anomaly",
+  "Highly detailed barrel in lane, seen by highway traffic camera high-angle view.",
+  "sharp highway traffic camera image shows fallen wooden boards in a lane from a high-angle view along the multi-lane expressway.",
+  "sharp highway traffic camera image, wooden boards fallen in a lane, high-angle view along multi-lane expressway",
+  "sharp highway traffic camera image shows wooden boards fallen across a lane from a high-angle view.",
+  "sharp highway traffic camera image, wooden boards lying in a lane, high-angle view along the lanes",
+  "Sharp highway traffic camera image, wooden boards fallen in lane, high-angle view along multi-lane expressway",
+  "highly detailed stones scattered on lane by highway traffic camera high-angle view",
+  "sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes",
+  "sharp highway traffic camera image shows stones scattered in a lane from high-angle view.",
+  "Sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes",
+  "sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes"
+ ],
+ "provenance": [
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a cardboard box lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 168902119,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: cardboard box in lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, high-angle view: cardboard box in lane, cars in distance, thrown object",
+   "prompt": "sharp highway traffic camera image, high-angle view: cardboard box in lane, cars in distance, thrown object",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a cardboard box lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3164147234,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: Cardboard box in lane\nRESOLUTION: Sharp\nCATEGORY: Thrown object\nSTYLE: Highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image shows cardboard box in lane near cars in distance.",
+   "prompt": "Sharp highway traffic camera image shows cardboard box in lane near cars in distance.",
+   "camera_prefixed": false,
+   "content_words": 12
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a cardboard box lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 4051334898,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A small cardboard box on the lane\nRESOLUTION: highly detailed\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Highly detailed highway traffic camera image shows a small cardboard box on the lane near cars in the distance.",
+   "prompt": "Highly detailed highway traffic camera image shows a small cardboard box on the lane near cars in the distance.",
+   "camera_prefixed": false,
+   "content_words": 14
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a cardboard box lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1256307011,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A small cardboard box on the lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view: a small cardboard box on the lane, cars in the distance.",
+   "prompt": "Sharp highway traffic camera image, high-angle view: a small cardboard box on the lane, cars in the distance.",
+   "camera_prefixed": false,
+   "content_words": 14
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a cardboard box lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1580671822,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A small cardboard box on the lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, small cardboard box on lane, cars in the distance, thrown object category",
+   "prompt": "Sharp highway traffic camera image, high-angle view, small cardboard box on lane, cars in the distance, thrown object category",
+   "camera_prefixed": false,
+   "content_words": 17
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1446317174,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A car tyre in the lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+   "prompt": "Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+   "camera_prefixed": false,
+   "content_words": 13
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2851480386,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A car tyre in the lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+   "prompt": "Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+   "camera_prefixed": false,
+   "content_words": 13
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2565730569,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: Car tyre on lane surface\nRESOLUTION: Sharp\nCATEGORY: Thrown object\nSTYLE: Highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, car tyre on lane surface, high-angle view along multi-lane expressway, cars in the distance",
+   "prompt": "Sharp highway traffic camera image, car tyre on lane surface, high-angle view along multi-lane expressway, cars in the distance",
+   "camera_prefixed": false,
+   "content_words": 17
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 629278175,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A car tyre in lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+   "prompt": "Sharp highway traffic camera image, high-angle view, car tyre in lane, thrown object",
+   "camera_prefixed": false,
+   "content_words": 13
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1092256517,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: Car tyre on lane\nRESOLUTION: Sharp\nCATEGORY: Thrown object\nSTYLE: Highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, car tyre on lane, thrown object",
+   "prompt": "Sharp highway traffic camera image, high-angle view, car tyre on lane, thrown object",
+   "camera_prefixed": false,
+   "content_words": 13
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a plastic bag lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2687547150,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: Small plastic bag on lane\nRESOLUTION: Sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, small plastic bag on lane, cars in distance, thrown object category",
+   "prompt": "Sharp highway traffic camera image, high-angle view, small plastic bag on lane, cars in distance, thrown object category",
+   "camera_prefixed": false,
+   "content_words": 17
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a plastic bag lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3035653083,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A small plastic bag on the lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, small plastic bag on lane, cars in distance",
+   "prompt": "Sharp highway traffic camera image, high-angle view, small plastic bag on lane, cars in distance",
+   "camera_prefixed": false,
+   "content_words": 14
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a plastic bag lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1686480928,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: Small plastic bag in lane\nRESOLUTION: Sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, plastic bag in lane, cars in distance, thrown object category",
+   "prompt": "Sharp highway traffic camera image, high-angle view, plastic bag in lane, cars in distance, thrown object category",
+   "camera_prefixed": false,
+   "content_words": 16
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a plastic bag lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1993669114,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: small plastic bag on lane\nRESOLUTION: highly detailed\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: highly detailed plastic bag on lane, seen by highway traffic camera high-angle view",
+   "prompt": "highly detailed plastic bag on lane, seen by highway traffic camera high-angle view",
+   "camera_prefixed": false,
+   "content_words": 12
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a plastic bag lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2763908775,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: small plastic bag on lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, high-angle view, small plastic bag in lane, cars in distance",
+   "prompt": "sharp highway traffic camera image, high-angle view, small plastic bag in lane, cars in distance",
+   "camera_prefixed": false,
+   "content_words": 14
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, scattered cargo lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 507163495,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: Scattered cargo covers lane marking\nRESOLUTION: highly detailed\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Highly detailed highway traffic camera image shows scattered cargo covering lane marking from a high-angle view.",
+   "prompt": "Highly detailed highway traffic camera image shows scattered cargo covering lane marking from a high-angle view.",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, scattered cargo lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1858446255,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: scattered cargo in lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, high-angle view, scattered cargo in lane, cars in the distance",
+   "prompt": "sharp highway traffic camera image, high-angle view, scattered cargo in lane, cars in the distance",
+   "camera_prefixed": false,
+   "content_words": 13
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, scattered cargo lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 4085011237,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: scattered cargo in a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image shows scattered cargo in a lane, high-angle view along multi-lane expressway.",
+   "prompt": "sharp highway traffic camera image shows scattered cargo in a lane, high-angle view along multi-lane expressway.",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, scattered cargo lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2311359986,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: scattered cargo covering lane markings\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image shows scattered cargo covering lane markings from a high-angle view along the lanes.",
+   "prompt": "sharp highway traffic camera image shows scattered cargo covering lane markings from a high-angle view along the lanes.",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, scattered cargo lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2044391441,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: Scattered cargo covering lane markings\nRESOLUTION: Sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image shows scattered cargo covering lane markings from a high-angle view.",
+   "prompt": "Sharp highway traffic camera image shows scattered cargo covering lane markings from a high-angle view.",
+   "camera_prefixed": false,
+   "content_words": 14
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a piece of a car bumper lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1227645018,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: piece of car bumper on lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, piece of car bumper on lane, high-angle view along the lanes, thrown object",
+   "prompt": "sharp highway traffic camera image, piece of car bumper on lane, high-angle view along the lanes, thrown object",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a piece of a car bumper lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3902878011,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: piece of car bumper on lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, high-angle view along lanes, piece of car bumper on lane, cars in the distance",
+   "prompt": "sharp highway traffic camera image, high-angle view along lanes, piece of car bumper on lane, cars in the distance",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a piece of a car bumper lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3391205257,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A piece of car bumper on the lane\nRESOLUTION: highly detailed\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: A piece of car bumper lies on the lane, viewed by a highway traffic camera, highly detailed.",
+   "prompt": "A piece of car bumper lies on the lane, viewed by a highway traffic camera, highly detailed.",
+   "camera_prefixed": false,
+   "content_words": 11
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a piece of a car bumper lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2894926327,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A piece of car bumper on the lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, high-angle view along lanes, piece of car bumper on lane, sharp",
+   "prompt": "sharp highway traffic camera image, high-angle view along lanes, piece of car bumper on lane, sharp",
+   "camera_prefixed": false,
+   "content_words": 14
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a piece of a car bumper lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1797714526,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A piece of car bumper on lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, car bumper piece on lane, thrown object",
+   "prompt": "Sharp highway traffic camera image, high-angle view, car bumper piece on lane, thrown object",
+   "camera_prefixed": false,
+   "content_words": 14
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a barrel lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3875805161,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A barrel in a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, high-angle view along lanes, a barrel in a lane, cars in the distance",
+   "prompt": "sharp highway traffic camera image, high-angle view along lanes, a barrel in a lane, cars in the distance",
+   "camera_prefixed": false,
+   "content_words": 13
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a barrel lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2674349998,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A barrel in the lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view, barrel in lane, cars in distance, thrown object category",
+   "prompt": "Sharp highway traffic camera image, high-angle view, barrel in lane, cars in distance, thrown object category",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a barrel lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1065167317,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A barrel in a lane\nRESOLUTION: Sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, high-angle view: a barrel in a lane, cars in the distance, thrown object category",
+   "prompt": "Sharp highway traffic camera image, high-angle view: a barrel in a lane, cars in the distance, thrown object category",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a barrel lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3373223717,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A barrel in a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera view, barrel in lane, cars in distance, thrown object anomaly",
+   "prompt": "Sharp highway traffic camera view, barrel in lane, cars in distance, thrown object anomaly",
+   "camera_prefixed": false,
+   "content_words": 12
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, a barrel lying in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 885664606,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking."
+   ],
+   "raw": "ANOMALY: A barrel in a lane\nRESOLUTION: highly detailed\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Highly detailed barrel in lane, seen by highway traffic camera high-angle view.",
+   "prompt": "Highly detailed barrel in lane, seen by highway traffic camera high-angle view.",
+   "camera_prefixed": false,
+   "content_words": 11
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, wooden boards fallen in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1137475857,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets, and tyres often lies in a travel lane and forces drivers to brake or swerve."
+   ],
+   "raw": "ANOMALY: wooden boards fallen in a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image shows fallen wooden boards in a lane from a high-angle view along the multi-lane expressway.",
+   "prompt": "sharp highway traffic camera image shows fallen wooden boards in a lane from a high-angle view along the multi-lane expressway.",
+   "camera_prefixed": false,
+   "content_words": 16
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, wooden boards fallen in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1557283273,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets, and tyres often lies in a travel lane and forces drivers to brake or swerve."
+   ],
+   "raw": "ANOMALY: wooden boards fallen across a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, wooden boards fallen in a lane, high-angle view along multi-lane expressway",
+   "prompt": "sharp highway traffic camera image, wooden boards fallen in a lane, high-angle view along multi-lane expressway",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, wooden boards fallen in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2165224217,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets, and tyres often lies in a travel lane and forces drivers to brake or swerve."
+   ],
+   "raw": "ANOMALY: wooden boards fallen across a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image shows wooden boards fallen across a lane from a high-angle view.",
+   "prompt": "sharp highway traffic camera image shows wooden boards fallen across a lane from a high-angle view.",
+   "camera_prefixed": false,
+   "content_words": 14
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, wooden boards fallen in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3686940088,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets, and tyres often lies in a travel lane and forces drivers to brake or swerve."
+   ],
+   "raw": "ANOMALY: wooden boards lying in a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, wooden boards lying in a lane, high-angle view along the lanes",
+   "prompt": "sharp highway traffic camera image, wooden boards lying in a lane, high-angle view along the lanes",
+   "camera_prefixed": false,
+   "content_words": 13
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, wooden boards fallen in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3911521155,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets, and tyres often lies in a travel lane and forces drivers to brake or swerve."
+   ],
+   "raw": "ANOMALY: Wooden boards fallen across lane\nRESOLUTION: Sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, wooden boards fallen in lane, high-angle view along multi-lane expressway",
+   "prompt": "Sharp highway traffic camera image, wooden boards fallen in lane, high-angle view along multi-lane expressway",
+   "camera_prefixed": false,
+   "content_words": 15
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, stones scattered in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 3231346729,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "ANOMALY: stones scattered on lane\nRESOLUTION: highly detailed\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: highly detailed stones scattered on lane by highway traffic camera high-angle view",
+   "prompt": "highly detailed stones scattered on lane by highway traffic camera high-angle view",
+   "camera_prefixed": false,
+   "content_words": 11
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, stones scattered in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 2111416047,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "ANOMALY: stones scattered in a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes",
+   "prompt": "sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes",
+   "camera_prefixed": false,
+   "content_words": 12
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, stones scattered in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1492589419,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "ANOMALY: stones scattered in a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image shows stones scattered in a lane from high-angle view.",
+   "prompt": "sharp highway traffic camera image shows stones scattered in a lane from high-angle view.",
+   "camera_prefixed": false,
+   "content_words": 12
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, stones scattered in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 1206219087,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "ANOMALY: Stones scattered in a lane\nRESOLUTION: Sharp\nCATEGORY: Thrown object\nSTYLE: Highway traffic camera image, high-angle view along the lanes\nPROMPT: Sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes",
+   "prompt": "Sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes",
+   "camera_prefixed": false,
+   "content_words": 12
+  },
+  {
+   "request": "highway traffic camera image, high-angle view along a multi-lane expressway, stones scattered in a lane, cars in the distance",
+   "cond": "full",
+   "seed": 982818975,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "ANOMALY: stones scattered in a lane\nRESOLUTION: sharp\nCATEGORY: thrown object\nSTYLE: highway traffic camera image, high-angle view along the lanes\nPROMPT: sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes",
+   "prompt": "sharp highway traffic camera image, stones scattered in a lane, high-angle view along the lanes",
+   "camera_prefixed": false,
+   "content_words": 12
+  }
+ ]
+}

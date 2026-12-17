@@ -1,0 +1,48 @@
+
+===== 2026-12-16 19:07:22 start ds_pedestrian_R300_s2 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'pedestrian', '--name', 'R300', '--seed', '2', '--real', '300']
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:86: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:86: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:86: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:151: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.2548, "sec": 28.8}
+{"iter": 400, "loss": 0.8902, "sec": 55.2}
+{"iter": 600, "loss": 0.655, "sec": 82.2}
+{"iter": 800, "loss": 0.5084, "sec": 109.2}
+{"iter": 1000, "loss": 0.4859, "sec": 136.5}
+{"iter": 1200, "loss": 0.4448, "sec": 163.4}
+{"iter": 1400, "loss": 0.4086, "sec": 189.7}
+{"iter": 1600, "loss": 0.3802, "sec": 214.8}
+{"iter": 1800, "loss": 0.3607, "sec": 240.3}
+{"iter": 2000, "loss": 0.3557, "sec": 265.7}
+[downstream] pedestrian R300 s2: PA 99.67 F1 8.46 AP 6.43 IoU 4.41
+
+===== 2026-12-17 14:04:33 start ds_pedestrian_R300_s2 rev=4 gpu=2 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'pedestrian', '--name', 'R300', '--seed', '2', '--real', '300']
+[downstream] training items: 300 (real 300, generated {}, subsample 0)
+[downstream] evaluation on test: 200 images
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.2401, "sec": 52.9}
+{"iter": 400, "loss": 0.8739, "sec": 104.8}
+{"iter": 600, "loss": 0.6004, "sec": 159.2}
+{"iter": 800, "loss": 0.5001, "sec": 207.0}
+{"iter": 1000, "loss": 0.4312, "sec": 259.2}
+{"iter": 1200, "loss": 0.4148, "sec": 307.9}
+{"iter": 1400, "loss": 0.3716, "sec": 359.3}
+{"iter": 1600, "loss": 0.3818, "sec": 411.7}
+{"iter": 1800, "loss": 0.3494, "sec": 462.6}
+{"iter": 2000, "loss": 0.3531, "sec": 515.4}
+[downstream] pedestrian R300 s2: PA 99.67 F1 8.27 AP 6.25 IoU 4.31

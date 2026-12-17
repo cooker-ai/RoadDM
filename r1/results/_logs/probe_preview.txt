@@ -1,0 +1,56 @@
+
+===== 2026-12-16 20:07:47 start probe_preview rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.probe_prompts', '--preview']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.18it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  6.34it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  59%|█████▉    | 219/372 [00:00<00:00, 2184.38it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2189.86it/s]
+
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  5.47it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  6.10it/s]
+[probe3] sd21b 512 thrown neg
+[probe3] sd21b 512 pedestrian neg
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:01,  4.18it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  59%|█████▉    | 219/372 [00:00<00:00, 2170.75it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2086.41it/s]
+
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  7.75it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  9.48it/s]
+[probe3] sd21v 768 thrown neg
+[probe3] sd21v 768 thrown negside
+[probe3] sd21v 768 thrown cfg9
+[probe3] sd21v 768 pedestrian neg
+[probe3] sd21v 768 pedestrian negside
+[probe3] sd21v 768 pedestrian cfg9
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:04,  1.48it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  42%|████▏     | 217/517 [00:00<00:00, 2155.89it/s][A
+
+Loading weights:  84%|████████▍ | 433/517 [00:00<00:00, 2055.37it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 2118.00it/s]
+
+Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:01,  2.52it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 2115.97it/s]
+
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:01<00:00,  4.32it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  5.92it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.39it/s]
+[probe3] sdxl 1024 thrown neg
+[probe3] sdxl 1024 pedestrian neg

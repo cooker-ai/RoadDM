@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\caption{\rev{Downstream segmentation on the real test images (\%) with real, synthetic, or mixed training images (U-Net at $768^2$); synthetic sets are the routed RoadDM sets with Road-Decoder masks. IoU: mean$\pm$s.d. over three seeds; AP: mean; F1$_{\text{box}}$: component boxes matched with the human boxes at IoU$\ge$0.5, mean$\pm$s.d.}}
+\label{tab:downstream}
+\singlespacing
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\revbox{%
+\adjustbox{max width=\linewidth}{%
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+\multirow{2}{*}{Training images} & \multirow{2}{*}{Generated at} & \multicolumn{3}{c}{Thrown object} & \multicolumn{3}{c}{Pedestrian} \\
+ & & IoU & AP & F1$_{\text{box}}$ & IoU & AP & F1$_{\text{box}}$ \\
+\midrule
+300 real & -- & 53.75$\pm$2.86 & 60.26 & 63.33$\pm$0.48 & 6.80$\pm$4.34 & 8.74 & 10.83$\pm$7.12 \\
+\midrule
+300 synthetic & $512^2$ & 21.92$\pm$2.19 & 24.33 & 26.28$\pm$0.57 & 2.31$\pm$3.40 & 2.97 & 0.18$\pm$0.31 \\
+300 synthetic & $768^2$ & 21.69$\pm$2.67 & 25.61 & 31.52$\pm$4.60 & 23.13$\pm$2.51 & 26.97 & 17.94$\pm$3.45 \\
+300 synthetic & $1024^2$ & 19.10$\pm$2.71 & 20.99 & 29.21$\pm$2.27 & 27.14$\pm$5.28 & 32.67 & 20.66$\pm$3.46 \\
+900 synthetic & all three & 34.35$\pm$0.40 & 39.77 & 41.18$\pm$2.60 & 31.43$\pm$1.38 & 36.93 & 21.87$\pm$0.64 \\
+\midrule
+300 real + 300 synthetic & $512^2$ & 45.17$\pm$0.98 & 50.99 & 58.33$\pm$1.27 & 8.03$\pm$5.72 & 10.15 & 13.62$\pm$2.70 \\
+300 real + 300 synthetic & $768^2$ & 50.61$\pm$4.48 & 58.70 & 58.47$\pm$6.54 & 22.76$\pm$7.72 & 26.36 & 21.38$\pm$5.78 \\
+300 real + 300 synthetic & $1024^2$ & 48.02$\pm$1.24 & 55.36 & 57.56$\pm$1.58 & 30.55$\pm$4.51 & 34.78 & 28.35$\pm$2.46 \\
+300 real + 900 synthetic & all three & 45.50$\pm$3.93 & 52.66 & 52.43$\pm$3.76 & 32.88$\pm$3.85 & 38.10 & 27.48$\pm$6.14 \\
+\bottomrule
+\end{tabular}}}
+\end{table}

@@ -1,0 +1,601 @@
+[
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:feature_extractor/preprocessor_config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/feature_extractor/preprocessor_config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/feature_extractor/preprocessor_config.json"
+  ],
+  "dest": "models/sd21_base/feature_extractor/preprocessor_config.json",
+  "size": 342,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:model_index.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/model_index.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/model_index.json"
+  ],
+  "dest": "models/sd21_base/model_index.json",
+  "size": 543,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:scheduler/scheduler_config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/scheduler/scheduler_config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/scheduler/scheduler_config.json"
+  ],
+  "dest": "models/sd21_base/scheduler/scheduler_config.json",
+  "size": 346,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:text_encoder/config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/text_encoder/config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/text_encoder/config.json"
+  ],
+  "dest": "models/sd21_base/text_encoder/config.json",
+  "size": 613,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:text_encoder/model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/text_encoder/model.fp16.safetensors",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/text_encoder/model.fp16.safetensors"
+  ],
+  "dest": "models/sd21_base/text_encoder/model.fp16.safetensors",
+  "size": 680821096,
+  "sha256": "681c555376658c81dc273f2d737a2aeb23ddb6d1d8e5b3a7064636d359a22668"
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:tokenizer/merges.txt",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/tokenizer/merges.txt",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/tokenizer/merges.txt"
+  ],
+  "dest": "models/sd21_base/tokenizer/merges.txt",
+  "size": 524619,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:tokenizer/special_tokens_map.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/tokenizer/special_tokens_map.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/tokenizer/special_tokens_map.json"
+  ],
+  "dest": "models/sd21_base/tokenizer/special_tokens_map.json",
+  "size": 460,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:tokenizer/tokenizer_config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/tokenizer/tokenizer_config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/tokenizer/tokenizer_config.json"
+  ],
+  "dest": "models/sd21_base/tokenizer/tokenizer_config.json",
+  "size": 807,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:tokenizer/vocab.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/tokenizer/vocab.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/tokenizer/vocab.json"
+  ],
+  "dest": "models/sd21_base/tokenizer/vocab.json",
+  "size": 1059962,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:unet/config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/unet/config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/unet/config.json"
+  ],
+  "dest": "models/sd21_base/unet/config.json",
+  "size": 911,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:unet/diffusion_pytorch_model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/unet/diffusion_pytorch_model.fp16.safetensors",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/unet/diffusion_pytorch_model.fp16.safetensors"
+  ],
+  "dest": "models/sd21_base/unet/diffusion_pytorch_model.fp16.safetensors",
+  "size": 1731904736,
+  "sha256": "28ec9cf3b239c0751c201b1f6fb46b551df5862731b30a37aa1360101cb3fbab"
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:vae/config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/vae/config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/vae/config.json"
+  ],
+  "dest": "models/sd21_base/vae/config.json",
+  "size": 553,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1-base:vae/diffusion_pytorch_model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1-base/resolve/main/vae/diffusion_pytorch_model.fp16.safetensors",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1-base/resolve/main/vae/diffusion_pytorch_model.fp16.safetensors"
+  ],
+  "dest": "models/sd21_base/vae/diffusion_pytorch_model.fp16.safetensors",
+  "size": 167335342,
+  "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:feature_extractor/preprocessor_config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/feature_extractor/preprocessor_config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/feature_extractor/preprocessor_config.json"
+  ],
+  "dest": "models/sd21_768/feature_extractor/preprocessor_config.json",
+  "size": 342,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:model_index.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/model_index.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/model_index.json"
+  ],
+  "dest": "models/sd21_768/model_index.json",
+  "size": 537,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:scheduler/scheduler_config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/scheduler/scheduler_config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/scheduler/scheduler_config.json"
+  ],
+  "dest": "models/sd21_768/scheduler/scheduler_config.json",
+  "size": 345,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:text_encoder/config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/text_encoder/config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/text_encoder/config.json"
+  ],
+  "dest": "models/sd21_768/text_encoder/config.json",
+  "size": 633,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:text_encoder/model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/text_encoder/model.fp16.safetensors",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/text_encoder/model.fp16.safetensors"
+  ],
+  "dest": "models/sd21_768/text_encoder/model.fp16.safetensors",
+  "size": 680821096,
+  "sha256": "681c555376658c81dc273f2d737a2aeb23ddb6d1d8e5b3a7064636d359a22668"
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:tokenizer/merges.txt",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/merges.txt",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/merges.txt"
+  ],
+  "dest": "models/sd21_768/tokenizer/merges.txt",
+  "size": 524619,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:tokenizer/special_tokens_map.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/special_tokens_map.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/special_tokens_map.json"
+  ],
+  "dest": "models/sd21_768/tokenizer/special_tokens_map.json",
+  "size": 460,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:tokenizer/tokenizer_config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/tokenizer_config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/tokenizer_config.json"
+  ],
+  "dest": "models/sd21_768/tokenizer/tokenizer_config.json",
+  "size": 824,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:tokenizer/vocab.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/vocab.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/vocab.json"
+  ],
+  "dest": "models/sd21_768/tokenizer/vocab.json",
+  "size": 1059962,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:unet/config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/unet/config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/unet/config.json"
+  ],
+  "dest": "models/sd21_768/unet/config.json",
+  "size": 939,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:unet/diffusion_pytorch_model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/unet/diffusion_pytorch_model.fp16.safetensors",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/unet/diffusion_pytorch_model.fp16.safetensors"
+  ],
+  "dest": "models/sd21_768/unet/diffusion_pytorch_model.fp16.safetensors",
+  "size": 1731904736,
+  "sha256": "8a3a4d7978884c5e4ef00b62641b1b544b257be2f6715d984188610ad6475ad2"
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:vae/config.json",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/vae/config.json",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/vae/config.json"
+  ],
+  "dest": "models/sd21_768/vae/config.json",
+  "size": 611,
+  "sha256": null
+ },
+ {
+  "name": "sd2-community/stable-diffusion-2-1:vae/diffusion_pytorch_model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/vae/diffusion_pytorch_model.fp16.safetensors",
+   "https://hf-mirror.com/sd2-community/stable-diffusion-2-1/resolve/main/vae/diffusion_pytorch_model.fp16.safetensors"
+  ],
+  "dest": "models/sd21_768/vae/diffusion_pytorch_model.fp16.safetensors",
+  "size": 167335342,
+  "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:model_index.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/model_index.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/model_index.json"
+  ],
+  "dest": "models/sdxl_base/model_index.json",
+  "size": 609,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:scheduler/scheduler_config.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/scheduler/scheduler_config.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/scheduler/scheduler_config.json"
+  ],
+  "dest": "models/sdxl_base/scheduler/scheduler_config.json",
+  "size": 479,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:text_encoder/config.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/text_encoder/config.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/text_encoder/config.json"
+  ],
+  "dest": "models/sdxl_base/text_encoder/config.json",
+  "size": 565,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:text_encoder/model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/text_encoder/model.fp16.safetensors",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/text_encoder/model.fp16.safetensors"
+  ],
+  "dest": "models/sdxl_base/text_encoder/model.fp16.safetensors",
+  "size": 246144152,
+  "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd"
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:text_encoder_2/config.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/text_encoder_2/config.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/text_encoder_2/config.json"
+  ],
+  "dest": "models/sdxl_base/text_encoder_2/config.json",
+  "size": 575,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:text_encoder_2/model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/text_encoder_2/model.fp16.safetensors",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/text_encoder_2/model.fp16.safetensors"
+  ],
+  "dest": "models/sdxl_base/text_encoder_2/model.fp16.safetensors",
+  "size": 1389382176,
+  "sha256": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4"
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:tokenizer/merges.txt",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer/merges.txt",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer/merges.txt"
+  ],
+  "dest": "models/sdxl_base/tokenizer/merges.txt",
+  "size": 524619,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:tokenizer/special_tokens_map.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer/special_tokens_map.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer/special_tokens_map.json"
+  ],
+  "dest": "models/sdxl_base/tokenizer/special_tokens_map.json",
+  "size": 472,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:tokenizer/tokenizer_config.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer/tokenizer_config.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer/tokenizer_config.json"
+  ],
+  "dest": "models/sdxl_base/tokenizer/tokenizer_config.json",
+  "size": 737,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:tokenizer/vocab.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer/vocab.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer/vocab.json"
+  ],
+  "dest": "models/sdxl_base/tokenizer/vocab.json",
+  "size": 1059962,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:tokenizer_2/merges.txt",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer_2/merges.txt",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer_2/merges.txt"
+  ],
+  "dest": "models/sdxl_base/tokenizer_2/merges.txt",
+  "size": 524619,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:tokenizer_2/special_tokens_map.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer_2/special_tokens_map.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer_2/special_tokens_map.json"
+  ],
+  "dest": "models/sdxl_base/tokenizer_2/special_tokens_map.json",
+  "size": 460,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:tokenizer_2/tokenizer_config.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer_2/tokenizer_config.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer_2/tokenizer_config.json"
+  ],
+  "dest": "models/sdxl_base/tokenizer_2/tokenizer_config.json",
+  "size": 725,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:tokenizer_2/vocab.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer_2/vocab.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/tokenizer_2/vocab.json"
+  ],
+  "dest": "models/sdxl_base/tokenizer_2/vocab.json",
+  "size": 1059962,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:unet/config.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/unet/config.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/unet/config.json"
+  ],
+  "dest": "models/sdxl_base/unet/config.json",
+  "size": 1680,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:unet/diffusion_pytorch_model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/unet/diffusion_pytorch_model.fp16.safetensors",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/unet/diffusion_pytorch_model.fp16.safetensors"
+  ],
+  "dest": "models/sdxl_base/unet/diffusion_pytorch_model.fp16.safetensors",
+  "size": 5135149760,
+  "sha256": "83e012a805b84c7ca28e5646747c90a243c65c8ba4f070e2d7ddc9d74661e139"
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:vae/config.json",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/vae/config.json",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/vae/config.json"
+  ],
+  "dest": "models/sdxl_base/vae/config.json",
+  "size": 642,
+  "sha256": null
+ },
+ {
+  "name": "stabilityai/stable-diffusion-xl-base-1.0:vae/diffusion_pytorch_model.fp16.safetensors",
+  "urls": [
+   "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/vae/diffusion_pytorch_model.fp16.safetensors",
+   "https://hf-mirror.com/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/vae/diffusion_pytorch_model.fp16.safetensors"
+  ],
+  "dest": "models/sdxl_base/vae/diffusion_pytorch_model.fp16.safetensors",
+  "size": 167335342,
+  "sha256": "bcb60880a46b63dea58e9bc591abe15f8350bde47b405f9c38f4be70c6161e68"
+ },
+ {
+  "name": "madebyollin/sdxl-vae-fp16-fix:config.json",
+  "urls": [
+   "https://huggingface.co/madebyollin/sdxl-vae-fp16-fix/resolve/main/config.json",
+   "https://hf-mirror.com/madebyollin/sdxl-vae-fp16-fix/resolve/main/config.json"
+  ],
+  "dest": "models/sdxl_vae_fp16fix/config.json",
+  "size": 631,
+  "sha256": null
+ },
+ {
+  "name": "madebyollin/sdxl-vae-fp16-fix:diffusion_pytorch_model.safetensors",
+  "urls": [
+   "https://huggingface.co/madebyollin/sdxl-vae-fp16-fix/resolve/main/diffusion_pytorch_model.safetensors",
+   "https://hf-mirror.com/madebyollin/sdxl-vae-fp16-fix/resolve/main/diffusion_pytorch_model.safetensors"
+  ],
+  "dest": "models/sdxl_vae_fp16fix/diffusion_pytorch_model.safetensors",
+  "size": 334643238,
+  "sha256": "1b909373b28f2137098b0fd9dbc6f97f8410854f31f84ddc9fa04b077b0ace2c"
+ },
+ {
+  "name": "openai/clip-vit-base-patch32:config.json",
+  "urls": [
+   "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json",
+   "https://hf-mirror.com/openai/clip-vit-base-patch32/resolve/main/config.json"
+  ],
+  "dest": "models/clip_b32/config.json",
+  "size": 4186,
+  "sha256": null
+ },
+ {
+  "name": "openai/clip-vit-base-patch32:merges.txt",
+  "urls": [
+   "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/merges.txt",
+   "https://hf-mirror.com/openai/clip-vit-base-patch32/resolve/main/merges.txt"
+  ],
+  "dest": "models/clip_b32/merges.txt",
+  "size": 524657,
+  "sha256": null
+ },
+ {
+  "name": "openai/clip-vit-base-patch32:preprocessor_config.json",
+  "urls": [
+   "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json",
+   "https://hf-mirror.com/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json"
+  ],
+  "dest": "models/clip_b32/preprocessor_config.json",
+  "size": 316,
+  "sha256": null
+ },
+ {
+  "name": "openai/clip-vit-base-patch32:pytorch_model.bin",
+  "urls": [
+   "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin",
+   "https://hf-mirror.com/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin"
+  ],
+  "dest": "models/clip_b32/pytorch_model.bin",
+  "size": 605247071,
+  "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+ },
+ {
+  "name": "openai/clip-vit-base-patch32:special_tokens_map.json",
+  "urls": [
+   "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/special_tokens_map.json",
+   "https://hf-mirror.com/openai/clip-vit-base-patch32/resolve/main/special_tokens_map.json"
+  ],
+  "dest": "models/clip_b32/special_tokens_map.json",
+  "size": 389,
+  "sha256": null
+ },
+ {
+  "name": "openai/clip-vit-base-patch32:tokenizer.json",
+  "urls": [
+   "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer.json",
+   "https://hf-mirror.com/openai/clip-vit-base-patch32/resolve/main/tokenizer.json"
+  ],
+  "dest": "models/clip_b32/tokenizer.json",
+  "size": 2224041,
+  "sha256": null
+ },
+ {
+  "name": "openai/clip-vit-base-patch32:tokenizer_config.json",
+  "urls": [
+   "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json",
+   "https://hf-mirror.com/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json"
+  ],
+  "dest": "models/clip_b32/tokenizer_config.json",
+  "size": 592,
+  "sha256": null
+ },
+ {
+  "name": "openai/clip-vit-base-patch32:vocab.json",
+  "urls": [
+   "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/vocab.json",
+   "https://hf-mirror.com/openai/clip-vit-base-patch32/resolve/main/vocab.json"
+  ],
+  "dest": "models/clip_b32/vocab.json",
+  "size": 862328,
+  "sha256": null
+ },
+ {
+  "name": "smp-hub/resnet34.imagenet:config.json",
+  "urls": [
+   "https://huggingface.co/smp-hub/resnet34.imagenet/resolve/main/config.json",
+   "https://hf-mirror.com/smp-hub/resnet34.imagenet/resolve/main/config.json"
+  ],
+  "dest": "models/smp_resnet34/config.json",
+  "size": 156,
+  "sha256": null
+ },
+ {
+  "name": "smp-hub/resnet34.imagenet:model.safetensors",
+  "urls": [
+   "https://huggingface.co/smp-hub/resnet34.imagenet/resolve/main/model.safetensors",
+   "https://hf-mirror.com/smp-hub/resnet34.imagenet/resolve/main/model.safetensors"
+  ],
+  "dest": "models/smp_resnet34/model.safetensors",
+  "size": 87275112,
+  "sha256": "6549ccd46a2d20a0a74fca866cfc5c6f9b3672d468b0a92aa94a58545a61103e"
+ },
+ {
+  "name": "inception-2015-12-05",
+  "urls": [
+   "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth"
+  ],
+  "dest": "models/torch_fidelity/weights-inception-2015-12-05-6726825d.pth",
+  "size": null,
+  "sha256": null
+ },
+ {
+  "name": "facebook/sam-vit-huge:config.json",
+  "urls": [
+   "https://huggingface.co/facebook/sam-vit-huge/resolve/main/config.json",
+   "https://hf-mirror.com/facebook/sam-vit-huge/resolve/main/config.json"
+  ],
+  "dest": "models/sam_vit_huge/config.json",
+  "size": 6569,
+  "sha256": "5ee4455a3a2a8b3728a739e6c2e4a1bf6920c83b2177affeb623fa8ec7d4ad82"
+ },
+ {
+  "name": "facebook/sam-vit-huge:preprocessor_config.json",
+  "urls": [
+   "https://huggingface.co/facebook/sam-vit-huge/resolve/main/preprocessor_config.json",
+   "https://hf-mirror.com/facebook/sam-vit-huge/resolve/main/preprocessor_config.json"
+  ],
+  "dest": "models/sam_vit_huge/preprocessor_config.json",
+  "size": 466,
+  "sha256": "225545a743c654e3c495ec6f545a0eaba57c8ba3fbbd8483b3cb1c0fc58db517"
+ },
+ {
+  "name": "facebook/sam-vit-huge:model.safetensors",
+  "urls": [
+   "https://huggingface.co/facebook/sam-vit-huge/resolve/main/model.safetensors",
+   "https://hf-mirror.com/facebook/sam-vit-huge/resolve/main/model.safetensors"
+  ],
+  "dest": "models/sam_vit_huge/model.safetensors",
+  "size": 2564432288,
+  "sha256": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c"
+ }
+]

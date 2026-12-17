@@ -1,0 +1,35 @@
+
+===== 2026-12-17 11:45:38 start gen_sd21v_768_pedestrian_full_noad rev=3 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21v', '--res', '768', '--cat', 'pedestrian', '--pvar', 'full', '--n', '300', '--adapter', 'off', '--tag', '_noad']
+[gen] sd21v_768/pedestrian/full_noad: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00, 11.04it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  45%|████▍     | 166/372 [00:00<00:00, 1653.98it/s][A
+
+Loading weights:  92%|█████████▏| 344/372 [00:00<00:00, 1717.22it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1705.32it/s]
+
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  2.60it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.12it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.97it/s]
+[gen] sd21v_768/pedestrian/full_noad 1/300 5.63s/img
+[gen] sd21v_768/pedestrian/full_noad 21/300 4.26s/img
+[gen] sd21v_768/pedestrian/full_noad 41/300 4.11s/img
+[gen] sd21v_768/pedestrian/full_noad 61/300 4.62s/img
+[gen] sd21v_768/pedestrian/full_noad 81/300 5.02s/img
+[gen] sd21v_768/pedestrian/full_noad 101/300 5.18s/img
+[gen] sd21v_768/pedestrian/full_noad 121/300 5.28s/img
+[gen] sd21v_768/pedestrian/full_noad 141/300 5.43s/img
+[gen] sd21v_768/pedestrian/full_noad 161/300 5.52s/img
+[gen] sd21v_768/pedestrian/full_noad 181/300 5.58s/img
+[gen] sd21v_768/pedestrian/full_noad 201/300 5.66s/img
+[gen] sd21v_768/pedestrian/full_noad 221/300 5.72s/img
+[gen] sd21v_768/pedestrian/full_noad 241/300 5.81s/img
+[gen] sd21v_768/pedestrian/full_noad 261/300 5.90s/img
+[gen] sd21v_768/pedestrian/full_noad 281/300 5.95s/img
+[gen] done sd21v_768/pedestrian/full_noad: {'set': 'sd21v_768/pedestrian/full_noad', 'bb': 'sd21v', 'res': 768, 'cat': 'pedestrian', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': None, 'adapter_mult': None, 'sec_per_img_mean': 5.878931046332289, 'sec_per_img_sd': 0.9973090734807881, 'peak_gb': 3.767103672027588, 'device': 'NVIDIA GeForce RTX 4090'}

@@ -1,0 +1,4 @@
+
+===== 2026-12-17 10:24:56 start peek_sd21v_768 rev=2 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.peek', 'sd21v_768/thrown/full', 'sd21v_768/pedestrian/full']
+[peek] <work>/results_wt/results/peek/sd21v_768__thrown__full.jpg
+[peek] <work>/results_wt/results/peek/sd21v_768__pedestrian__full.jpg

@@ -1,0 +1,37 @@
+
+===== 2026-12-16 16:07:59 start dec_sd21b_512_pothole_datasetdm_s1 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pothole', '--dec', 'datasetdm', '--seed', '1']
+<work>/code/rdm/train_decoder.py:162: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "bce": 1.0231, "loss": 1.0231, "sec": 11.0}
+{"iter": 100, "bce": 0.0583, "loss": 0.0583, "sec": 16.3}
+{"iter": 200, "bce": 0.0402, "loss": 0.0402, "sec": 21.8}
+{"iter": 300, "bce": 0.0209, "loss": 0.0209, "sec": 26.8}
+{"iter": 400, "bce": 0.0137, "loss": 0.0137, "sec": 32.3}
+{"iter": 500, "bce": 0.0087, "loss": 0.0087, "sec": 37.9}
+{"iter": 600, "bce": 0.012, "loss": 0.012, "sec": 43.3}
+{"iter": 700, "bce": 0.0126, "loss": 0.0126, "sec": 48.9}
+{"iter": 800, "bce": 0.0178, "loss": 0.0178, "sec": 53.9}
+{"iter": 900, "bce": 0.0304, "loss": 0.0304, "sec": 60.5}
+{"iter": 1000, "bce": 0.0233, "loss": 0.0233, "sec": 66.9}
+{"iter": 1100, "bce": 0.0055, "loss": 0.0055, "sec": 72.4}
+{"iter": 1200, "bce": 0.0284, "loss": 0.0284, "sec": 78.4}
+{"iter": 1300, "bce": 0.0264, "loss": 0.0264, "sec": 84.1}
+{"iter": 1400, "bce": 0.0075, "loss": 0.0075, "sec": 89.7}
+{"iter": 1500, "bce": 0.0088, "loss": 0.0088, "sec": 95.1}
+{"iter": 1600, "bce": 0.0066, "loss": 0.0066, "sec": 100.7}
+{"iter": 1700, "bce": 0.0194, "loss": 0.0194, "sec": 106.2}
+{"iter": 1800, "bce": 0.004, "loss": 0.004, "sec": 111.6}
+{"iter": 1900, "bce": 0.0058, "loss": 0.0058, "sec": 117.0}
+{"iter": 2000, "bce": 0.0045, "loss": 0.0045, "sec": 122.4}
+{"iter": 2100, "bce": 0.0012, "loss": 0.0012, "sec": 127.9}
+{"iter": 2200, "bce": 0.0208, "loss": 0.0208, "sec": 133.4}
+{"iter": 2300, "bce": 0.0067, "loss": 0.0067, "sec": 139.3}
+{"iter": 2400, "bce": 0.0024, "loss": 0.0024, "sec": 144.8}
+{"iter": 2500, "bce": 0.0172, "loss": 0.0172, "sec": 150.7}
+{"iter": 2600, "bce": 0.0027, "loss": 0.0027, "sec": 156.6}
+{"iter": 2700, "bce": 0.0105, "loss": 0.0105, "sec": 162.1}
+{"iter": 2800, "bce": 0.0036, "loss": 0.0036, "sec": 167.7}
+{"iter": 2900, "bce": 0.0054, "loss": 0.0054, "sec": 173.2}
+{"iter": 3000, "bce": 0.0111, "loss": 0.0111, "sec": 179.2}
+[result] pothole datasetdm s1: IoU 37.75 Dice 54.81 BF 29.87 params 17.224M tau 0.5 (3.0 min)

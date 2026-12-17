@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\caption{\rev{Agreement of the Road-Decoder masks of 300 generated $512^2$ images with an independent segmenter trained only on 300 real images (U-Net, seed 0). The reference column gives that segmenter's IoU on the real test images, i.e., the accuracy of the reference itself (\%).}}
+\label{tab:agreement}
+\singlespacing
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\revbox{%
+\adjustbox{max width=\linewidth}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Category & Reference IoU (real test) & Agreement IoU & Agreement BF & Images \\
+\midrule
+Thrown object & 53.86 & 34.28 & 54.93 & 300 \\
+Pedestrian & 12.10 & 15.49 & 59.65 & 300 \\
+\bottomrule
+\end{tabular}}}
+\end{table}

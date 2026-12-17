@@ -1,0 +1,611 @@
+{
+ "category": "pothole",
+ "condition": "full",
+ "llm": "Qwen2.5-7B-Instruct Q4_K_M (llama.cpp)",
+ "n": 40,
+ "mean_content_words": 11.175,
+ "prompts": [
+  "Foreshortened ragged pothole with loose aggregate, 4k, driving car camera viewpoint, pavement pothole",
+  "Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, photographic view",
+  "Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+  "Foreshortened ragged edge pothole in 4k, vehicle-mounted camera perspective, pavement anomaly.",
+  "Foreshortened ragged edge pothole in 4k car-mounted camera perspective, pavement pothole category",
+  "Dark reflective irregular patch in asphalt, 4k, pavement pothole, foreshortened perspective.",
+  "Deep dark pothole seen 4k foreshortened perspective view",
+  "Deep dark reflective pothole in 4k asphalt, foreshortened perspective.",
+  "Dark reflective irregular patch in 4k foreshortened perspective of a car camera on a highway.",
+  "Dark reflective patch in asphalt, 4k, pavement pothole, foreshortened perspective from moving car",
+  "Foreshortened ragged edge pothole in 4k, vehicle-mounted camera perspective, pavement pothole category",
+  "Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, photographic view",
+  "Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+  "Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+  "Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera looking ahead",
+  "4k dark reflective patch near lane marking pothole foreshortened perspective car camera highway",
+  "4k dark reflective patch foreshortened perspective pavement pothole",
+  "4k dark reflective irregular patch foreshortened perspective pavement pothole",
+  "Dark reflective patch near lane marking, 4k, pavement pothole, foreshortened perspective from moving car",
+  "4k dark reflective patch near lane marking foreshortened highway carriageway pothole",
+  "Foreshortened 4k potholes near lane markings, car-mounted daytime perspective, pavement pothole",
+  "Foreshortened 4k potholes near lane markings, pavement pothole, vehicle-mounted camera, daytime.",
+  "Foreshortened 4k potholes near lane markings, car-mounted camera, pavement pothole",
+  "Foreshortened 4k potholes near lane markings, car-mounted perspective, pavement anomalies.",
+  "4k foreshortened potholes near lane markings, car-mounted daytime perspective, pavement pothole",
+  "Foreshortened pothole with ragged edges, 4k, pavement pothole, car-mounted camera viewpoint",
+  "Foreshortened 4k pothole with ragged edges, pavement anomaly viewed from car camera.",
+  "Foreshortened pothole with ragged edges, 4k, pavement pothole, driving camera viewpoint",
+  "Ragged edge pothole with loose aggregate, 4k, pavement pothole, foreshortened perspective from moving vehicle",
+  "Foreshortened ragged edge pothole in 4k, vehicle-mounted perspective, pavement pothole.",
+  "Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+  "4k small pothole near lane markings, foreshortened perspective from a moving car, pavement pothole category",
+  "4k small pothole near lane markings seen from vehicle camera perspective pavement pothole",
+  "Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+  "Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from moving car",
+  "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+  "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from moving car",
+  "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from car camera",
+  "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from moving vehicle",
+  "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from car camera"
+ ],
+ "provenance": [
+  {
+   "request": "a pothole on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 3115115670,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole with loose aggregate\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: driving car camera viewpoint\nPROMPT: Foreshortened ragged pothole with loose aggregate, 4k, driving car camera viewpoint, pavement pothole",
+   "prompt": "Foreshortened ragged pothole with loose aggregate, 4k, driving car camera viewpoint, pavement pothole",
+   "content_words": 12
+  },
+  {
+   "request": "a pothole on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2658515911,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole with loose aggregate\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: photographic, looking ahead down the lane\nPROMPT: Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, photographic view",
+   "prompt": "Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, photographic view",
+   "content_words": 10
+  },
+  {
+   "request": "a pothole on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 4249461070,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole with loose aggregate\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: vehicle-mounted camera perspective\nPROMPT: Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+   "prompt": "Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+   "content_words": 13
+  },
+  {
+   "request": "a pothole on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 809532594,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: vehicle-mounted camera perspective\nPROMPT: Foreshortened ragged edge pothole in 4k, vehicle-mounted camera perspective, pavement anomaly.",
+   "prompt": "Foreshortened ragged edge pothole in 4k, vehicle-mounted camera perspective, pavement anomaly.",
+   "content_words": 11
+  },
+  {
+   "request": "a pothole on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 804272525,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: car-mounted camera perspective\nPROMPT: Foreshortened ragged edge pothole in 4k car-mounted camera perspective, pavement pothole category",
+   "prompt": "Foreshortened ragged edge pothole in 4k car-mounted camera perspective, pavement pothole category",
+   "content_words": 12
+  },
+  {
+   "request": "a deep pothole in the asphalt, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1713801969,
+   "tries": 3,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: dark reflective irregular patch\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: foreshortened perspective\n\nPROMPT: Dark reflective irregular patch in asphalt, 4k, pavement pothole, foreshortened perspective.",
+   "prompt": "Dark reflective irregular patch in asphalt, 4k, pavement pothole, foreshortened perspective.",
+   "content_words": 10
+  },
+  {
+   "request": "a deep pothole in the asphalt, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1056362660,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: Dark reflective irregular patch\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective view\nPROMPT: Deep dark pothole seen 4k foreshortened perspective view",
+   "prompt": "Deep dark pothole seen 4k foreshortened perspective view",
+   "content_words": 8
+  },
+  {
+   "request": "a deep pothole in the asphalt, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 965135412,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: Dark reflective irregular patch\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: foreshortened perspective\nPROMPT: Deep dark reflective pothole in 4k asphalt, foreshortened perspective.",
+   "prompt": "Deep dark reflective pothole in 4k asphalt, foreshortened perspective.",
+   "content_words": 8
+  },
+  {
+   "request": "a deep pothole in the asphalt, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 98618750,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: dark reflective irregular patch\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: foreshortened perspective of a car camera\nPROMPT: Dark reflective irregular patch in 4k foreshortened perspective of a car camera on a highway.",
+   "prompt": "Dark reflective irregular patch in 4k foreshortened perspective of a car camera on a highway.",
+   "content_words": 10
+  },
+  {
+   "request": "a deep pothole in the asphalt, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2634696655,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: Dark reflective patch in asphalt\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from moving car\nPROMPT: Dark reflective patch in asphalt, 4k, pavement pothole, foreshortened perspective from moving car",
+   "prompt": "Dark reflective patch in asphalt, 4k, pavement pothole, foreshortened perspective from moving car",
+   "content_words": 11
+  },
+  {
+   "request": "a pothole on a highway lane, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1720831296,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: vehicle-mounted camera perspective\nPROMPT: Foreshortened ragged edge pothole in 4k, vehicle-mounted camera perspective, pavement pothole category",
+   "prompt": "Foreshortened ragged edge pothole in 4k, vehicle-mounted camera perspective, pavement pothole category",
+   "content_words": 12
+  },
+  {
+   "request": "a pothole on a highway lane, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 426290107,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole with loose aggregate\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: photographic, looking ahead along the lane\nPROMPT: Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, photographic view",
+   "prompt": "Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, photographic view",
+   "content_words": 10
+  },
+  {
+   "request": "a pothole on a highway lane, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 3043286587,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole with loose aggregate\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: vehicle-mounted camera perspective\nPROMPT: Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+   "prompt": "Foreshortened ragged pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+   "content_words": 12
+  },
+  {
+   "request": "a pothole on a highway lane, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2698296726,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole with loose aggregate\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: vehicle-mounted camera perspective\nPROMPT: Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+   "prompt": "Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera perspective",
+   "content_words": 13
+  },
+  {
+   "request": "a pothole on a highway lane, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 4072003537,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole with loose aggregate\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Vehicle-mounted camera looking ahead\nPROMPT: Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera looking ahead",
+   "prompt": "Foreshortened ragged edge pothole with loose aggregate, 4k, pavement pothole, vehicle-mounted camera looking ahead",
+   "content_words": 14
+  },
+  {
+   "request": "a water-filled pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 3219819887,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: Dark reflective patch near lane marking\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective of a car camera\n\nPROMPT: 4k dark reflective patch near lane marking pothole foreshortened perspective car camera highway",
+   "prompt": "4k dark reflective patch near lane marking pothole foreshortened perspective car camera highway",
+   "content_words": 13
+  },
+  {
+   "request": "a water-filled pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2791162003,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: dark reflective patch\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: foreshortened perspective\nPROMPT: 4k dark reflective patch foreshortened perspective pavement pothole",
+   "prompt": "4k dark reflective patch foreshortened perspective pavement pothole",
+   "content_words": 8
+  },
+  {
+   "request": "a water-filled pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2064476585,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: Dark reflective irregular patch\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective view\nPROMPT: 4k dark reflective irregular patch foreshortened perspective pavement pothole",
+   "prompt": "4k dark reflective irregular patch foreshortened perspective pavement pothole",
+   "content_words": 9
+  },
+  {
+   "request": "a water-filled pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 3057799036,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: Dark reflective patch near lane marking\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from moving car\nPROMPT: Dark reflective patch near lane marking, 4k, pavement pothole, foreshortened perspective from moving car",
+   "prompt": "Dark reflective patch near lane marking, 4k, pavement pothole, foreshortened perspective from moving car",
+   "content_words": 13
+  },
+  {
+   "request": "a water-filled pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 3771404892,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt."
+   ],
+   "raw": "ANOMALY: Dark reflective patch near lane marking\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective of highway carriageway\nPROMPT: 4k dark reflective patch near lane marking foreshortened highway carriageway pothole",
+   "prompt": "4k dark reflective patch near lane marking foreshortened highway carriageway pothole",
+   "content_words": 11
+  },
+  {
+   "request": "several potholes on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 4026114559,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Patched potholes look like darker, smoother rectangular asphalt patches and differ from open potholes."
+   ],
+   "raw": "ANOMALY: Foreshortened potholes near lane markings\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Car-mounted daytime perspective\nPROMPT: Foreshortened 4k potholes near lane markings, car-mounted daytime perspective, pavement pothole",
+   "prompt": "Foreshortened 4k potholes near lane markings, car-mounted daytime perspective, pavement pothole",
+   "content_words": 12
+  },
+  {
+   "request": "several potholes on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2777078341,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Patched potholes look like darker, smoother rectangular asphalt patches and differ from open potholes."
+   ],
+   "raw": "ANOMALY: Foreshortened potholes near lane markings\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Vehicle-mounted camera, daytime\nPROMPT: Foreshortened 4k potholes near lane markings, pavement pothole, vehicle-mounted camera, daytime.",
+   "prompt": "Foreshortened 4k potholes near lane markings, pavement pothole, vehicle-mounted camera, daytime.",
+   "content_words": 12
+  },
+  {
+   "request": "several potholes on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 116707802,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Patched potholes look like darker, smoother rectangular asphalt patches and differ from open potholes."
+   ],
+   "raw": "ANOMALY: Foreshortened potholes near lane markings\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Car-mounted camera, daytime\nPROMPT: Foreshortened 4k potholes near lane markings, car-mounted camera, pavement pothole",
+   "prompt": "Foreshortened 4k potholes near lane markings, car-mounted camera, pavement pothole",
+   "content_words": 11
+  },
+  {
+   "request": "several potholes on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 240195690,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Patched potholes look like darker, smoother rectangular asphalt patches and differ from open potholes."
+   ],
+   "raw": "ANOMALY: Foreshortened potholes near lane markings\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: car-mounted daytime perspective\nPROMPT: Foreshortened 4k potholes near lane markings, car-mounted perspective, pavement anomalies.",
+   "prompt": "Foreshortened 4k potholes near lane markings, car-mounted perspective, pavement anomalies.",
+   "content_words": 11
+  },
+  {
+   "request": "several potholes on the road, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 401114532,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Patched potholes look like darker, smoother rectangular asphalt patches and differ from open potholes."
+   ],
+   "raw": "ANOMALY: foreshortened potholes near lane markings\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: car-mounted daytime perspective\n\nPROMPT: 4k foreshortened potholes near lane markings, car-mounted daytime perspective, pavement pothole",
+   "prompt": "4k foreshortened potholes near lane markings, car-mounted daytime perspective, pavement pothole",
+   "content_words": 12
+  },
+  {
+   "request": "a broken road with a pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 4054023745,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened pothole with ragged edges\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: car-mounted camera viewpoint\nPROMPT: Foreshortened pothole with ragged edges, 4k, pavement pothole, car-mounted camera viewpoint",
+   "prompt": "Foreshortened pothole with ragged edges, 4k, pavement pothole, car-mounted camera viewpoint",
+   "content_words": 11
+  },
+  {
+   "request": "a broken road with a pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1154271579,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened pothole with ragged edges\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: vehicular perspective\nPROMPT: Foreshortened 4k pothole with ragged edges, pavement anomaly viewed from car camera.",
+   "prompt": "Foreshortened 4k pothole with ragged edges, pavement anomaly viewed from car camera.",
+   "content_words": 10
+  },
+  {
+   "request": "a broken road with a pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2497606011,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened pothole with ragged edges\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: driving camera viewpoint\nPROMPT: Foreshortened pothole with ragged edges, 4k, pavement pothole, driving camera viewpoint",
+   "prompt": "Foreshortened pothole with ragged edges, 4k, pavement pothole, driving camera viewpoint",
+   "content_words": 10
+  },
+  {
+   "request": "a broken road with a pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 3351925374,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Ragged edge pothole with loose aggregate\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from moving vehicle\nPROMPT: Ragged edge pothole with loose aggregate, 4k, pavement pothole, foreshortened perspective from moving vehicle",
+   "prompt": "Ragged edge pothole with loose aggregate, 4k, pavement pothole, foreshortened perspective from moving vehicle",
+   "content_words": 12
+  },
+  {
+   "request": "a broken road with a pothole, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1908536165,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Foreshortened ragged edge pothole\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: vehicle-mounted perspective\n\nPROMPT: Foreshortened ragged edge pothole in 4k, vehicle-mounted perspective, pavement pothole.",
+   "prompt": "Foreshortened ragged edge pothole in 4k, vehicle-mounted perspective, pavement pothole.",
+   "content_words": 10
+  },
+  {
+   "request": "a small pothole near the lane markings, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 3461943257,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Small pothole near lane markings with broken edges\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from a moving vehicle\nPROMPT: Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+   "prompt": "Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+   "content_words": 12
+  },
+  {
+   "request": "a small pothole near the lane markings, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 222453221,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Small pothole near lane markings with broken edges\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from a moving car\nPROMPT: 4k small pothole near lane markings, foreshortened perspective from a moving car, pavement pothole category",
+   "prompt": "4k small pothole near lane markings, foreshortened perspective from a moving car, pavement pothole category",
+   "content_words": 13
+  },
+  {
+   "request": "a small pothole near the lane markings, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1352315649,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Small pothole near lane markings\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from vehicle camera\nPROMPT: 4k small pothole near lane markings seen from vehicle camera perspective pavement pothole",
+   "prompt": "4k small pothole near lane markings seen from vehicle camera perspective pavement pothole",
+   "content_words": 12
+  },
+  {
+   "request": "a small pothole near the lane markings, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1169175465,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Small pothole near lane markings with broken edges\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from a moving vehicle\nPROMPT: Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+   "prompt": "Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+   "content_words": 12
+  },
+  {
+   "request": "a small pothole near the lane markings, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 4290589270,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Small pothole near lane markings with broken edges\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from moving car\nPROMPT: Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from moving car",
+   "prompt": "Small pothole near lane markings, 4k, pavement pothole, foreshortened perspective from moving car",
+   "content_words": 12
+  },
+  {
+   "request": "a large pothole with loose gravel, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2680988735,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Large pothole with loose gravel\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from a moving vehicle\nPROMPT: Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+   "prompt": "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from a moving vehicle",
+   "content_words": 11
+  },
+  {
+   "request": "a large pothole with loose gravel, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1403200791,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Large pothole with loose gravel\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from moving car\nPROMPT: Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from moving car",
+   "prompt": "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from moving car",
+   "content_words": 11
+  },
+  {
+   "request": "a large pothole with loose gravel, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 2910189126,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Large pothole with loose gravel\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from car camera\nPROMPT: Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from car camera",
+   "prompt": "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from car camera",
+   "content_words": 11
+  },
+  {
+   "request": "a large pothole with loose gravel, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 1283372264,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Large pothole with loose gravel\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from moving vehicle\nPROMPT: Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from moving vehicle",
+   "prompt": "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from moving vehicle",
+   "content_words": 11
+  },
+  {
+   "request": "a large pothole with loose gravel, seen from a camera on a car driving along the highway and looking ahead down the lane",
+   "cond": "full",
+   "seed": 3696809606,
+   "tries": 1,
+   "knowledge": [
+    "Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom."
+   ],
+   "raw": "ANOMALY: Large pothole with loose gravel\nRESOLUTION: 4k\nCATEGORY: pavement pothole\nSTYLE: Foreshortened perspective from car camera\nPROMPT: Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from car camera",
+   "prompt": "Large pothole with loose gravel, 4k, pavement pothole, foreshortened perspective from car camera",
+   "content_words": 11
+  }
+ ]
+}

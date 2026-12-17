@@ -1,0 +1,3 @@
+
+===== 2026-12-17 14:18:19 start qual_sd21b_512_pedestrian_alt rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sd21b_512/pedestrian/full', '--decs', 'datasetdm_s0', 'firedm_s0', 'diffumask_s0']
+[qual] sd21b_512/pedestrian/full: 12 images

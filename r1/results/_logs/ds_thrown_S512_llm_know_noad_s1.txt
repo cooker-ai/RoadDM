@@ -1,0 +1,25 @@
+
+===== 2026-12-17 16:37:12 start ds_thrown_S512_llm_know_noad_s1 rev=5 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'thrown', '--name', 'S512_llm_know_noad', '--seed', '1', '--syn', 'sd21b_512/thrown/llm_know_noad:road_full_s0:300']
+[downstream] training items: 300 (real 0, generated {'sd21b_512/thrown/llm_know_noad:road_full_s0:300': 300}, subsample 0)
+[downstream] evaluation on test: 200 images
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.2961, "sec": 82.7}
+{"iter": 400, "loss": 1.0608, "sec": 163.2}
+{"iter": 600, "loss": 1.0213, "sec": 227.0}
+{"iter": 800, "loss": 0.9893, "sec": 292.8}
+{"iter": 1000, "loss": 0.9551, "sec": 368.2}
+{"iter": 1200, "loss": 0.9273, "sec": 424.2}
+{"iter": 1400, "loss": 0.8806, "sec": 480.7}
+{"iter": 1600, "loss": 0.846, "sec": 539.5}
+{"iter": 1800, "loss": 0.8286, "sec": 611.6}
+{"iter": 2000, "loss": 0.8158, "sec": 686.1}
+[downstream] thrown S512_llm_know_noad s1: PA 99.78 F1 7.03 AP 5.30 IoU 3.64

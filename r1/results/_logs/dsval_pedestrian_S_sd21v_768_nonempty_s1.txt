@@ -1,0 +1,25 @@
+
+===== 2026-12-17 13:27:25 start dsval_pedestrian_S_sd21v_768_nonempty_s1 rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'pedestrian', '--name', 'S_sd21v_768_nonempty_val', '--seed', '1', '--syn', 'sd21v_768/pedestrian/full:road_full_s0:300', '--eval', 'val', '--nonempty']
+[downstream] training items: 192 (real 0, generated {'sd21v_768/pedestrian/full:road_full_s0:300': 192}, subsample 0)
+[downstream] evaluation on val: 90 images
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.2674, "sec": 118.0}
+{"iter": 400, "loss": 0.9634, "sec": 235.7}
+{"iter": 600, "loss": 0.8011, "sec": 351.5}
+{"iter": 800, "loss": 0.6681, "sec": 474.4}
+{"iter": 1000, "loss": 0.6006, "sec": 585.4}
+{"iter": 1200, "loss": 0.5538, "sec": 708.7}
+{"iter": 1400, "loss": 0.5196, "sec": 819.7}
+{"iter": 1600, "loss": 0.4927, "sec": 926.0}
+{"iter": 1800, "loss": 0.4661, "sec": 1005.5}
+{"iter": 2000, "loss": 0.4698, "sec": 1104.0}
+[downstream] pedestrian S_sd21v_768_nonempty_val s1: PA 99.86 F1 66.57 AP 58.54 IoU 49.89

@@ -1,0 +1,3 @@
+
+===== 2026-12-16 14:43:43 start prep_obstacle rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.prep', 'obstacle']
+[obstacle] pool=955 test=1139 -> label=300 test_used=200

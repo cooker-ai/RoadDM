@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\caption{\rev{Downstream IoU (\%) on the real test images when the U-Net is trained only on the same 300 generated $512^2$ images (the routed SD~2.1-base set, sampled with the domain adapter) whose masks are predicted by the seed-0 model of each label branch (U-Net at $768^2$; mean$\pm$s.d. over three seeds).}}
+\label{tab:labelds}
+\singlespacing
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\revbox{%
+\adjustbox{max width=\linewidth}{%
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Label branch & Thrown object & Pedestrian \\
+\midrule
+DiffuMask-style & 4.95$\pm$0.73 & 0.24$\pm$0.26 \\
+DatasetDM-style & 22.29$\pm$2.35 & 0.46$\pm$0.38 \\
+FireDM-style & 20.14$\pm$2.67 & 2.05$\pm$1.68 \\
+Road-Decoder (RoadDM) & 21.92$\pm$2.19 & 2.31$\pm$3.40 \\
+\bottomrule
+\end{tabular}}}
+\end{table}

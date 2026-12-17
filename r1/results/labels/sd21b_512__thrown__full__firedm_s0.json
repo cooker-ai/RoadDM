@@ -1,0 +1,10 @@
+{
+ "set": "sd21b_512/thrown/full",
+ "dec": "firedm_s0",
+ "n": 300,
+ "tau": 0.5,
+ "fg_mean": 0.0003441238403320312,
+ "fg_median": 0.0,
+ "empty_rate": 0.5366666666666666,
+ "sec": 47.2
+}

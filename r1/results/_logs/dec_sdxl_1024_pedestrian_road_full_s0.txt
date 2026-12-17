@@ -1,0 +1,67 @@
+
+===== 2026-12-17 10:01:11 start dec_sdxl_1024_pedestrian_road_full_s0 rev=1 gpu=2 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sdxl', '--res', '1024', '--cat', 'pedestrian', '--dec', 'road_full', '--seed', '0', '--p4', 'vae', '--save']
+[oom] transient CUDA out-of-memory, retry 1/7 in 15s
+[oom] transient CUDA out-of-memory, retry 2/7 in 15s
+[oom] transient CUDA out-of-memory, retry 3/7 in 15s
+[oom] transient CUDA out-of-memory, retry 4/7 in 15s
+[oom] transient CUDA out-of-memory, retry 5/7 in 15s
+[oom] transient CUDA out-of-memory, retry 6/7 in 15s
+[oom] transient CUDA out-of-memory, retry 7/7 in 15s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<work>/code/rdm/train_decoder.py", line 207, in <module>
+    main(sys.argv[1:])
+  File "<work>/code/rdm/train_decoder.py", line 160, in main
+    loss, parts = retry_oom(step)
+                  ^^^^^^^^^^^^^^^
+  File "<work>/code/rdm/oom.py", line 17, in retry_oom
+    return fn(*args, **kw)
+           ^^^^^^^^^^^^^^^
+  File "<work>/code/rdm/train_decoder.py", line 158, in step
+    scaler.scale(loss).backward()
+  File "<work>/env/py/lib/python3.12/site-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "<work>/env/py/lib/python3.12/site-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "<work>/env/py/lib/python3.12/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1024.00 MiB. GPU 0 has a total capacity of 47.99 GiB of which 41.76 GiB is free. Process 38422 has 17179869184.00 GiB memory in use. Of the allocated memory 4.17 GiB is allocated by PyTorch, and 342.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+===== 2026-12-17 11:46:35 start dec_sdxl_1024_pedestrian_road_full_s0 rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sdxl', '--res', '1024', '--cat', 'pedestrian', '--dec', 'road_full', '--seed', '0', '--p4', 'vae', '--save']
+<work>/code/rdm/train_decoder.py:166: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.9908, "bce": 13.7383, "ce": 0.9111, "loss": 15.468, "sec": 3.9}
+{"iter": 100, "dice": 0.1963, "bce": 0.002, "ce": 0.0005, "loss": 0.1989, "sec": 49.4}
+{"iter": 200, "dice": 0.0704, "bce": 0.0025, "ce": 0.0001, "loss": 0.074, "sec": 96.8}
+{"iter": 300, "dice": 0.1526, "bce": 0.0024, "ce": 0.0001, "loss": 0.1554, "sec": 142.5}
+{"iter": 400, "dice": 0.0483, "bce": 0.0016, "ce": 0.0, "loss": 0.0498, "sec": 187.4}
+{"iter": 500, "dice": 0.1132, "bce": 0.0036, "ce": 0.0, "loss": 0.1173, "sec": 233.1}
+{"iter": 600, "dice": 0.2695, "bce": 0.0014, "ce": 0.1661, "loss": 0.1618, "sec": 277.6}
+{"iter": 700, "dice": 0.0248, "bce": 0.0015, "ce": 0.0, "loss": 0.0258, "sec": 322.0}
+{"iter": 800, "dice": 0.0103, "bce": 0.0005, "ce": 0.0, "loss": 0.0117, "sec": 367.4}
+{"iter": 900, "dice": 0.0426, "bce": 0.0009, "ce": 0.0, "loss": 0.0433, "sec": 411.6}
+{"iter": 1000, "dice": 0.5295, "bce": 0.0072, "ce": 0.0, "loss": 0.5363, "sec": 455.5}
+{"iter": 1100, "dice": 0.0132, "bce": 0.0016, "ce": 0.0, "loss": 0.0156, "sec": 502.1}
+{"iter": 1200, "dice": 0.0175, "bce": 0.0009, "ce": 0.0001, "loss": 0.0189, "sec": 548.8}
+{"iter": 1300, "dice": 0.0436, "bce": 0.0007, "ce": 0.0, "loss": 0.0458, "sec": 596.1}
+{"iter": 1400, "dice": 0.0259, "bce": 0.0009, "ce": 0.0, "loss": 0.0264, "sec": 644.0}
+{"iter": 1500, "dice": 0.0781, "bce": 0.0012, "ce": 0.0, "loss": 0.0786, "sec": 691.4}
+{"iter": 1600, "dice": 0.0186, "bce": 0.001, "ce": 0.0, "loss": 0.0195, "sec": 738.8}
+{"iter": 1700, "dice": 0.0154, "bce": 0.0008, "ce": 0.0, "loss": 0.0159, "sec": 785.0}
+{"iter": 1800, "dice": 0.0086, "bce": 0.001, "ce": 0.0, "loss": 0.01, "sec": 832.1}
+{"iter": 1900, "dice": 0.0107, "bce": 0.001, "ce": 0.0, "loss": 0.012, "sec": 881.4}
+{"iter": 2000, "dice": 0.0077, "bce": 0.0008, "ce": 0.0, "loss": 0.0085, "sec": 930.9}
+{"iter": 2100, "dice": 0.0174, "bce": 0.0007, "ce": 0.0, "loss": 0.0184, "sec": 976.9}
+{"iter": 2200, "dice": 0.0065, "bce": 0.0007, "ce": 0.0, "loss": 0.0072, "sec": 1026.1}
+{"iter": 2300, "dice": 0.0067, "bce": 0.0007, "ce": 0.0, "loss": 0.008, "sec": 1075.3}
+{"iter": 2400, "dice": 0.0272, "bce": 0.0021, "ce": 0.0, "loss": 0.0291, "sec": 1123.7}
+{"iter": 2500, "dice": 0.01, "bce": 0.0009, "ce": 0.0, "loss": 0.0098, "sec": 1177.2}
+{"iter": 2600, "dice": 0.0122, "bce": 0.0009, "ce": 0.0, "loss": 0.0131, "sec": 1231.5}
+{"iter": 2700, "dice": 0.0055, "bce": 0.0006, "ce": 0.0, "loss": 0.006, "sec": 1285.9}
+{"iter": 2800, "dice": 0.0117, "bce": 0.0004, "ce": 0.0, "loss": 0.0117, "sec": 1336.3}
+{"iter": 2900, "dice": 0.0166, "bce": 0.0005, "ce": 0.0, "loss": 0.017, "sec": 1385.1}
+{"iter": 3000, "dice": 0.0059, "bce": 0.0009, "ce": 0.0, "loss": 0.0069, "sec": 1438.2}
+[result] pedestrian road_full s0: IoU 50.05 Dice 66.71 BF 38.86 params 14.993M tau 0.5 (24.0 min)

@@ -1,0 +1,52 @@
+
+===== 2026-12-17 12:19:55 start dec_sd21b_512_pedestrian_road_hrca_s0 rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--dec', 'road_hrca', '--seed', '0', '--p4', 'vae']
+<work>/code/rdm/train_decoder.py:166: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.9908, "bce": 13.6873, "ce": 0.6946, "loss": 15.4029, "sec": 2.6}
+{"iter": 100, "dice": 0.4742, "bce": 0.003, "ce": 0.0022, "loss": 0.495, "sec": 26.3}
+{"iter": 200, "dice": 0.0783, "bce": 0.003, "ce": 0.0002, "loss": 0.0802, "sec": 61.0}
+{"iter": 300, "dice": 0.2463, "bce": 0.0048, "ce": 0.0001, "loss": 0.2499, "sec": 96.3}
+{"iter": 400, "dice": 0.0746, "bce": 0.002, "ce": 0.0001, "loss": 0.0783, "sec": 131.2}
+{"iter": 500, "dice": 0.1716, "bce": 0.0052, "ce": 0.0001, "loss": 0.1761, "sec": 166.8}
+{"iter": 600, "dice": 0.1884, "bce": 0.0031, "ce": 0.1663, "loss": 0.1701, "sec": 201.2}
+{"iter": 700, "dice": 0.0163, "bce": 0.002, "ce": 0.0, "loss": 0.0187, "sec": 237.6}
+{"iter": 800, "dice": 0.0301, "bce": 0.0008, "ce": 0.0002, "loss": 0.0302, "sec": 276.4}
+{"iter": 900, "dice": 0.0613, "bce": 0.0012, "ce": 0.0001, "loss": 0.063, "sec": 314.6}
+
+===== 2026-12-17 13:47:50 start dec_sd21b_512_pedestrian_road_hrca_s0 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--dec', 'road_hrca', '--seed', '0', '--p4', 'vae']
+<work>/code/rdm/train_decoder.py:166: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.9908, "bce": 13.6873, "ce": 0.6946, "loss": 15.4029, "sec": 6.1}
+{"iter": 100, "dice": 0.4893, "bce": 0.0035, "ce": 0.0055, "loss": 0.5132, "sec": 35.3}
+{"iter": 200, "dice": 0.0727, "bce": 0.003, "ce": 0.0003, "loss": 0.0789, "sec": 91.6}
+{"iter": 300, "dice": 0.2404, "bce": 0.0045, "ce": 0.0003, "loss": 0.2432, "sec": 130.9}
+{"iter": 400, "dice": 0.0967, "bce": 0.0022, "ce": 0.0001, "loss": 0.0988, "sec": 171.4}
+{"iter": 500, "dice": 0.1513, "bce": 0.0048, "ce": 0.0001, "loss": 0.1529, "sec": 208.6}
+{"iter": 600, "dice": 0.1277, "bce": 0.0011, "ce": 0.0001, "loss": 0.1386, "sec": 246.0}
+{"iter": 700, "dice": 0.0301, "bce": 0.0024, "ce": 0.0001, "loss": 0.0305, "sec": 283.3}
+{"iter": 800, "dice": 0.0319, "bce": 0.0009, "ce": 0.0, "loss": 0.0322, "sec": 311.6}
+{"iter": 900, "dice": 0.0605, "bce": 0.0012, "ce": 0.0001, "loss": 0.0602, "sec": 337.9}
+{"iter": 1000, "dice": 0.0852, "bce": 0.0017, "ce": 0.0, "loss": 0.0863, "sec": 360.8}
+{"iter": 1100, "dice": 0.0203, "bce": 0.003, "ce": 0.0, "loss": 0.023, "sec": 383.7}
+{"iter": 1200, "dice": 0.0187, "bce": 0.0014, "ce": 0.0, "loss": 0.0195, "sec": 411.4}
+{"iter": 1300, "dice": 0.0194, "bce": 0.0007, "ce": 0.0, "loss": 0.021, "sec": 448.2}
+{"iter": 1400, "dice": 0.0673, "bce": 0.0017, "ce": 0.0, "loss": 0.0692, "sec": 484.1}
+{"iter": 1500, "dice": 0.014, "bce": 0.001, "ce": 0.0, "loss": 0.0149, "sec": 508.4}
+{"iter": 1600, "dice": 0.1041, "bce": 0.0025, "ce": 0.0, "loss": 0.1069, "sec": 531.9}
+{"iter": 1700, "dice": 0.0114, "bce": 0.0012, "ce": 0.0, "loss": 0.0128, "sec": 555.4}
+{"iter": 1800, "dice": 0.0134, "bce": 0.0018, "ce": 0.0, "loss": 0.0155, "sec": 580.6}
+{"iter": 1900, "dice": 0.0123, "bce": 0.0016, "ce": 0.0, "loss": 0.0141, "sec": 605.3}
+{"iter": 2000, "dice": 0.0132, "bce": 0.0015, "ce": 0.0, "loss": 0.0148, "sec": 629.2}
+{"iter": 2100, "dice": 0.0174, "bce": 0.0012, "ce": 0.0, "loss": 0.0197, "sec": 651.7}
+{"iter": 2200, "dice": 0.0094, "bce": 0.0012, "ce": 0.0, "loss": 0.0107, "sec": 672.3}
+{"iter": 2300, "dice": 0.0096, "bce": 0.0012, "ce": 0.0, "loss": 0.0109, "sec": 691.1}
+{"iter": 2400, "dice": 0.0143, "bce": 0.0026, "ce": 0.0, "loss": 0.0167, "sec": 709.1}
+{"iter": 2500, "dice": 0.0126, "bce": 0.0015, "ce": 0.0, "loss": 0.0142, "sec": 727.5}
+{"iter": 2600, "dice": 0.017, "bce": 0.0016, "ce": 0.0, "loss": 0.0188, "sec": 745.5}
+{"iter": 2700, "dice": 0.0073, "bce": 0.0012, "ce": 0.0, "loss": 0.0087, "sec": 763.1}
+{"iter": 2800, "dice": 0.0122, "bce": 0.0007, "ce": 0.0, "loss": 0.0134, "sec": 784.4}
+{"iter": 2900, "dice": 0.0186, "bce": 0.0009, "ce": 0.0, "loss": 0.0196, "sec": 807.7}
+{"iter": 3000, "dice": 0.0069, "bce": 0.0015, "ce": 0.0, "loss": 0.0085, "sec": 829.9}
+[result] pedestrian road_hrca s0: IoU 30.79 Dice 47.08 BF 26.22 params 14.928M tau 0.5 (13.8 min)

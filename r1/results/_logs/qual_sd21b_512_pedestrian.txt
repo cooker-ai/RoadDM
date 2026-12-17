@@ -1,0 +1,6 @@
+
+===== 2026-12-17 14:10:16 start qual_sd21b_512_pedestrian rev=3 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sd21b_512/pedestrian/full', '--decs', 'road_full_s0']
+[qual] sd21b_512/pedestrian/full: 12 images
+
+===== 2026-12-17 15:27:30 start qual_sd21b_512_pedestrian rev=4 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sd21b_512/pedestrian/full', '--decs', 'road_full_s0']
+[qual] sd21b_512/pedestrian/full: 12 images

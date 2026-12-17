@@ -1,0 +1,12 @@
+
+===== 2026-12-17 15:17:09 start nnref_pedestrian rev=0 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.nnref', '--cat', 'pedestrian']
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 27587.26it/s]
+[nnref] pedestrian sd21b_512/full: nn 0.948, dup 0.550, 41 distinct label frames
+[nnref] pedestrian sd21b_512/full_noad: nn 0.801, dup 0.000, 0 distinct label frames
+[nnref] pedestrian sd21v_768/full: nn 0.927, dup 0.290, 41 distinct label frames
+[nnref] pedestrian sd21v_768/full_noad: nn 0.794, dup 0.000, 0 distinct label frames
+[nnref] pedestrian sdxl_1024/full: nn 0.927, dup 0.270, 51 distinct label frames
+[nnref] pedestrian sdxl_1024/full_noad: nn 0.864, dup 0.000, 0 distinct label frames
+[nnref] pedestrian: test 0.916/0.015, pool 0.982/0.989

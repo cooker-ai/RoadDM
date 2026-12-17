@@ -1,0 +1,3 @@
+
+===== 2026-12-16 13:30:32 start prep_pothole rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.prep', 'pothole']
+[pothole] pool=390 test=175 -> label=300 test_used=175

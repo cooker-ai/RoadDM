@@ -1,0 +1,23 @@
+
+===== 2026-12-16 14:20:41 start ds_pothole_R300_s0 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'pothole', '--name', 'R300', '--seed', '0', '--real', '300']
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:86: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:86: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:86: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:151: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.436, "sec": 24.4}
+{"iter": 400, "loss": 0.917, "sec": 48.1}
+{"iter": 600, "loss": 0.7004, "sec": 73.3}
+{"iter": 800, "loss": 0.5337, "sec": 95.9}
+{"iter": 1000, "loss": 0.4411, "sec": 119.9}
+{"iter": 1200, "loss": 0.3751, "sec": 143.1}
+{"iter": 1400, "loss": 0.3196, "sec": 167.1}
+{"iter": 1600, "loss": 0.3005, "sec": 191.6}
+{"iter": 1800, "loss": 0.2885, "sec": 214.5}
+{"iter": 2000, "loss": 0.2825, "sec": 237.4}
+[downstream] pothole R300 s0: PA 99.37 F1 63.60 AP 58.23 IoU 46.63

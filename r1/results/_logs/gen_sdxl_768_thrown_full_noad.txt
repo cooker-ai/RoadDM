@@ -1,0 +1,45 @@
+
+===== 2026-12-17 14:35:50 start gen_sdxl_768_thrown_full_noad rev=3 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sdxl', '--res', '768', '--cat', 'thrown', '--pvar', 'full', '--n', '300', '--adapter', 'off', '--tag', '_noad']
+[gen] sdxl_768/thrown/full_noad: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  82%|████████▏ | 161/196 [00:00<00:00, 1607.89it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1645.83it/s]
+
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:01,  3.19it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  30%|██▉       | 155/517 [00:00<00:00, 1540.19it/s][A
+
+Loading weights:  60%|█████▉    | 310/517 [00:00<00:00, 1522.01it/s][A
+
+Loading weights:  93%|█████████▎| 481/517 [00:00<00:00, 1604.78it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1626.25it/s]
+
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:00,  3.46it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:01<00:00,  4.26it/s]
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:01<00:00,  4.24it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  5.09it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.32it/s]
+[gen] sdxl_768/thrown/full_noad 1/300 21.36s/img
+[gen] sdxl_768/thrown/full_noad 21/300 20.53s/img
+[gen] sdxl_768/thrown/full_noad 41/300 20.43s/img
+[gen] sdxl_768/thrown/full_noad 61/300 17.62s/img
+[gen] sdxl_768/thrown/full_noad 81/300 16.05s/img
+[gen] sdxl_768/thrown/full_noad 101/300 15.08s/img
+[gen] sdxl_768/thrown/full_noad 121/300 14.79s/img
+[gen] sdxl_768/thrown/full_noad 141/300 14.76s/img
+[gen] sdxl_768/thrown/full_noad 161/300 14.00s/img
+[gen] sdxl_768/thrown/full_noad 181/300 13.56s/img
+[gen] sdxl_768/thrown/full_noad 201/300 13.00s/img
+[gen] sdxl_768/thrown/full_noad 221/300 12.59s/img
+[gen] sdxl_768/thrown/full_noad 241/300 12.36s/img
+[gen] sdxl_768/thrown/full_noad 261/300 12.20s/img
+[gen] sdxl_768/thrown/full_noad 281/300 12.09s/img
+[gen] done sdxl_768/thrown/full_noad: {'set': 'sdxl_768/thrown/full_noad', 'bb': 'sdxl', 'res': 768, 'cat': 'thrown', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': None, 'adapter_mult': None, 'sec_per_img_mean': 11.912134883387777, 'sec_per_img_sd': 3.943396980234117, 'peak_gb': 7.914068222045898, 'device': 'NVIDIA GeForce RTX 4090'}

@@ -1,0 +1,32 @@
+
+===== 2026-12-17 18:12:20 start agree_pedestrian rev=3 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.agreement', '--cat', 'pedestrian']
+[downstream] training items: 390 (real 390, generated {}, subsample 0)
+[downstream] evaluation on test: 200 images
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.4879, "sec": 73.3}
+{"iter": 400, "loss": 1.0784, "sec": 154.2}
+{"iter": 600, "loss": 0.8747, "sec": 236.4}
+{"iter": 800, "loss": 0.6841, "sec": 322.0}
+{"iter": 1000, "loss": 0.5662, "sec": 402.4}
+{"iter": 1200, "loss": 0.4905, "sec": 483.5}
+{"iter": 1400, "loss": 0.4502, "sec": 563.1}
+{"iter": 1600, "loss": 0.4249, "sec": 661.5}
+{"iter": 1800, "loss": 0.4014, "sec": 757.9}
+{"iter": 2000, "loss": 0.4066, "sec": 853.7}
+{"iter": 2200, "loss": 0.3576, "sec": 949.3}
+{"iter": 2400, "loss": 0.3421, "sec": 1032.4}
+{"iter": 2600, "loss": 0.2977, "sec": 1115.3}
+{"iter": 2800, "loss": 0.242, "sec": 1202.3}
+{"iter": 3000, "loss": 0.2319, "sec": 1281.2}
+[downstream] pedestrian REF_pool390 s0: PA 99.69 F1 21.59 AP 14.40 IoU 12.10
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+[agree] pedestrian: IoU 15.49 Dice 26.83 BF 59.65 (ref test IoU 12.10)

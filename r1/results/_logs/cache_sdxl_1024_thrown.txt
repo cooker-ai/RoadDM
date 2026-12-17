@@ -1,0 +1,80 @@
+    z = vae.encode(x).latent_dist.mean
+        ^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/utils/accelerate_utils.py", line 40, in wrapper
+    return method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl.py", line 190, in encode
+    h = self._encode(x)
+        ^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl.py", line 164, in _encode
+    enc = self.encoder(x)
+          ^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/autoencoders/vae.py", line 170, in forward
+    sample = down_block(sample)
+             ^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/unets/unet_2d_blocks.py", line 1442, in forward
+    hidden_states = resnet(hidden_states, temb=None)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/resnet.py", line 326, in forward
+    hidden_states = self.norm1(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/normalization.py", line 327, in forward
+    return F.group_norm(input, self.num_groups, self.weight, self.bias, self.eps)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/functional.py", line 2990, in group_norm
+    return torch.group_norm(
+           ^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1024.00 MiB. GPU 0 has a total capacity of 47.99 GiB of which 37.43 GiB is free. Process 2203615 has 17179869184.00 GiB memory in use. Process 2203760 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 8.59 GiB is allocated by PyTorch, and 277.33 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+===== 2026-12-16 22:35:46 start cache_sdxl_1024_thrown rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sdxl', '--res', '1024', '--cats', 'thrown']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:05,  1.12it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  39%|███▉      | 201/517 [00:00<00:00, 1995.32it/s][A
+
+Loading weights:  80%|███████▉  | 412/517 [00:00<00:00, 2051.31it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 2083.97it/s]
+
+Loading pipeline components...:  29%|██▊       | 2/7 [00:01<00:03,  1.60it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 2053.08it/s]
+
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:00,  3.54it/s]
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:01<00:00,  5.64it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.11it/s]
+[cache] sdxl@1024 thrown: 4/500 1.00s/img
+[cache] sdxl@1024 thrown: 104/500 0.57s/img
+[cache] sdxl@1024 thrown: 204/500 0.56s/img
+[cache] sdxl@1024 thrown: 304/500 0.58s/img
+[cache] sdxl@1024 thrown: 404/500 0.59s/img
+[cache] done <work>/cache/sdxl_1024_t1/thrown {'backbone': 'sdxl', 'res': 1024, 't_tap': 1, 'prompt': 'a highway surveillance camera photo of debris lying in a lane', 'n': 500, 'in_ch': [1280, 640, 320], 'strides': [16, 8, 8], 'text_dim': 2048, 'sec_per_img': 0.5981439533233642, 'z0': True}

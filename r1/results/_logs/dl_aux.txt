@@ -1,0 +1,35 @@
+
+===== 2026-12-16 13:23:29 start dl_aux rev=0 gpu=None cmd=['python3', '<work>/code/setup/fetch.py', '<work>/code/setup/manifest_models.json', '<work>', '--only', 'openai/clip-vit-base-patch32:', 'smp-hub/resnet34.imagenet:', 'inception-2015-12-05']
+13:23:30 rate limit 2.80 MB/s, 57 items
+13:23:30 [get] openai/clip-vit-base-patch32:config.json <- https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json (try 1)
+13:23:31 [ok] openai/clip-vit-base-patch32:config.json 0.0 MB
+13:23:31 [get] openai/clip-vit-base-patch32:merges.txt <- https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/merges.txt (try 1)
+13:23:33 [ok] openai/clip-vit-base-patch32:merges.txt 0.5 MB
+13:23:33 [get] openai/clip-vit-base-patch32:preprocessor_config.json <- https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json (try 1)
+13:23:35 [ok] openai/clip-vit-base-patch32:preprocessor_config.json 0.0 MB
+13:23:35 [get] openai/clip-vit-base-patch32:pytorch_model.bin <- https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin (try 1)
+13:24:06   pytorch_model.bin.part: 84.1 MB 13.9% @ 2.80 MB/s
+13:24:36   pytorch_model.bin.part: 165.4 MB 27.3% @ 2.75 MB/s
+13:25:06   pytorch_model.bin.part: 249.6 MB 41.2% @ 2.77 MB/s
+13:25:36   pytorch_model.bin.part: 333.7 MB 55.1% @ 2.78 MB/s
+13:26:06   pytorch_model.bin.part: 417.9 MB 69.0% @ 2.78 MB/s
+13:26:37   pytorch_model.bin.part: 502.0 MB 82.9% @ 2.78 MB/s
+13:27:07   pytorch_model.bin.part: 586.2 MB 96.8% @ 2.79 MB/s
+13:27:16 [ok] openai/clip-vit-base-patch32:pytorch_model.bin 605.2 MB
+13:27:16 [get] openai/clip-vit-base-patch32:special_tokens_map.json <- https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/special_tokens_map.json (try 1)
+13:27:17 [ok] openai/clip-vit-base-patch32:special_tokens_map.json 0.0 MB
+13:27:17 [get] openai/clip-vit-base-patch32:tokenizer.json <- https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer.json (try 1)
+13:27:20 [ok] openai/clip-vit-base-patch32:tokenizer.json 2.2 MB
+13:27:20 [get] openai/clip-vit-base-patch32:tokenizer_config.json <- https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json (try 1)
+13:27:21 [ok] openai/clip-vit-base-patch32:tokenizer_config.json 0.0 MB
+13:27:21 [get] openai/clip-vit-base-patch32:vocab.json <- https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/vocab.json (try 1)
+13:27:23 [ok] openai/clip-vit-base-patch32:vocab.json 0.9 MB
+13:27:23 [get] smp-hub/resnet34.imagenet:config.json <- https://huggingface.co/smp-hub/resnet34.imagenet/resolve/main/config.json (try 1)
+13:27:25 [ok] smp-hub/resnet34.imagenet:config.json 0.0 MB
+13:27:25 [get] smp-hub/resnet34.imagenet:model.safetensors <- https://huggingface.co/smp-hub/resnet34.imagenet/resolve/main/model.safetensors (try 1)
+13:27:57   model.safetensors.part: 84.1 MB 96.4% @ 2.80 MB/s
+13:27:58 [ok] smp-hub/resnet34.imagenet:model.safetensors 87.3 MB
+13:27:58 [get] inception-2015-12-05 <- https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth (try 1)
+13:28:29   weights-inception-2015-12-05-6726825d.pth.part: 84.1 MB 88.0% @ 2.80 MB/s
+13:28:33 [ok] inception-2015-12-05 95.6 MB
+13:28:33 ALL OK

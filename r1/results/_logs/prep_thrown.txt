@@ -1,0 +1,19 @@
+
+===== 2026-12-16 19:01:39 start prep_thrown rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.prep_v3', 'thrown']
+
+Loading weights:   0%|          | 0/594 [00:00<?, ?it/s]
+Loading weights:  36%|███▌      | 212/594 [00:00<00:00, 2106.50it/s]
+Loading weights:  71%|███████   | 423/594 [00:00<00:00, 1936.91it/s]
+Loading weights: 100%|██████████| 594/594 [00:00<00:00, 1932.41it/s]
+[thrown] train 1/891 kept 1
+[thrown] train 101/891 kept 98
+[thrown] train 201/891 kept 191
+[thrown] train 301/891 kept 283
+[thrown] train 401/891 kept 381
+[thrown] train 501/891 kept 477
+[thrown] train 601/891 kept 573
+[thrown] train 801/891 kept 771
+[thrown] test 1/260 kept 1
+[thrown] test 101/260 kept 95
+[thrown] test 201/260 kept 194
+[thrown] pool=860 test=253 -> label=300 test_used=200

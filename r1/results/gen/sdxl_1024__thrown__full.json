@@ -1,0 +1,15 @@
+{
+ "set": "sdxl_1024/thrown/full",
+ "bb": "sdxl",
+ "res": 1024,
+ "cat": "thrown",
+ "pvar": "full",
+ "n": 300,
+ "steps": 60,
+ "adapter": "1a6ceb33643cf557e51e55fcd90b1d2a5694d0ad",
+ "adapter_mult": 1.0,
+ "sec_per_img_mean": 9.147891081419568,
+ "sec_per_img_sd": 0.29468277467060844,
+ "peak_gb": 8.953290939331055,
+ "device": "NVIDIA GeForce RTX 4090"
+}

@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\caption{\rev{Component ablation of RoadPrompt at $512^2$ (frozen SD~2.1-base without the domain adapter, whose training captions resemble the brief request; 300 images per set, Road-Decoder masks). KID$\times$1000 against the real test images (lower is better), camera agreement CA and yield (\%, Section~\ref{sec:protocol}), and downstream IoU (\%, U-Net at $768^2$) with the 300 synthetic images only (mean$\pm$s.d., three seeds). Words: mean content words per prompt; LLM: the large language model of RoadPrompt (Qwen2.5-7B-Instruct); the schema includes the format check.}}
+\label{tab:promptsource}
+\singlespacing
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\revbox{%
+\adjustbox{max width=\linewidth}{%
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+\multirow{2}{*}{Prompt condition} & \multirow{2}{*}{Words} & \multicolumn{4}{c}{Thrown object} & \multicolumn{4}{c}{Pedestrian} \\
+\cmidrule(lr){3-6}\cmidrule(l){7-10}
+ & & KID & CA & Yield & IoU & KID & CA & Yield & IoU \\
+\midrule
+Brief request & 16.0 & 71.7 & 84.3 & 37.7 & 10.9$\pm$8.3 & 148.7 & 91.7 & 50.0 & 5.0$\pm$1.4 \\
+LLM rewrite & 16.4 & 78.9 & 89.0 & 45.3 & 9.4$\pm$3.9 & 151.2 & 91.3 & 39.7 & 14.0$\pm$3.4 \\
+LLM + schema & 24.0 & 63.8 & 87.0 & 42.0 & 11.2$\pm$1.6 & 153.9 & 89.3 & 54.3 & 11.9$\pm$7.1 \\
+LLM + knowledge & 22.8 & 63.4 & 81.3 & 59.7 & 4.8$\pm$1.2 & 126.7 & 92.0 & 58.0 & 5.3$\pm$2.6 \\
+RoadPrompt (full) & 28.5 & 66.5 & 81.0 & 42.7 & 12.4$\pm$3.1 & 146.9 & 90.7 & 55.3 & 12.7$\pm$2.8 \\
+\bottomrule
+\end{tabular}}}
+\end{table}

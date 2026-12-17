@@ -1,0 +1,15 @@
+{
+ "set": "sd21v_1024/pedestrian/full_noad",
+ "bb": "sd21v",
+ "res": 1024,
+ "cat": "pedestrian",
+ "pvar": "full",
+ "n": 300,
+ "steps": 60,
+ "adapter": null,
+ "adapter_mult": null,
+ "sec_per_img_mean": 13.059329624144024,
+ "sec_per_img_sd": 2.136210194100122,
+ "peak_gb": 4.806326389312744,
+ "device": "NVIDIA GeForce RTX 4090"
+}

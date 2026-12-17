@@ -1,0 +1,37 @@
+
+===== 2026-12-16 15:55:31 start dec_sd21b_512_pothole_firedm_s1 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pothole', '--dec', 'firedm', '--seed', '1']
+<work>/code/rdm/decoders.py:418: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  parts["total"] = float(total)
+{"iter": 1, "total": 93.1355, "loss": 93.1355, "sec": 11.8}
+{"iter": 100, "total": 12.8238, "loss": 12.8238, "sec": 26.9}
+{"iter": 200, "total": 7.4365, "loss": 7.4365, "sec": 42.6}
+{"iter": 300, "total": 17.5548, "loss": 17.5548, "sec": 57.9}
+{"iter": 400, "total": 34.7754, "loss": 34.7754, "sec": 73.6}
+{"iter": 500, "total": 7.1696, "loss": 7.1696, "sec": 89.0}
+{"iter": 600, "total": 12.8187, "loss": 12.8187, "sec": 104.2}
+{"iter": 700, "total": 8.9354, "loss": 8.9354, "sec": 119.5}
+{"iter": 800, "total": 6.2631, "loss": 6.2631, "sec": 134.9}
+{"iter": 900, "total": 4.3986, "loss": 4.3986, "sec": 149.0}
+{"iter": 1000, "total": 7.962, "loss": 7.962, "sec": 164.6}
+{"iter": 1100, "total": 2.5063, "loss": 2.5063, "sec": 179.6}
+{"iter": 1200, "total": 5.4923, "loss": 5.4923, "sec": 193.7}
+{"iter": 1300, "total": 4.4673, "loss": 4.4673, "sec": 209.4}
+{"iter": 1400, "total": 5.8904, "loss": 5.8904, "sec": 224.5}
+{"iter": 1500, "total": 4.2715, "loss": 4.2715, "sec": 239.3}
+{"iter": 1600, "total": 2.5517, "loss": 2.5517, "sec": 255.3}
+{"iter": 1700, "total": 14.7388, "loss": 14.7388, "sec": 272.9}
+{"iter": 1800, "total": 3.2071, "loss": 3.2071, "sec": 288.5}
+{"iter": 1900, "total": 2.2079, "loss": 2.2079, "sec": 305.4}
+{"iter": 2000, "total": 1.515, "loss": 1.515, "sec": 321.1}
+{"iter": 2100, "total": 2.5637, "loss": 2.5637, "sec": 338.0}
+{"iter": 2200, "total": 4.4698, "loss": 4.4698, "sec": 355.7}
+{"iter": 2300, "total": 2.522, "loss": 2.522, "sec": 371.9}
+{"iter": 2400, "total": 1.579, "loss": 1.579, "sec": 387.1}
+{"iter": 2500, "total": 3.7638, "loss": 3.7638, "sec": 402.5}
+{"iter": 2600, "total": 2.989, "loss": 2.989, "sec": 418.4}
+{"iter": 2700, "total": 6.5633, "loss": 6.5633, "sec": 434.1}
+{"iter": 2800, "total": 3.1706, "loss": 3.1706, "sec": 451.5}
+{"iter": 2900, "total": 2.8202, "loss": 2.8202, "sec": 466.4}
+{"iter": 3000, "total": 1.5252, "loss": 1.5252, "sec": 481.4}
+[result] pothole firedm s1: IoU 38.06 Dice 55.14 BF 37.87 params 13.622M tau 0.5 (8.0 min)

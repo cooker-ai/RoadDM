@@ -1,0 +1,15 @@
+{
+ "set": "sdxl_512/pedestrian/full_noad",
+ "bb": "sdxl",
+ "res": 512,
+ "cat": "pedestrian",
+ "pvar": "full",
+ "n": 300,
+ "steps": 60,
+ "adapter": null,
+ "adapter_mult": null,
+ "sec_per_img_mean": 5.988984083969321,
+ "sec_per_img_sd": 0.6223357368744888,
+ "peak_gb": 7.17176628112793,
+ "device": "NVIDIA GeForce RTX 4090"
+}

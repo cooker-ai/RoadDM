@@ -1,0 +1,37 @@
+
+===== 2026-12-16 13:40:29 start gen_sd21b_512_crack_full rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'crack', '--pvar', 'full', '--n', '300']
+[gen] sd21b_512/crack/full: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  7.10it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00,  7.68it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  3.05it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  43%|████▎     | 161/372 [00:00<00:00, 1524.02it/s][A
+
+Loading weights:  87%|████████▋ | 322/372 [00:00<00:00, 1571.84it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1610.98it/s]
+
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.72it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.54it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.36it/s]
+[gen] sd21b_512/crack/full 1/300 4.72s/img
+[gen] sd21b_512/crack/full 21/300 3.41s/img
+[gen] sd21b_512/crack/full 41/300 3.35s/img
+[gen] sd21b_512/crack/full 61/300 3.32s/img
+[gen] sd21b_512/crack/full 81/300 3.33s/img
+[gen] sd21b_512/crack/full 101/300 3.32s/img
+[gen] sd21b_512/crack/full 121/300 3.32s/img
+[gen] sd21b_512/crack/full 141/300 3.53s/img
+[gen] sd21b_512/crack/full 161/300 3.82s/img
+[gen] sd21b_512/crack/full 181/300 4.05s/img
+[gen] sd21b_512/crack/full 201/300 4.23s/img
+[gen] sd21b_512/crack/full 221/300 4.38s/img
+[gen] sd21b_512/crack/full 241/300 4.50s/img
+[gen] sd21b_512/crack/full 261/300 4.50s/img
+[gen] sd21b_512/crack/full 281/300 4.44s/img
+[gen] done sd21b_512/crack/full: {'set': 'sd21b_512/crack/full', 'bb': 'sd21b', 'res': 512, 'cat': 'crack', 'pvar': 'full', 'n': 300, 'steps': 60, 'sec_per_img_mean': 4.537685771916537, 'sec_per_img_sd': 1.2759187353695043, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

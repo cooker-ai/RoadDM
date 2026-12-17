@@ -1,0 +1,10 @@
+{
+ "set": "sd21b_512/thrown/llm_schema_noad",
+ "dec": "road_full_s0",
+ "n": 300,
+ "tau": 0.5,
+ "fg_mean": 0.00030934651692708333,
+ "fg_median": 0.0,
+ "empty_rate": 0.58,
+ "sec": 49.1
+}

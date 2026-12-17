@@ -1,0 +1,58 @@
+
+===== 2026-12-16 13:30:32 start dl_crack rev=0 gpu=None cmd=['python3', '<work>/code/setup/fetch.py', '<work>/code/setup/manifest_data.json', '<work>', '--only', 'rimvydasrub/crackseg9k:']
+13:30:32 rate limit 2.80 MB/s, 512 items
+13:30:32 [get] rimvydasrub/crackseg9k:README.md <- https://huggingface.co/datasets/rimvydasrub/crackseg9k/resolve/main/README.md (try 1)
+13:30:33 [ok] rimvydasrub/crackseg9k:README.md 0.0 MB
+13:30:33 [get] rimvydasrub/crackseg9k:data/test.parquet <- https://huggingface.co/datasets/rimvydasrub/crackseg9k/resolve/main/data/test.parquet (try 1)
+13:31:05   test.parquet.part: 84.1 MB 10.1% @ 2.80 MB/s
+13:31:35   test.parquet.part: 168.3 MB 20.1% @ 2.80 MB/s
+13:32:05   test.parquet.part: 252.4 MB 30.2% @ 2.80 MB/s
+13:32:35   test.parquet.part: 336.6 MB 40.2% @ 2.80 MB/s
+13:33:05   test.parquet.part: 420.7 MB 50.3% @ 2.80 MB/s
+13:33:35   test.parquet.part: 505.2 MB 60.4% @ 2.80 MB/s
+13:34:05   test.parquet.part: 589.3 MB 70.5% @ 2.80 MB/s
+13:34:35   test.parquet.part: 673.4 MB 80.5% @ 2.80 MB/s
+13:35:05   test.parquet.part: 757.6 MB 90.6% @ 2.80 MB/s
+13:35:37 [ok] rimvydasrub/crackseg9k:data/test.parquet 836.4 MB
+13:35:37 [get] rimvydasrub/crackseg9k:data/train.parquet <- https://huggingface.co/datasets/rimvydasrub/crackseg9k/resolve/main/data/train.parquet (try 1)
+13:36:09   train.parquet.part: 83.9 MB 2.5% @ 2.79 MB/s
+13:36:39   train.parquet.part: 168.0 MB 5.0% @ 2.80 MB/s
+13:37:09   train.parquet.part: 252.2 MB 7.5% @ 2.80 MB/s
+13:37:39   train.parquet.part: 336.3 MB 10.0% @ 2.80 MB/s
+13:38:09   train.parquet.part: 420.5 MB 12.5% @ 2.80 MB/s
+13:38:39   train.parquet.part: 504.6 MB 15.0% @ 2.80 MB/s
+13:39:09   train.parquet.part: 589.0 MB 17.5% @ 2.80 MB/s
+13:39:39   train.parquet.part: 673.2 MB 20.0% @ 2.80 MB/s
+13:40:09   train.parquet.part: 757.3 MB 22.5% @ 2.80 MB/s
+13:40:39   train.parquet.part: 841.5 MB 25.1% @ 2.80 MB/s
+13:41:09   train.parquet.part: 925.6 MB 27.6% @ 2.80 MB/s
+13:41:39   train.parquet.part: 1009.8 MB 30.1% @ 2.80 MB/s
+13:42:10   train.parquet.part: 1093.9 MB 32.6% @ 2.80 MB/s
+13:42:40   train.parquet.part: 1178.1 MB 35.1% @ 2.80 MB/s
+13:43:10   train.parquet.part: 1262.2 MB 37.6% @ 2.80 MB/s
+13:43:40   train.parquet.part: 1346.4 MB 40.1% @ 2.80 MB/s
+13:44:10   train.parquet.part: 1430.5 MB 42.6% @ 2.80 MB/s
+13:44:40   train.parquet.part: 1514.7 MB 45.1% @ 2.80 MB/s
+13:45:10   train.parquet.part: 1598.8 MB 47.6% @ 2.80 MB/s
+13:45:40   train.parquet.part: 1683.0 MB 50.1% @ 2.80 MB/s
+13:46:10   train.parquet.part: 1767.1 MB 52.6% @ 2.80 MB/s
+13:46:40   train.parquet.part: 1851.3 MB 55.1% @ 2.80 MB/s
+13:47:10   train.parquet.part: 1935.4 MB 57.6% @ 2.80 MB/s
+13:47:40   train.parquet.part: 2019.6 MB 60.1% @ 2.80 MB/s
+13:48:10   train.parquet.part: 2103.7 MB 62.6% @ 2.80 MB/s
+13:48:40   train.parquet.part: 2187.9 MB 65.1% @ 2.80 MB/s
+13:49:10   train.parquet.part: 2272.0 MB 67.6% @ 2.80 MB/s
+13:49:40   train.parquet.part: 2356.2 MB 70.1% @ 2.80 MB/s
+13:50:10   train.parquet.part: 2440.3 MB 72.6% @ 2.80 MB/s
+13:50:40   train.parquet.part: 2524.4 MB 75.2% @ 2.80 MB/s
+13:51:11   train.parquet.part: 2608.6 MB 77.7% @ 2.80 MB/s
+13:51:41   train.parquet.part: 2692.7 MB 80.2% @ 2.80 MB/s
+13:52:11   train.parquet.part: 2776.9 MB 82.7% @ 2.80 MB/s
+13:52:41   train.parquet.part: 2861.0 MB 85.2% @ 2.80 MB/s
+13:53:11   train.parquet.part: 2945.2 MB 87.7% @ 2.80 MB/s
+13:53:41   train.parquet.part: 3029.3 MB 90.2% @ 2.80 MB/s
+13:54:11   train.parquet.part: 3113.5 MB 92.7% @ 2.80 MB/s
+13:54:41   train.parquet.part: 3197.6 MB 95.2% @ 2.80 MB/s
+13:55:11   train.parquet.part: 3281.8 MB 97.7% @ 2.80 MB/s
+13:55:54 [ok] rimvydasrub/crackseg9k:data/train.parquet 3359.0 MB
+13:55:54 ALL OK

@@ -1,0 +1,37 @@
+
+===== 2026-12-16 14:53:21 start dec_sd21b_512_crack_firedm_s0 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'crack', '--dec', 'firedm', '--seed', '0', '--save']
+<work>/code/rdm/decoders.py:399: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  parts["total"] = float(total)
+{"iter": 1, "total": 76.9944, "loss": 76.9944, "sec": 14.7}
+{"iter": 100, "total": 12.3975, "loss": 12.3975, "sec": 29.8}
+{"iter": 200, "total": 24.3172, "loss": 24.3172, "sec": 44.6}
+{"iter": 300, "total": 18.4774, "loss": 18.4774, "sec": 60.5}
+{"iter": 400, "total": 11.9995, "loss": 11.9995, "sec": 76.3}
+{"iter": 500, "total": 11.2903, "loss": 11.2903, "sec": 92.1}
+{"iter": 600, "total": 10.1277, "loss": 10.1277, "sec": 107.4}
+{"iter": 700, "total": 14.0843, "loss": 14.0843, "sec": 127.1}
+{"iter": 800, "total": 18.7789, "loss": 18.7789, "sec": 141.0}
+{"iter": 900, "total": 12.6523, "loss": 12.6523, "sec": 156.6}
+{"iter": 1000, "total": 9.4578, "loss": 9.4578, "sec": 171.3}
+{"iter": 1100, "total": 6.4089, "loss": 6.4089, "sec": 186.1}
+{"iter": 1200, "total": 7.4047, "loss": 7.4047, "sec": 200.3}
+{"iter": 1300, "total": 4.4598, "loss": 4.4598, "sec": 215.7}
+{"iter": 1400, "total": 6.0131, "loss": 6.0131, "sec": 231.0}
+{"iter": 1500, "total": 4.2867, "loss": 4.2867, "sec": 245.3}
+{"iter": 1600, "total": 6.693, "loss": 6.693, "sec": 260.3}
+{"iter": 1700, "total": 4.2713, "loss": 4.2713, "sec": 276.1}
+{"iter": 1800, "total": 19.684, "loss": 19.684, "sec": 291.8}
+{"iter": 1900, "total": 4.4361, "loss": 4.4361, "sec": 308.2}
+{"iter": 2000, "total": 6.3488, "loss": 6.3488, "sec": 323.6}
+{"iter": 2100, "total": 3.5939, "loss": 3.5939, "sec": 339.4}
+{"iter": 2200, "total": 8.4284, "loss": 8.4284, "sec": 354.9}
+{"iter": 2300, "total": 5.2401, "loss": 5.2401, "sec": 370.1}
+{"iter": 2400, "total": 4.5795, "loss": 4.5795, "sec": 386.3}
+{"iter": 2500, "total": 9.6902, "loss": 9.6902, "sec": 401.8}
+{"iter": 2600, "total": 5.3213, "loss": 5.3213, "sec": 416.9}
+{"iter": 2700, "total": 5.9619, "loss": 5.9619, "sec": 432.9}
+{"iter": 2800, "total": 3.6369, "loss": 3.6369, "sec": 447.9}
+{"iter": 2900, "total": 5.0764, "loss": 5.0764, "sec": 464.2}
+{"iter": 3000, "total": 2.6922, "loss": 2.6922, "sec": 479.8}
+[result] crack firedm s0: IoU 48.46 Dice 65.28 BF 39.35 params 13.622M tau 0.5 (8.0 min)

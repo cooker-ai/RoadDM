@@ -1,0 +1,80 @@
+===== 2026-12-16 14:00:59 start dl_laf rev=0 gpu=None cmd=['python3', '<work>/code/setup/fetch.py', '<work>/code/setup/manifest_data.json', '<work>', '--only', 'kumuji/lost_and_found:']
+14:00:59 rate limit 2.80 MB/s, 512 items
+14:00:59 [get] kumuji/lost_and_found:README.md <- https://huggingface.co/datasets/kumuji/lost_and_found/resolve/main/README.md (try 1)
+14:01:01 [ok] kumuji/lost_and_found:README.md 0.0 MB
+14:01:01 [get] kumuji/lost_and_found:gtCoarse.zip <- https://huggingface.co/datasets/kumuji/lost_and_found/resolve/main/gtCoarse.zip (try 1)
+14:01:16 [ok] kumuji/lost_and_found:gtCoarse.zip 37.8 MB
+14:01:16 [get] kumuji/lost_and_found:labels.py <- https://huggingface.co/datasets/kumuji/lost_and_found/resolve/main/labels.py (try 1)
+14:01:18 [ok] kumuji/lost_and_found:labels.py 0.0 MB
+14:01:18 [get] kumuji/lost_and_found:leftImg8bit.zip <- https://huggingface.co/datasets/kumuji/lost_and_found/resolve/main/leftImg8bit.zip (try 1)
+14:01:49   leftImg8bit.zip.part: 84.1 MB 1.5% @ 2.80 MB/s
+14:02:19   leftImg8bit.zip.part: 168.3 MB 2.9% @ 2.80 MB/s
+14:02:49   leftImg8bit.zip.part: 252.4 MB 4.4% @ 2.80 MB/s
+14:03:19   leftImg8bit.zip.part: 336.6 MB 5.8% @ 2.80 MB/s
+14:03:49   leftImg8bit.zip.part: 420.7 MB 7.3% @ 2.80 MB/s
+14:04:20   leftImg8bit.zip.part: 504.9 MB 8.7% @ 2.80 MB/s
+14:04:50   leftImg8bit.zip.part: 589.0 MB 10.2% @ 2.80 MB/s
+14:05:20   leftImg8bit.zip.part: 673.2 MB 11.6% @ 2.80 MB/s
+14:05:50   leftImg8bit.zip.part: 757.3 MB 13.1% @ 2.80 MB/s
+14:06:20   leftImg8bit.zip.part: 841.5 MB 14.5% @ 2.80 MB/s
+14:06:50   leftImg8bit.zip.part: 925.6 MB 16.0% @ 2.80 MB/s
+14:07:20   leftImg8bit.zip.part: 1009.8 MB 17.4% @ 2.80 MB/s
+14:07:50   leftImg8bit.zip.part: 1093.9 MB 18.9% @ 2.80 MB/s
+14:08:20   leftImg8bit.zip.part: 1178.1 MB 20.3% @ 2.80 MB/s
+14:08:50   leftImg8bit.zip.part: 1262.2 MB 21.8% @ 2.80 MB/s
+14:09:20   leftImg8bit.zip.part: 1346.4 MB 23.2% @ 2.80 MB/s
+14:09:50   leftImg8bit.zip.part: 1430.5 MB 24.7% @ 2.80 MB/s
+14:10:20   leftImg8bit.zip.part: 1514.7 MB 26.1% @ 2.80 MB/s
+14:10:50   leftImg8bit.zip.part: 1595.9 MB 27.5% @ 2.79 MB/s
+14:11:20   leftImg8bit.zip.part: 1679.3 MB 28.9% @ 2.79 MB/s
+14:11:50   leftImg8bit.zip.part: 1763.4 MB 30.4% @ 2.79 MB/s
+14:12:20   leftImg8bit.zip.part: 1847.6 MB 31.8% @ 2.79 MB/s
+14:12:51   leftImg8bit.zip.part: 1931.7 MB 33.3% @ 2.79 MB/s
+14:13:21   leftImg8bit.zip.part: 2015.9 MB 34.7% @ 2.79 MB/s
+14:13:51   leftImg8bit.zip.part: 2100.0 MB 36.2% @ 2.79 MB/s
+14:14:21   leftImg8bit.zip.part: 2184.2 MB 37.6% @ 2.79 MB/s
+14:14:51   leftImg8bit.zip.part: 2268.3 MB 39.1% @ 2.80 MB/s
+14:15:21   leftImg8bit.zip.part: 2352.5 MB 40.5% @ 2.80 MB/s
+14:15:51   leftImg8bit.zip.part: 2436.6 MB 42.0% @ 2.80 MB/s
+14:16:21   leftImg8bit.zip.part: 2520.8 MB 43.4% @ 2.80 MB/s
+14:16:51   leftImg8bit.zip.part: 2604.9 MB 44.9% @ 2.80 MB/s
+14:17:21   leftImg8bit.zip.part: 2689.1 MB 46.3% @ 2.80 MB/s
+14:17:51   leftImg8bit.zip.part: 2773.2 MB 47.8% @ 2.80 MB/s
+14:18:21   leftImg8bit.zip.part: 2857.4 MB 49.2% @ 2.80 MB/s
+14:18:51   leftImg8bit.zip.part: 2941.5 MB 50.7% @ 2.80 MB/s
+14:19:21   leftImg8bit.zip.part: 3025.7 MB 52.1% @ 2.80 MB/s
+14:19:51   leftImg8bit.zip.part: 3109.8 MB 53.6% @ 2.80 MB/s
+14:20:21   leftImg8bit.zip.part: 3194.0 MB 55.0% @ 2.80 MB/s
+14:20:51   leftImg8bit.zip.part: 3278.1 MB 56.5% @ 2.80 MB/s
+14:21:21   leftImg8bit.zip.part: 3362.3 MB 57.9% @ 2.80 MB/s
+14:21:52   leftImg8bit.zip.part: 3446.4 MB 59.4% @ 2.80 MB/s
+14:22:22   leftImg8bit.zip.part: 3530.6 MB 60.8% @ 2.80 MB/s
+14:22:52   leftImg8bit.zip.part: 3613.9 MB 62.3% @ 2.79 MB/s
+14:23:23   leftImg8bit.zip.part: 3698.1 MB 63.7% @ 2.79 MB/s
+14:23:53   leftImg8bit.zip.part: 3781.2 MB 65.2% @ 2.79 MB/s
+14:24:23   leftImg8bit.zip.part: 3865.3 MB 66.6% @ 2.79 MB/s
+14:24:53   leftImg8bit.zip.part: 3939.8 MB 67.9% @ 2.79 MB/s
+14:25:23   leftImg8bit.zip.part: 4023.1 MB 69.3% @ 2.79 MB/s
+14:25:53   leftImg8bit.zip.part: 4107.3 MB 70.8% @ 2.79 MB/s
+14:26:23   leftImg8bit.zip.part: 4191.4 MB 72.2% @ 2.79 MB/s
+14:26:53   leftImg8bit.zip.part: 4275.6 MB 73.7% @ 2.79 MB/s
+14:27:23   leftImg8bit.zip.part: 4356.8 MB 75.1% @ 2.79 MB/s
+14:27:53   leftImg8bit.zip.part: 4441.0 MB 76.5% @ 2.79 MB/s
+14:28:23   leftImg8bit.zip.part: 4525.1 MB 78.0% @ 2.79 MB/s
+14:28:53   leftImg8bit.zip.part: 4609.3 MB 79.4% @ 2.79 MB/s
+14:29:23   leftImg8bit.zip.part: 4693.4 MB 80.9% @ 2.79 MB/s
+14:29:53   leftImg8bit.zip.part: 4777.6 MB 82.3% @ 2.79 MB/s
+14:30:23   leftImg8bit.zip.part: 4861.7 MB 83.8% @ 2.79 MB/s
+14:30:53   leftImg8bit.zip.part: 4945.9 MB 85.2% @ 2.79 MB/s
+14:31:23   leftImg8bit.zip.part: 5030.0 MB 86.7% @ 2.79 MB/s
+14:31:53   leftImg8bit.zip.part: 5114.2 MB 88.1% @ 2.79 MB/s
+14:32:23   leftImg8bit.zip.part: 5198.3 MB 89.6% @ 2.79 MB/s
+14:32:54   leftImg8bit.zip.part: 5282.5 MB 91.0% @ 2.79 MB/s
+14:33:24   leftImg8bit.zip.part: 5366.1 MB 92.5% @ 2.79 MB/s
+14:33:54   leftImg8bit.zip.part: 5450.8 MB 93.9% @ 2.79 MB/s
+14:34:24   leftImg8bit.zip.part: 5534.9 MB 95.4% @ 2.79 MB/s
+14:34:54   leftImg8bit.zip.part: 5619.1 MB 96.8% @ 2.79 MB/s
+14:35:24   leftImg8bit.zip.part: 5703.2 MB 98.3% @ 2.79 MB/s
+14:35:54   leftImg8bit.zip.part: 5787.4 MB 99.7% @ 2.79 MB/s
+14:36:29 [ok] kumuji/lost_and_found:leftImg8bit.zip 5803.0 MB
+14:36:29 ALL OK

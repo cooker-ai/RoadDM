@@ -1,0 +1,37 @@
+
+===== 2026-12-17 14:16:34 start gen_sd21b_512_thrown_llm_schema_noad rev=3 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'llm_schema', '--n', '300', '--adapter', 'off', '--tag', '_noad']
+[gen] sd21b_512/thrown/llm_schema_noad: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  6.68it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.51it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:01<00:01,  2.57it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  38%|███▊      | 141/372 [00:00<00:00, 1406.05it/s][A
+
+Loading weights:  76%|███████▌  | 282/372 [00:00<00:00, 1337.60it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1315.48it/s]
+
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:01,  1.86it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:02<00:00,  3.41it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:02<00:00,  2.97it/s]
+[gen] sd21b_512/thrown/llm_schema_noad 1/300 5.79s/img
+[gen] sd21b_512/thrown/llm_schema_noad 21/300 6.04s/img
+[gen] sd21b_512/thrown/llm_schema_noad 41/300 6.25s/img
+[gen] sd21b_512/thrown/llm_schema_noad 61/300 6.36s/img
+[gen] sd21b_512/thrown/llm_schema_noad 81/300 6.40s/img
+[gen] sd21b_512/thrown/llm_schema_noad 101/300 6.43s/img
+[gen] sd21b_512/thrown/llm_schema_noad 121/300 6.44s/img
+[gen] sd21b_512/thrown/llm_schema_noad 141/300 6.31s/img
+[gen] sd21b_512/thrown/llm_schema_noad 161/300 6.20s/img
+[gen] sd21b_512/thrown/llm_schema_noad 181/300 6.12s/img
+[gen] sd21b_512/thrown/llm_schema_noad 201/300 6.19s/img
+[gen] sd21b_512/thrown/llm_schema_noad 221/300 6.27s/img
+[gen] sd21b_512/thrown/llm_schema_noad 241/300 6.34s/img
+[gen] sd21b_512/thrown/llm_schema_noad 261/300 6.40s/img
+[gen] sd21b_512/thrown/llm_schema_noad 281/300 6.45s/img
+[gen] done sd21b_512/thrown/llm_schema_noad: {'set': 'sd21b_512/thrown/llm_schema_noad', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'llm_schema', 'n': 300, 'steps': 60, 'adapter': None, 'adapter_mult': None, 'sec_per_img_mean': 6.501342401408509, 'sec_per_img_sd': 0.6440962438409226, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

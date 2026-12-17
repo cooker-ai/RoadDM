@@ -1,0 +1,6 @@
+
+===== 2026-12-17 14:10:16 start qual_sd21b_512_thrown rev=3 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sd21b_512/thrown/full', '--decs', 'road_full_s0']
+[qual] sd21b_512/thrown/full: 12 images
+
+===== 2026-12-17 15:25:57 start qual_sd21b_512_thrown rev=4 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sd21b_512/thrown/full', '--decs', 'road_full_s0']
+[qual] sd21b_512/thrown/full: 12 images

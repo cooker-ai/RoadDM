@@ -1,0 +1,3 @@
+
+===== 2026-12-16 14:08:04 start prep_crack rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.prep', 'crack']
+[crack] pool=2000 test=1537 -> label=300 test_used=200

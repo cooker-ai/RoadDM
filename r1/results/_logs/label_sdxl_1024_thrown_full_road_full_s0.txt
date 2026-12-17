@@ -1,0 +1,29 @@
+
+===== 2026-12-17 11:41:21 start label_sdxl_1024_thrown_full_road_full_s0 rev=3 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.label', '--set', 'sdxl_1024/thrown/full', '--dec', 'road_full_s0']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:01,  4.85it/s]
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:00,  5.76it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  29%|██▉       | 152/517 [00:00<00:00, 1483.37it/s][A
+
+Loading weights:  58%|█████▊    | 301/517 [00:00<00:00, 1402.79it/s][A
+
+Loading weights:  85%|████████▌ | 442/517 [00:00<00:00, 1288.84it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1359.97it/s]
+
+Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:01,  2.47it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  65%|██████▌   | 128/196 [00:00<00:00, 1276.35it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1325.04it/s]
+
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:01,  2.96it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:02<00:01,  1.67it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  2.90it/s]
+[label] {'set': 'sdxl_1024/thrown/full', 'dec': 'road_full_s0', 'n': 300, 'tau': 0.5, 'fg_mean': 0.0015057881673177084, 'fg_median': 0.0008492469787597656, 'empty_rate': 0.06333333333333334, 'sec': 95.5}

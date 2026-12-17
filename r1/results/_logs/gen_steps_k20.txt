@@ -1,0 +1,80 @@
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  50%|████▉     | 185/372 [00:00<00:00, 1848.89it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1907.71it/s]
+
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:03,  1.50it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  4.59it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  6.48it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.91it/s]
+[gen] sd21b_512/crack/full_k20 1/150 2.35s/img
+[gen] sd21b_512/crack/full_k20 21/150 1.02s/img
+[gen] sd21b_512/crack/full_k20 41/150 0.97s/img
+[gen] sd21b_512/crack/full_k20 61/150 0.95s/img
+[gen] sd21b_512/crack/full_k20 81/150 0.93s/img
+[gen] sd21b_512/crack/full_k20 101/150 0.95s/img
+[gen] sd21b_512/crack/full_k20 121/150 0.96s/img
+[gen] sd21b_512/crack/full_k20 141/150 0.95s/img
+[gen] done sd21b_512/crack/full_k20: {'set': 'sd21b_512/crack/full_k20', 'bb': 'sd21b', 'res': 512, 'cat': 'crack', 'pvar': 'full', 'n': 150, 'steps': 20, 'sec_per_img_mean': 0.9430778832048983, 'sec_per_img_sd': 0.226825943487228, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}
+
+===== 2026-12-16 18:47:22 start gen_steps_k20 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'full', '--n', '150', '--steps', '20', '--tag', '_k20']
+[gen] sd21b_512/thrown/full_k20: 0 done, 150 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  1.73it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  6.94it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  58%|█████▊    | 214/372 [00:00<00:00, 2107.47it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2123.86it/s]
+
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.65it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.24it/s]
+[gen] sd21b_512/thrown/full_k20 1/150 2.03s/img
+[gen] sd21b_512/thrown/full_k20 21/150 0.92s/img
+[gen] sd21b_512/thrown/full_k20 41/150 0.91s/img
+[gen] sd21b_512/thrown/full_k20 61/150 0.90s/img
+[gen] sd21b_512/thrown/full_k20 81/150 0.91s/img
+[gen] sd21b_512/thrown/full_k20 101/150 0.90s/img
+[gen] sd21b_512/thrown/full_k20 121/150 0.90s/img
+[gen] sd21b_512/thrown/full_k20 141/150 0.90s/img
+[gen] done sd21b_512/thrown/full_k20: {'set': 'sd21b_512/thrown/full_k20', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'full', 'n': 150, 'steps': 20, 'sec_per_img_mean': 0.8800196277128683, 'sec_per_img_sd': 0.2320552560641263, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}
+
+===== 2026-12-17 19:11:11 start gen_steps_k20 rev=3 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'full', '--n', '150', '--steps', '20', '--tag', '_k20']
+[gen] sd21b_512/thrown/full_k20: prompt set changed, removed 302 stale files
+[gen] sd21b_512/thrown/full_k20: 0 done, 150 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  32%|███▏      | 118/372 [00:00<00:00, 1163.93it/s][A
+
+Loading weights:  63%|██████▎   | 235/372 [00:00<00:00, 1078.58it/s][A
+
+Loading weights:  92%|█████████▏| 344/372 [00:00<00:00, 983.79it/s] [A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1062.34it/s]
+
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:04,  1.10it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:01<00:01,  2.03it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  2.57it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:02<00:00,  3.93it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:02<00:00,  2.95it/s]
+[gen] sd21b_512/thrown/full_k20: domain adapter merged (128 layers, x1.0)
+[gen] sd21b_512/thrown/full_k20 1/150 2.18s/img
+[gen] sd21b_512/thrown/full_k20 21/150 1.13s/img
+[gen] sd21b_512/thrown/full_k20 41/150 1.11s/img
+[gen] sd21b_512/thrown/full_k20 61/150 1.10s/img
+[gen] sd21b_512/thrown/full_k20 81/150 1.11s/img
+[gen] sd21b_512/thrown/full_k20 101/150 1.11s/img
+[gen] sd21b_512/thrown/full_k20 121/150 1.10s/img
+[gen] sd21b_512/thrown/full_k20 141/150 1.09s/img
+[gen] done sd21b_512/thrown/full_k20: {'set': 'sd21b_512/thrown/full_k20', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'full', 'n': 150, 'steps': 20, 'adapter': '17898be8702fbfd4619dde4111fee47b38c94c58', 'adapter_mult': 1.0, 'sec_per_img_mean': 1.0794527933404252, 'sec_per_img_sd': 0.0580792775671566, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

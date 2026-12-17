@@ -1,0 +1,44 @@
+
+===== 2026-12-17 10:30:48 start gen_sdxl_1024_pedestrian_full rev=3 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sdxl', '--res', '1024', '--cat', 'pedestrian', '--pvar', 'full', '--n', '300']
+[gen] sdxl_1024/pedestrian/full: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:00,  9.46it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:01,  2.23it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  90%|█████████ | 177/196 [00:00<00:00, 1743.26it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1899.44it/s]
+
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:01,  2.71it/s]
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:01<00:00,  4.62it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  39%|███▉      | 202/517 [00:00<00:00, 2010.53it/s][A
+
+Loading weights:  78%|███████▊  | 404/517 [00:00<00:00, 1856.32it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1907.89it/s]
+
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  3.79it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  3.65it/s]
+[gen] sdxl_1024/pedestrian/full: domain adapter merged (560 layers, x1.0)
+[gen] sdxl_1024/pedestrian/full 1/300 13.73s/img
+[gen] sdxl_1024/pedestrian/full 21/300 14.48s/img
+[gen] sdxl_1024/pedestrian/full 41/300 14.54s/img
+[gen] sdxl_1024/pedestrian/full 61/300 14.12s/img
+[gen] sdxl_1024/pedestrian/full 81/300 13.67s/img
+[gen] sdxl_1024/pedestrian/full 101/300 14.12s/img
+[gen] sdxl_1024/pedestrian/full 121/300 14.35s/img
+[gen] sdxl_1024/pedestrian/full 141/300 14.93s/img
+[gen] sdxl_1024/pedestrian/full 161/300 15.27s/img
+[gen] sdxl_1024/pedestrian/full 181/300 15.67s/img
+[gen] sdxl_1024/pedestrian/full 201/300 15.93s/img
+[gen] sdxl_1024/pedestrian/full 221/300 15.63s/img
+[gen] sdxl_1024/pedestrian/full 241/300 15.51s/img
+[gen] sdxl_1024/pedestrian/full 261/300 15.42s/img
+[gen] sdxl_1024/pedestrian/full 281/300 14.98s/img
+[gen] done sdxl_1024/pedestrian/full: {'set': 'sdxl_1024/pedestrian/full', 'bb': 'sdxl', 'res': 1024, 'cat': 'pedestrian', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': '1a6ceb33643cf557e51e55fcd90b1d2a5694d0ad', 'adapter_mult': 1.0, 'sec_per_img_mean': 14.670100787341994, 'sec_per_img_sd': 3.893258748287051, 'peak_gb': 8.953290939331055, 'device': 'NVIDIA GeForce RTX 4090'}

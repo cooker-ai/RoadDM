@@ -1,0 +1,10 @@
+{
+ "set": "sdxl_512/thrown/full_noad",
+ "dec": "road_full_s0",
+ "n": 300,
+ "tau": 0.5,
+ "fg_mean": 6.75201416015625e-06,
+ "fg_median": 0.0,
+ "empty_rate": 0.9633333333333334,
+ "sec": 83.7
+}

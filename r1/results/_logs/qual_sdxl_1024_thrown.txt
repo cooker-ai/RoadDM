@@ -1,0 +1,6 @@
+
+===== 2026-12-17 12:10:19 start qual_sdxl_1024_thrown rev=3 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sdxl_1024/thrown/full', '--decs', 'road_full_s0']
+[qual] sdxl_1024/thrown/full: 12 images
+
+===== 2026-12-17 15:26:21 start qual_sdxl_1024_thrown rev=4 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sdxl_1024/thrown/full', '--decs', 'road_full_s0']
+[qual] sdxl_1024/thrown/full: 12 images

@@ -1,0 +1,45 @@
+
+===== 2026-12-16 13:40:09 start cache_sd21b_512_pothole rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sd21b', '--res', '512', '--cats', 'pothole']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.24it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  25%|██▌       | 93/372 [00:00<00:00, 927.03it/s][A
+
+Loading weights:  50%|█████     | 186/372 [00:00<00:00, 913.85it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1748.27it/s]
+
+Loading pipeline components...:  33%|███▎      | 2/6 [00:01<00:02,  1.58it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:01<00:01,  2.46it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.89it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.02it/s]
+[cache] sd21b@512 pothole: 4/475 0.69s/img
+[cache] sd21b@512 pothole: 104/475 0.19s/img
+[cache] sd21b@512 pothole: 204/475 0.19s/img
+[cache] sd21b@512 pothole: 304/475 0.19s/img
+[cache] sd21b@512 pothole: 404/475 0.19s/img
+[cache] done <work>/cache/sd21b_512_t1/pothole {'backbone': 'sd21b', 'res': 512, 't_tap': 1, 'prompt': 'a photo of a pothole on an asphalt road', 'n': 475, 'in_ch': [1280, 1280, 640, 320], 'strides': [32, 16, 8, 8], 'text_dim': 1024, 'sec_per_img': 0.18623027650933516}
+
+===== 2026-12-16 15:22:15 start cache_sd21b_512_pothole rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sd21b', '--res', '512', '--cats', 'pothole']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  5.95it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00, 12.02it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  44%|████▍     | 163/372 [00:00<00:00, 1627.39it/s][A
+
+Loading weights:  88%|████████▊ | 326/372 [00:00<00:00, 1558.77it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1636.89it/s]
+
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.31it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.33it/s]
+[cache] sd21b@512 pothole: stored z0 for 475 cached records
+[cache] done <work>/cache/sd21b_512_t1/pothole {'backbone': 'sd21b', 'res': 512, 't_tap': 1, 'prompt': 'a photo of a pothole on an asphalt road', 'n': 475, 'in_ch': [1280, 1280, 640, 320], 'strides': [32, 16, 8, 8], 'text_dim': 1024, 'sec_per_img': 0.18623027650933516, 'z0': True}

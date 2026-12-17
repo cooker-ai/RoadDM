@@ -1,0 +1,62 @@
+{
+ "sources": [
+  "RAOD",
+  "ACCID3ND",
+  "AAA",
+  "PRACTICE"
+ ],
+ "thrown": [
+  [
+   "Thrown and abandoned objects on highways are recorded by the surveillance cameras of intelligent transportation systems; they include plastic bags, cardboard boxes, auto parts, and barrel-shaped, plank-shaped, or irregular pieces of cargo.",
+   "RAOD"
+  ],
+  [
+   "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+   "RAOD"
+  ],
+  [
+   "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles.",
+   "RAOD"
+  ],
+  [
+   "Road debris comprises vehicle parts that fall off, such as tyre treads, mufflers, and bumpers, unsecured cargo such as boxes, furniture, ladders, and wood, and natural objects such as rocks.",
+   "AAA"
+  ],
+  [
+   "Lost cargo such as cardboard boxes, plastic crates, wooden pallets, and tyres often lies in a travel lane and forces drivers to brake or swerve.",
+   "AAA"
+  ],
+  [
+   "An object lying on the asphalt casts a short shadow, contrasts in colour and texture with the grey road surface, and can cover part of a lane marking.",
+   "PRACTICE"
+  ]
+ ],
+ "pedestrian": [
+  [
+   "Pedestrians on a motorway appear mainly after breakdowns and crashes, when occupants leave their vehicles and walk on the carriageway or the hard shoulder.",
+   "ACCID3ND"
+  ],
+  [
+   "Rescue workers and police officers in high-visibility clothing stand and walk on the lanes next to emergency vehicles during an incident.",
+   "ACCID3ND"
+  ],
+  [
+   "The cameras on motorway gantries are mounted several metres high and look along the lanes at a high angle, so a person on the carriageway appears upright and small next to the vehicles around.",
+   "ACCID3ND"
+  ],
+  [
+   "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+   "PRACTICE"
+  ],
+  [
+   "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them.",
+   "PRACTICE"
+  ]
+ ],
+ "generic": [
+  [
+   "Highway surveillance cameras are mounted high on gantries or poles and look along the lanes at a high angle, so lane markings converge in the distance and far objects appear small near the top of the image.",
+   "PRACTICE"
+  ]
+ ]
+}

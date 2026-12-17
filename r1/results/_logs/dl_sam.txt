@@ -1,0 +1,40 @@
+
+===== 2026-12-16 18:43:19 start dl_sam rev=0 gpu=None cmd=['python3', '<work>/code/setup/fetch.py', '<work>/code/setup/manifest_models.json', '<work>', '--only', 'facebook/sam-vit-huge:']
+18:43:19 rate limit 2.80 MB/s, 60 items
+18:43:19 [get] facebook/sam-vit-huge:config.json <- https://huggingface.co/facebook/sam-vit-huge/resolve/main/config.json (try 1)
+18:43:21 [ok] facebook/sam-vit-huge:config.json 0.0 MB
+18:43:21 [get] facebook/sam-vit-huge:preprocessor_config.json <- https://huggingface.co/facebook/sam-vit-huge/resolve/main/preprocessor_config.json (try 1)
+18:43:22 [ok] facebook/sam-vit-huge:preprocessor_config.json 0.0 MB
+18:43:22 [get] facebook/sam-vit-huge:model.safetensors <- https://huggingface.co/facebook/sam-vit-huge/resolve/main/model.safetensors (try 1)
+18:43:53   model.safetensors.part: 84.1 MB 3.3% @ 2.80 MB/s
+18:44:23   model.safetensors.part: 168.3 MB 6.6% @ 2.80 MB/s
+18:44:54   model.safetensors.part: 252.4 MB 9.8% @ 2.80 MB/s
+18:45:24   model.safetensors.part: 336.6 MB 13.1% @ 2.80 MB/s
+18:45:54   model.safetensors.part: 420.7 MB 16.4% @ 2.80 MB/s
+18:46:24   model.safetensors.part: 504.9 MB 19.7% @ 2.80 MB/s
+18:46:54   model.safetensors.part: 589.0 MB 23.0% @ 2.80 MB/s
+18:47:24   model.safetensors.part: 673.2 MB 26.3% @ 2.80 MB/s
+18:47:54   model.safetensors.part: 757.3 MB 29.5% @ 2.80 MB/s
+18:48:24   model.safetensors.part: 841.5 MB 32.8% @ 2.80 MB/s
+18:48:54   model.safetensors.part: 925.6 MB 36.1% @ 2.80 MB/s
+18:49:24   model.safetensors.part: 1009.8 MB 39.4% @ 2.80 MB/s
+18:49:54   model.safetensors.part: 1093.9 MB 42.7% @ 2.80 MB/s
+18:50:24   model.safetensors.part: 1178.1 MB 45.9% @ 2.80 MB/s
+18:50:54   model.safetensors.part: 1262.2 MB 49.2% @ 2.80 MB/s
+18:51:24   model.safetensors.part: 1346.4 MB 52.5% @ 2.80 MB/s
+18:51:54   model.safetensors.part: 1430.5 MB 55.8% @ 2.80 MB/s
+18:52:24   model.safetensors.part: 1514.7 MB 59.1% @ 2.80 MB/s
+18:52:54   model.safetensors.part: 1598.8 MB 62.3% @ 2.80 MB/s
+18:53:24   model.safetensors.part: 1683.0 MB 65.6% @ 2.80 MB/s
+18:53:54   model.safetensors.part: 1767.1 MB 68.9% @ 2.80 MB/s
+18:54:25   model.safetensors.part: 1851.3 MB 72.2% @ 2.80 MB/s
+18:54:55   model.safetensors.part: 1935.4 MB 75.5% @ 2.80 MB/s
+18:55:25   model.safetensors.part: 2019.6 MB 78.8% @ 2.80 MB/s
+18:55:55   model.safetensors.part: 2103.7 MB 82.0% @ 2.80 MB/s
+18:56:25   model.safetensors.part: 2187.9 MB 85.3% @ 2.80 MB/s
+18:56:55   model.safetensors.part: 2272.0 MB 88.6% @ 2.80 MB/s
+18:57:25   model.safetensors.part: 2356.2 MB 91.9% @ 2.80 MB/s
+18:57:55   model.safetensors.part: 2440.3 MB 95.2% @ 2.80 MB/s
+18:58:25   model.safetensors.part: 2524.4 MB 98.4% @ 2.80 MB/s
+18:58:52 [ok] facebook/sam-vit-huge:model.safetensors 2564.4 MB
+18:58:52 ALL OK

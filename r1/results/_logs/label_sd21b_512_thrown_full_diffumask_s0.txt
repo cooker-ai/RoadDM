@@ -1,0 +1,21 @@
+
+===== 2026-12-17 14:12:14 start label_sd21b_512_thrown_full_diffumask_s0 rev=3 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.label', '--set', 'sd21b_512/thrown/full', '--dec', 'diffumask_s0']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:03,  1.28it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  40%|████      | 150/372 [00:00<00:00, 1494.56it/s][A
+
+Loading weights:  81%|████████  | 300/372 [00:00<00:00, 1405.68it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1458.06it/s]
+
+Loading pipeline components...:  33%|███▎      | 2/6 [00:01<00:02,  1.68it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  3.52it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  4.19it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.78it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.48it/s]
+[label] {'set': 'sd21b_512/thrown/full', 'dec': 'diffumask_s0', 'n': 300, 'tau': 0.5499999999999999, 'fg_mean': 0.007524744669596354, 'fg_median': 0.0056610107421875, 'empty_rate': 0.0, 'sec': 40.7}

@@ -1,0 +1,87 @@
+{
+ "cat": "pedestrian",
+ "name": "S512",
+ "seed": 0,
+ "res": 768,
+ "real": 0,
+ "syn": [
+  "sd21b_512/pedestrian/full:road_full_s0:300"
+ ],
+ "n_train": 300,
+ "nonempty": false,
+ "syn_used": {
+  "sd21b_512/pedestrian/full:road_full_s0:300": 300
+ },
+ "subsample": 0,
+ "eval": "test",
+ "n_eval": 200,
+ "iters": 2000,
+ "batch": 8,
+ "train_sec": 829.4,
+ "metrics": {
+  "iou": 0.0,
+  "dice": 0.0,
+  "f1": 0.0,
+  "pa": 99.65215301513672,
+  "precision": 0.0,
+  "recall": 0.0,
+  "bf": 0.0,
+  "miou_img": 0.0,
+  "ap": 0.3468235660104573,
+  "box_p": 0.0,
+  "box_r": 0.0,
+  "box_f1": 0.0,
+  "ci95": {
+   "iou": [
+    0.0,
+    0.0
+   ],
+   "dice": [
+    0.0,
+    0.0
+   ],
+   "f1": [
+    0.0,
+    0.0
+   ],
+   "pa": [
+    99.61385650634766,
+    99.68791664971245
+   ],
+   "precision": [
+    0.0,
+    0.0
+   ],
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "bf": [
+    0.0,
+    0.0
+   ],
+   "miou_img": [
+    0.0,
+    0.0
+   ],
+   "ap": [
+    0.3113838155148399,
+    0.3851020337033907
+   ],
+   "box_p": [
+    0.0,
+    0.0
+   ],
+   "box_r": [
+    0.0,
+    0.0
+   ],
+   "box_f1": [
+    0.0,
+    0.0
+   ]
+  },
+  "n_images": 200
+ },
+ "device": "NVIDIA GeForce RTX 4090"
+}

@@ -1,0 +1,25 @@
+
+===== 2026-12-17 17:36:20 start ds_thrown_S900_s2 rev=5 gpu=2 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'thrown', '--name', 'S900', '--seed', '2', '--syn', 'sd21b_512/thrown/full:road_full_s0:300', '--syn', 'sd21v_768/thrown/full:road_full_s0:300', '--syn', 'sdxl_1024/thrown/full:road_full_s0:300']
+[downstream] training items: 900 (real 0, generated {'sd21b_512/thrown/full:road_full_s0:300': 300, 'sd21v_768/thrown/full:road_full_s0:300': 300, 'sdxl_1024/thrown/full:road_full_s0:300': 300}, subsample 0)
+[downstream] evaluation on test: 200 images
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.2746, "sec": 98.8}
+{"iter": 400, "loss": 1.0323, "sec": 192.2}
+{"iter": 600, "loss": 0.9533, "sec": 269.7}
+{"iter": 800, "loss": 0.874, "sec": 356.0}
+{"iter": 1000, "loss": 0.8243, "sec": 446.8}
+{"iter": 1200, "loss": 0.7819, "sec": 539.5}
+{"iter": 1400, "loss": 0.7483, "sec": 601.1}
+{"iter": 1600, "loss": 0.7284, "sec": 676.1}
+{"iter": 1800, "loss": 0.7105, "sec": 774.6}
+{"iter": 2000, "loss": 0.7146, "sec": 867.4}
+[downstream] thrown S900 s2: PA 99.83 F1 50.64 AP 37.97 IoU 33.90

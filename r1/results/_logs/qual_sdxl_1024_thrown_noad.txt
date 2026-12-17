@@ -1,0 +1,6 @@
+
+===== 2026-12-17 14:03:00 start qual_sdxl_1024_thrown_noad rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sdxl_1024/thrown/full_noad', '--decs', 'road_full_s0']
+[qual] sdxl_1024/thrown/full_noad: 12 images
+
+===== 2026-12-17 15:27:30 start qual_sdxl_1024_thrown_noad rev=1 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sdxl_1024/thrown/full_noad', '--decs', 'road_full_s0']
+[qual] sdxl_1024/thrown/full_noad: 12 images

@@ -1,0 +1,77 @@
+
+===== 2026-12-17 11:52:09 start gen_sdxl_1024_thrown_full_noad rev=3 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sdxl', '--res', '1024', '--cat', 'thrown', '--pvar', 'full', '--n', '300', '--adapter', 'off', '--tag', '_noad']
+[gen] sdxl_1024/thrown/full_noad: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:00,  8.33it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  90%|█████████ | 177/196 [00:00<00:00, 1748.21it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1853.27it/s]
+
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:01,  3.23it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  40%|███▉      | 206/517 [00:00<00:00, 2035.68it/s][A
+
+Loading weights:  79%|███████▉  | 410/517 [00:00<00:00, 1793.33it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1895.33it/s]
+
+Loading pipeline components...:  43%|████▎     | 3/7 [00:00<00:01,  2.83it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:01<00:00,  2.52it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  3.74it/s]
+[gen] sdxl_1024/thrown/full_noad 1/300 10.28s/img
+[gen] sdxl_1024/thrown/full_noad 21/300 9.78s/img
+[gen] sdxl_1024/thrown/full_noad 41/300 9.53s/img
+[gen] sdxl_1024/thrown/full_noad 61/300 9.44s/img
+[gen] sdxl_1024/thrown/full_noad 81/300 9.44s/img
+[gen] sdxl_1024/thrown/full_noad 101/300 9.45s/img
+[gen] sdxl_1024/thrown/full_noad 121/300 9.43s/img
+[gen] sdxl_1024/thrown/full_noad 141/300 9.37s/img
+[gen] sdxl_1024/thrown/full_noad 161/300 9.34s/img
+[gen] sdxl_1024/thrown/full_noad 181/300 9.34s/img
+[gen] sdxl_1024/thrown/full_noad 201/300 9.35s/img
+[gen] sdxl_1024/thrown/full_noad 221/300 9.29s/img
+
+===== 2026-12-17 13:33:19 start gen_sdxl_1024_thrown_full_noad rev=3 gpu=2 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sdxl', '--res', '1024', '--cat', 'thrown', '--pvar', 'full', '--n', '300', '--adapter', 'off', '--tag', '_noad']
+[gen] sdxl_1024/thrown/full_noad: 225 done, 75 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  20%|██        | 105/517 [00:00<00:00, 1049.75it/s][A
+
+Loading weights:  41%|████      | 210/517 [00:00<00:00, 887.17it/s] [A
+
+Loading weights:  58%|█████▊    | 301/517 [00:00<00:00, 866.51it/s][A
+
+Loading weights:  76%|███████▌  | 392/517 [00:00<00:00, 879.70it/s][A
+
+Loading weights:  93%|█████████▎| 481/517 [00:00<00:00, 815.26it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 876.61it/s]
+
+Loading pipeline components...:  14%|█▍        | 1/7 [00:02<00:12,  2.07s/it]
+Loading pipeline components...:  29%|██▊       | 2/7 [00:03<00:09,  1.93s/it]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:04<00:02,  1.20it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:04<00:01,  1.48it/s]
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:04<00:00,  1.95it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  54%|█████▎    | 105/196 [00:00<00:00, 1018.28it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 949.73it/s] 
+
+Loading pipeline components...: 100%|██████████| 7/7 [00:05<00:00,  2.13it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:05<00:00,  1.37it/s]
+[gen] sdxl_1024/thrown/full_noad 1/75 21.58s/img
+[gen] sdxl_1024/thrown/full_noad 21/75 18.41s/img
+[gen] sdxl_1024/thrown/full_noad 41/75 19.26s/img
+[gen] sdxl_1024/thrown/full_noad 61/75 17.05s/img
+[gen] done sdxl_1024/thrown/full_noad: {'set': 'sdxl_1024/thrown/full_noad', 'bb': 'sdxl', 'res': 1024, 'cat': 'thrown', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': None, 'adapter_mult': None, 'sec_per_img_mean': 17.064649807263727, 'sec_per_img_sd': 4.578182059496101, 'peak_gb': 8.953290939331055, 'device': 'NVIDIA GeForce RTX 4090'}

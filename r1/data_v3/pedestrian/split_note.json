@@ -1,0 +1,9 @@
+{
+ "note": "TUMTraf-Accid3nD, cameras on the gantry bridges S040/S050 of the A9; 2-fps sample of the labelled frames with >=1 pedestrian of box height >= 20 px; released PEDESTRIAN polygons without vehicle occupants and riders; split by sequence (test sequences ['r09_s03', 'r09_s01']); square crop of side 1200",
+ "test_sequences": [
+  "r09_s03",
+  "r09_s01"
+ ],
+ "n_train": 390,
+ "n_test": 202
+}

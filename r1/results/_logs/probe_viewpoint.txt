@@ -1,0 +1,80 @@
+===== 2026-12-16 18:57:08 start probe_viewpoint rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.probe_prompts']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:03,  1.53it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  4.10it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  49%|████▊     | 181/372 [00:00<00:00, 1808.89it/s][A
+
+Loading weights:  97%|█████████▋| 362/372 [00:00<00:00, 1621.19it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1676.15it/s]
+
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  4.10it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.45it/s]
+[probe] sd21b 512 thrown T1
+[probe] sd21b 512 thrown T2
+[probe] sd21b 512 thrown T3
+[probe] sd21b 512 thrown T4
+[probe] sd21b 512 thrown T5
+[probe] sd21b 512 pedestrian T1
+[probe] sd21b 512 pedestrian T2
+[probe] sd21b 512 pedestrian T3
+[probe] sd21b 512 pedestrian T4
+[probe] sd21b 512 pedestrian T5
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:01,  3.49it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  7.74it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  52%|█████▏    | 195/372 [00:00<00:00, 1948.85it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1824.87it/s]
+
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  7.47it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  8.33it/s]
+[probe] sd21v 768 thrown T1
+[probe] sd21v 768 thrown T2
+[probe] sd21v 768 thrown T3
+[probe] sd21v 768 thrown T4
+[probe] sd21v 768 thrown T5
+[probe] sd21v 768 pedestrian T1
+[probe] sd21v 768 pedestrian T2
+[probe] sd21v 768 pedestrian T3
+[probe] sd21v 768 pedestrian T4
+[probe] sd21v 768 pedestrian T5
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:02,  2.38it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [00:00<00:01,  3.45it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:01<00:00,  6.11it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  34%|███▍      | 177/517 [00:00<00:00, 1744.72it/s][A
+
+Loading weights:  68%|██████▊   | 352/517 [00:00<00:00, 1543.98it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1617.40it/s]
+
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  84%|████████▎ | 164/196 [00:00<00:00, 1609.51it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1659.08it/s]
+
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  3.35it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  3.49it/s]
+[probe] sdxl 1024 thrown T1
+[probe] sdxl 1024 thrown T2
+[probe] sdxl 1024 thrown T3
+[probe] sdxl 1024 thrown T4
+[probe] sdxl 1024 thrown T5
+[probe] sdxl 1024 pedestrian T1
+[probe] sdxl 1024 pedestrian T2
+[probe] sdxl 1024 pedestrian T3
+[probe] sdxl 1024 pedestrian T4
+[probe] sdxl 1024 pedestrian T5

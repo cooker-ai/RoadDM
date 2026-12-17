@@ -1,0 +1,17 @@
+
+===== 2026-12-17 10:22:40 start label_sd21b_512_thrown_full_road_full_s0 rev=3 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.label', '--set', 'sd21b_512/thrown/full', '--dec', 'road_full_s0']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  1.73it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  6.93it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  45%|████▌     | 168/372 [00:00<00:00, 1663.98it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1898.48it/s]
+
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.83it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.35it/s]
+[label] {'set': 'sd21b_512/thrown/full', 'dec': 'road_full_s0', 'n': 300, 'tau': 0.5, 'fg_mean': 0.0003380076090494792, 'fg_median': 5.53131103515625e-05, 'empty_rate': 0.43333333333333335, 'sec': 47.6}

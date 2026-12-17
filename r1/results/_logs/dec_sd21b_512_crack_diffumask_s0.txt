@@ -1,0 +1,3 @@
+
+===== 2026-12-16 14:49:13 start dec_sd21b_512_crack_diffumask_s0 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'crack', '--dec', 'diffumask', '--seed', '0', '--save']
+[result] crack diffumask s0: IoU 20.98 Dice 34.69 BF 11.64 params 0.000M tau 0.35 (0.1 min)

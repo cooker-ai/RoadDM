@@ -1,0 +1,3 @@
+
+===== 2026-12-16 15:41:00 start dec_sd21b_512_pothole_diffumask_s0 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pothole', '--dec', 'diffumask', '--seed', '0', '--save']
+[result] pothole diffumask s0: IoU 18.74 Dice 31.56 BF 10.54 params 0.000M tau 0.39999999999999997 (0.1 min)

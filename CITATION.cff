@@ -1,26 +1,44 @@
 cff-version: 1.2.0
-message: "Please cite the RoadDM manuscript and clearly label this repository as an unofficial reference implementation."
-title: "RoadDM: paper-aligned reference implementation"
+message: "If you use this code or the released results, please cite the RoadDM article."
+title: "RoadDM: code and results of the first revision (manuscript PR-D-26-13777)"
 type: software
 authors:
-  - name: "cooker-ai"
-version: 0.2.0
-date-released: 2026-07-28
+  - family-names: Zhang
+    given-names: Jianqi
+  - family-names: Yang
+    given-names: Xu
+  - family-names: Feng
+    given-names: Yanli
+  - family-names: Wang
+    given-names: Yingjie
+  - family-names: Wang
+    given-names: Wei
+  - family-names: Fan
+    given-names: Taibo
+  - family-names: Wang
+    given-names: Hainian
+version: 1.0.0
+date-released: 2026-12-17
 repository-code: "https://github.com/cooker-ai/RoadDM"
 license: MIT
 preferred-citation:
   type: article
-  title: "RoadDM: Multi-resolution Highway Anomaly Dataset Synthesis with Text-Guided Diffusion and Focus-Aware Mask Decoding"
+  title: "RoadDM: Multi-resolution Highway Anomaly Synthesis with Text-Guided Diffusion and Mask Decoding"
   authors:
     - family-names: Zhang
       given-names: Jianqi
     - family-names: Yang
       given-names: Xu
+    - family-names: Feng
+      given-names: Yanli
+    - family-names: Wang
+      given-names: Yingjie
     - family-names: Wang
       given-names: Wei
     - family-names: Fan
       given-names: Taibo
     - family-names: Wang
       given-names: Hainian
+  journal: "Pattern Recognition"
   year: 2026
-  notes: "Manuscript supplied as main.pdf; publication metadata should be updated when available."
+  notes: "Under review (manuscript PR-D-26-13777, first revision)."

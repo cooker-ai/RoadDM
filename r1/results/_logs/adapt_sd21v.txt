@@ -1,0 +1,28 @@
+
+===== 2026-12-16 20:55:14 start adapt_sd21v rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.adapt', '--bb', 'sd21v']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.09it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  5.45it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  53%|█████▎    | 196/372 [00:00<00:00, 1942.32it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2003.49it/s]
+
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  5.39it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.86it/s]
+<work>/code/rdm/adapt.py:159: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  xs.append(torch.from_numpy(img).permute(2, 0, 1).float() / 127.5 - 1)
+[adapt] sd21v@768: 600 images, 3 captions, night 3
+[adapt] sd21v step 250/2000 loss 0.3531 0.66s/step
+[adapt] sd21v step 500/2000 loss 0.3468 0.54s/step
+[adapt] sd21v step 750/2000 loss 0.3447 0.57s/step
+[adapt] sd21v step 1000/2000 loss 0.3424 0.66s/step
+[adapt] sd21v step 1250/2000 loss 0.3415 0.71s/step
+[adapt] sd21v step 1500/2000 loss 0.3402 0.74s/step
+[adapt] sd21v step 1750/2000 loss 0.3277 0.74s/step
+[adapt] sd21v step 2000/2000 loss 0.3380 0.70s/step
+[adapt] done sd21v: 128 layers, 6.64M params, 23.5 min

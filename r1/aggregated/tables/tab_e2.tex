@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\caption{\rev{Backbone, resolution, and routing on the frozen backbones (no domain adapter, so that no cell samples with an adapter fitted at another resolution). Every cell generates the same prompts and seeds and trains its own Road-Decoder (three seeds). Fidelity (KID$\times$1000, lower is better; CLIP-T; camera agreement CA, \%), yield (\%; both Section~\ref{sec:protocol}), mask IoU on the real test images, and downstream IoU with 300 synthetic images (U-Net at $768^2$) are averaged over the two categories; time and peak memory per image on one RTX~4090.}}
+\label{tab:backbone}
+\singlespacing
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\revbox{%
+\adjustbox{max width=\linewidth}{%
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+\multirow{2}{*}{Res.} & \multirow{2}{*}{Backbone} & \multirow{2}{*}{KID} & \multirow{2}{*}{CLIP-T} & \multirow{2}{*}{CA} & \multirow{2}{*}{Yield} & Mask & Downstr. & Time & Mem. \\
+ & & & & & & IoU & IoU & (s) & (GB) \\
+\midrule
+$512^2$ & SD 2.1-base (routed) & 106.7 & 28.27 & 85.8 & 49.0 & 44.75 & 12.53 & 3.10 & 3.02 \\
+$512^2$ & SDXL 1.0 & 300.5 & 24.76 & 11.5 & 7.7 & 36.14 & 0.51 & 5.82 & 7.33 \\
+\midrule
+$768^2$ & SD 2.1 (routed) & 120.8 & 27.65 & 92.2 & 62.7 & 54.94 & 10.36 & 4.70 & 3.90 \\
+$768^2$ & SDXL 1.0 & 156.5 & 27.50 & 82.7 & 32.8 & 46.03 & 5.89 & 6.20 & 8.05 \\
+\midrule
+$1024^2$ & SD 2.1 & 108.9 & 28.17 & 93.3 & 69.2 & 53.92 & 17.97 & 6.03 & 4.95 \\
+$1024^2$ & SDXL 1.0 (routed) & 149.3 & 28.15 & 98.7 & 80.5 & 48.84 & 13.76 & 8.15 & 9.11 \\
+\bottomrule
+\end{tabular}}}
+\end{table}

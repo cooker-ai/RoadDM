@@ -1,0 +1,23 @@
+
+===== 2026-12-16 14:08:24 start fid_sd21b_512_obstacle_full rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.fidelity', '--set', 'sd21b_512/obstacle/full']
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<work>/code/rdm/fidelity.py", line 98, in <module>
+    main(sys.argv[1:])
+  File "<work>/code/rdm/fidelity.py", line 82, in main
+    ref = _ref_dir(cat, res, tmp)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/code/rdm/fidelity.py", line 41, in _ref_dir
+    for sid in splits(cat)["test"]:
+               ^^^^^^^^^^^
+  File "<work>/code/rdm/cache.py", line 35, in splits
+    return json.loads((C.PREP / cat / "splits.json").read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<work>/data/prep/obstacle/splits.json'

@@ -1,0 +1,80 @@
+[
+ {
+  "backbone": "sd21b",
+  "res": 512,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "steps": 60,
+  "sampling_s": 3.097,
+  "peak_gb": 3.02,
+  "tap_ms": 76.2,
+  "decoder_ms": 36.5,
+  "decoder_params_M": 15.059714,
+  "backbone_params_M": 1290.0,
+  "pairs_per_gpu_hour": 1121.8
+ },
+ {
+  "backbone": "sd21v",
+  "res": 768,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "steps": 60,
+  "sampling_s": 4.704,
+  "peak_gb": 3.9,
+  "tap_ms": 80.3,
+  "decoder_ms": 54.2,
+  "decoder_params_M": 15.059714,
+  "backbone_params_M": 1290.0,
+  "pairs_per_gpu_hour": 744.0
+ },
+ {
+  "backbone": "sdxl",
+  "res": 1024,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "steps": 60,
+  "sampling_s": 8.152,
+  "peak_gb": 9.11,
+  "tap_ms": 190.2,
+  "decoder_ms": 65.9,
+  "decoder_params_M": 14.99341,
+  "backbone_params_M": 3468.8,
+  "pairs_per_gpu_hour": 428.1
+ },
+ {
+  "backbone": "sdxl",
+  "res": 512,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "steps": 60,
+  "sampling_s": 5.824,
+  "peak_gb": 7.33,
+  "tap_ms": 146.1,
+  "decoder_ms": 40.8,
+  "decoder_params_M": 14.99341,
+  "backbone_params_M": 3468.8,
+  "pairs_per_gpu_hour": 598.9
+ },
+ {
+  "backbone": "sdxl",
+  "res": 768,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "steps": 60,
+  "sampling_s": 6.196,
+  "peak_gb": 8.05,
+  "tap_ms": 174.9,
+  "decoder_ms": 62.0,
+  "decoder_params_M": 14.99341,
+  "backbone_params_M": 3468.8,
+  "pairs_per_gpu_hour": 559.6
+ },
+ {
+  "backbone": "sd21v",
+  "res": 1024,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "steps": 60,
+  "sampling_s": 6.034,
+  "peak_gb": 4.95,
+  "tap_ms": 111.3,
+  "decoder_ms": 69.8,
+  "decoder_params_M": 15.059714,
+  "backbone_params_M": 1290.0,
+  "pairs_per_gpu_hour": 579.3
+ }
+]

@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\caption{\rev{Generated image--mask sets used in this paper (300 images per set; 150 for the sampling-step sweep). Every image is generated from noise; its mask is predicted by the label branch of the set. Adapter: sampled with the domain adapter of the backbone; frozen: without it; Cat.: number of categories.}}
+\label{tab:composition}
+\singlespacing
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\revbox{%
+\adjustbox{max width=\linewidth}{%
+\begin{tabular}{@{}lllllrr@{}}
+\toprule
+Purpose & Backbone & Res. & Prompts & Cat. & Sets & Images \\
+\midrule
+RoadDM (adapter) & SD 2.1-base & $512^2$ & RoadPrompt & 2 & 2 & 600 \\
+RoadDM (adapter) & SD 2.1 & $768^2$ & RoadPrompt & 2 & 2 & 600 \\
+RoadDM (adapter) & SDXL 1.0 & $1024^2$ & RoadPrompt & 2 & 2 & 600 \\
+Backbone $\times$ res. (frozen) & SD 2.1-base & $512^2$ & RoadPrompt & 2 & 2 & 600 \\
+Backbone $\times$ res. (frozen) & SDXL 1.0 & $512^2$ & RoadPrompt & 2 & 2 & 600 \\
+Backbone $\times$ res. (frozen) & SD 2.1 & $768^2$ & RoadPrompt & 2 & 2 & 600 \\
+Backbone $\times$ res. (frozen) & SDXL 1.0 & $768^2$ & RoadPrompt & 2 & 2 & 600 \\
+Backbone $\times$ res. (frozen) & SD 2.1 & $1024^2$ & RoadPrompt & 2 & 2 & 600 \\
+Backbone $\times$ res. (frozen) & SDXL 1.0 & $1024^2$ & RoadPrompt & 2 & 2 & 600 \\
+Prompt study (frozen) & SD 2.1-base & $512^2$ & brief request & 2 & 2 & 600 \\
+Prompt study (frozen) & SD 2.1-base & $512^2$ & LLM rewrite & 2 & 2 & 600 \\
+Prompt study (frozen) & SD 2.1-base & $512^2$ & LLM + schema & 2 & 2 & 600 \\
+Prompt study (frozen) & SD 2.1-base & $512^2$ & LLM + knowledge & 2 & 2 & 600 \\
+Steps, $K$=20 (adapter) & SD 2.1-base & $512^2$ & RoadPrompt & 1 & 1 & 150 \\
+Steps, $K$=40 (adapter) & SD 2.1-base & $512^2$ & RoadPrompt & 1 & 1 & 150 \\
+Steps, $K$=100 (adapter) & SD 2.1-base & $512^2$ & RoadPrompt & 1 & 1 & 150 \\
+\midrule
+Total & & & & & 29 & 8,250 \\
+\bottomrule
+\end{tabular}}}
+\end{table}

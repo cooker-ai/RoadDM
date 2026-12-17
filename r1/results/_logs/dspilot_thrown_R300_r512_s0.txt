@@ -1,0 +1,24 @@
+
+===== 2026-12-17 11:20:13 start dspilot_thrown_R300_r512_s0 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'thrown', '--name', 'R300_r512pilot', '--seed', '0', '--real', '300', '--res', '512']
+[downstream] training items: 300 (real 300, generated {})
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:167: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.5182, "sec": 31.6}
+{"iter": 400, "loss": 1.1134, "sec": 61.1}
+{"iter": 600, "loss": 0.9687, "sec": 90.3}
+{"iter": 800, "loss": 0.8467, "sec": 116.1}
+{"iter": 1000, "loss": 0.7355, "sec": 141.6}
+{"iter": 1200, "loss": 0.5756, "sec": 166.9}
+{"iter": 1400, "loss": 0.4185, "sec": 192.3}
+{"iter": 1600, "loss": 0.3602, "sec": 218.1}
+{"iter": 1800, "loss": 0.3361, "sec": 242.2}
+{"iter": 2000, "loss": 0.3363, "sec": 267.7}
+[downstream] thrown R300_r512pilot s0: PA 99.89 F1 71.01 AP 62.85 IoU 55.05

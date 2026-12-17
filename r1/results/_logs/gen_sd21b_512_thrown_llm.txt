@@ -1,0 +1,69 @@
+
+===== 2026-12-16 18:04:16 start gen_sd21b_512_thrown_llm rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'llm', '--n', '300']
+[gen] sd21b_512/thrown/llm: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  49%|████▊     | 181/372 [00:00<00:00, 1716.64it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1925.71it/s]
+
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:03,  1.48it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.79it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  3.95it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.66it/s]
+[gen] sd21b_512/thrown/llm 1/300 5.70s/img
+[gen] sd21b_512/thrown/llm 21/300 4.55s/img
+[gen] sd21b_512/thrown/llm 41/300 4.52s/img
+[gen] sd21b_512/thrown/llm 61/300 4.51s/img
+[gen] sd21b_512/thrown/llm 81/300 4.51s/img
+[gen] sd21b_512/thrown/llm 101/300 4.50s/img
+[gen] sd21b_512/thrown/llm 121/300 4.50s/img
+[gen] sd21b_512/thrown/llm 141/300 4.50s/img
+[gen] sd21b_512/thrown/llm 161/300 4.50s/img
+[gen] sd21b_512/thrown/llm 181/300 4.50s/img
+[gen] sd21b_512/thrown/llm 201/300 4.49s/img
+[gen] sd21b_512/thrown/llm 221/300 4.49s/img
+[gen] sd21b_512/thrown/llm 241/300 4.49s/img
+[gen] sd21b_512/thrown/llm 261/300 4.49s/img
+[gen] sd21b_512/thrown/llm 281/300 4.49s/img
+[gen] done sd21b_512/thrown/llm: {'set': 'sd21b_512/thrown/llm', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'llm', 'n': 300, 'steps': 60, 'sec_per_img_mean': 4.398745231180383, 'sec_per_img_sd': 0.39264622695825663, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}
+
+===== 2026-12-16 22:09:21 start gen_sd21b_512_thrown_llm rev=3 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'llm', '--n', '300']
+[gen] sd21b_512/thrown/llm: prompt set changed, removed 602 stale files
+[gen] sd21b_512/thrown/llm: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  9.26it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  65%|██████▍   | 240/372 [00:00<00:00, 2387.97it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1912.03it/s]
+
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.78it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  4.37it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  4.79it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.12it/s]
+[gen] sd21b_512/thrown/llm: domain adapter merged (128 layers, x1.0)
+[gen] sd21b_512/thrown/llm 1/300 3.92s/img
+[gen] sd21b_512/thrown/llm 21/300 2.32s/img
+[gen] sd21b_512/thrown/llm 41/300 2.31s/img
+[gen] sd21b_512/thrown/llm 61/300 2.29s/img
+[gen] sd21b_512/thrown/llm 81/300 2.29s/img
+[gen] sd21b_512/thrown/llm 101/300 2.28s/img
+[gen] sd21b_512/thrown/llm 121/300 2.28s/img
+[gen] sd21b_512/thrown/llm 141/300 2.28s/img
+[gen] sd21b_512/thrown/llm 161/300 2.27s/img
+[gen] sd21b_512/thrown/llm 181/300 2.27s/img
+[gen] sd21b_512/thrown/llm 201/300 2.27s/img
+[gen] sd21b_512/thrown/llm 221/300 2.27s/img
+[gen] sd21b_512/thrown/llm 241/300 2.27s/img
+[gen] sd21b_512/thrown/llm 261/300 2.27s/img
+[gen] sd21b_512/thrown/llm 281/300 2.27s/img
+[gen] done sd21b_512/thrown/llm: {'set': 'sd21b_512/thrown/llm', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'llm', 'n': 300, 'steps': 60, 'adapter': '17898be8702fbfd4619dde4111fee47b38c94c58', 'adapter_mult': 1.0, 'sec_per_img_mean': 2.261750026837291, 'sec_per_img_sd': 0.48092526110929645, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

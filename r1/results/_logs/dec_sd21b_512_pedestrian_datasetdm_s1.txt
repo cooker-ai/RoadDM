@@ -1,0 +1,37 @@
+
+===== 2026-12-17 14:03:44 start dec_sd21b_512_pedestrian_datasetdm_s1 rev=1 gpu=2 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--dec', 'datasetdm', '--seed', '1']
+<work>/code/rdm/train_decoder.py:166: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "bce": 0.6054, "loss": 0.6054, "sec": 16.1}
+{"iter": 100, "bce": 0.0048, "loss": 0.0048, "sec": 25.1}
+{"iter": 200, "bce": 0.0056, "loss": 0.0056, "sec": 33.6}
+{"iter": 300, "bce": 0.0011, "loss": 0.0011, "sec": 41.7}
+{"iter": 400, "bce": 0.0046, "loss": 0.0046, "sec": 50.4}
+{"iter": 500, "bce": 0.0029, "loss": 0.0029, "sec": 58.8}
+{"iter": 600, "bce": 0.0025, "loss": 0.0025, "sec": 67.1}
+{"iter": 700, "bce": 0.0019, "loss": 0.0019, "sec": 75.7}
+{"iter": 800, "bce": 0.0009, "loss": 0.0009, "sec": 83.9}
+{"iter": 900, "bce": 0.002, "loss": 0.002, "sec": 92.4}
+{"iter": 1000, "bce": 0.002, "loss": 0.002, "sec": 100.9}
+{"iter": 1100, "bce": 0.0011, "loss": 0.0011, "sec": 109.0}
+{"iter": 1200, "bce": 0.0018, "loss": 0.0018, "sec": 117.0}
+{"iter": 1300, "bce": 0.002, "loss": 0.002, "sec": 124.9}
+{"iter": 1400, "bce": 0.0012, "loss": 0.0012, "sec": 132.4}
+{"iter": 1500, "bce": 0.0022, "loss": 0.0022, "sec": 140.3}
+{"iter": 1600, "bce": 0.0024, "loss": 0.0024, "sec": 149.0}
+{"iter": 1700, "bce": 0.0012, "loss": 0.0012, "sec": 157.1}
+{"iter": 1800, "bce": 0.0019, "loss": 0.0019, "sec": 165.2}
+{"iter": 1900, "bce": 0.0019, "loss": 0.0019, "sec": 174.0}
+{"iter": 2000, "bce": 0.002, "loss": 0.002, "sec": 181.4}
+{"iter": 2100, "bce": 0.0014, "loss": 0.0014, "sec": 188.7}
+{"iter": 2200, "bce": 0.0019, "loss": 0.0019, "sec": 196.2}
+{"iter": 2300, "bce": 0.0012, "loss": 0.0012, "sec": 203.8}
+{"iter": 2400, "bce": 0.0016, "loss": 0.0016, "sec": 211.1}
+{"iter": 2500, "bce": 0.0015, "loss": 0.0015, "sec": 219.2}
+{"iter": 2600, "bce": 0.0008, "loss": 0.0008, "sec": 226.7}
+{"iter": 2700, "bce": 0.0013, "loss": 0.0013, "sec": 233.9}
+{"iter": 2800, "bce": 0.0012, "loss": 0.0012, "sec": 241.9}
+{"iter": 2900, "bce": 0.0012, "loss": 0.0012, "sec": 250.7}
+{"iter": 3000, "bce": 0.0019, "loss": 0.0019, "sec": 258.3}
+[result] pedestrian datasetdm s1: IoU 9.81 Dice 17.86 BF 8.82 params 17.224M tau 0.5 (4.3 min)

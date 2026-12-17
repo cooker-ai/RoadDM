@@ -1,0 +1,80 @@
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:01,  5.96it/s]
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:00,  5.79it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  26%|██▋       | 137/517 [00:00<00:00, 1368.33it/s][A
+
+Loading weights:  56%|█████▌    | 288/517 [00:00<00:00, 1440.07it/s][A
+
+Loading weights:  84%|████████▎ | 432/517 [00:00<00:00, 1365.31it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1427.30it/s]
+
+Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:02,  1.63it/s]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:02<00:02,  1.26it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  79%|███████▊  | 154/196 [00:00<00:00, 1513.49it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1418.95it/s]
+
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  2.80it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  2.46it/s]
+[gen] sdxl_1024/pedestrian/full_noad 1/300 22.47s/img
+
+===== 2026-12-17 13:40:54 start gen_sdxl_1024_pedestrian_full_noad rev=3 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sdxl', '--res', '1024', '--cat', 'pedestrian', '--pvar', 'full', '--n', '300', '--adapter', 'off', '--tag', '_noad']
+[gen] sdxl_1024/pedestrian/full_noad: 15 done, 285 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:01,  5.70it/s]
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:01,  4.00it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  19%|█▉        | 98/517 [00:00<00:00, 953.67it/s][A
+
+Loading weights:  38%|███▊      | 194/517 [00:00<00:00, 836.45it/s][A
+
+Loading weights:  54%|█████▍    | 279/517 [00:00<00:00, 793.61it/s][A
+
+Loading weights:  69%|██████▉   | 359/517 [00:00<00:00, 765.77it/s][A
+
+Loading weights:  84%|████████▍ | 436/517 [00:00<00:00, 685.24it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 760.86it/s]
+
+Loading pipeline components...:  43%|████▎     | 3/7 [00:02<00:04,  1.23s/it]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:03<00:02,  1.15it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:03<00:01,  1.68it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  42%|████▏     | 82/196 [00:00<00:00, 801.81it/s][A
+
+Loading weights:  83%|████████▎ | 163/196 [00:00<00:00, 609.36it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 726.74it/s]
+
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:03<00:00,  1.87it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:05<00:00,  1.02it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:05<00:00,  1.20it/s]
+[gen] sdxl_1024/pedestrian/full_noad 1/285 24.18s/img
+[gen] sdxl_1024/pedestrian/full_noad 21/285 15.41s/img
+[gen] sdxl_1024/pedestrian/full_noad 41/285 14.15s/img
+[gen] sdxl_1024/pedestrian/full_noad 61/285 15.30s/img
+[gen] sdxl_1024/pedestrian/full_noad 81/285 15.28s/img
+[gen] sdxl_1024/pedestrian/full_noad 101/285 15.46s/img
+[gen] sdxl_1024/pedestrian/full_noad 121/285 14.57s/img
+[gen] sdxl_1024/pedestrian/full_noad 141/285 14.12s/img
+[gen] sdxl_1024/pedestrian/full_noad 161/285 14.97s/img
+[gen] sdxl_1024/pedestrian/full_noad 181/285 16.31s/img
+[gen] sdxl_1024/pedestrian/full_noad 201/285 17.32s/img
+[gen] sdxl_1024/pedestrian/full_noad 221/285 18.47s/img
+[gen] sdxl_1024/pedestrian/full_noad 241/285 18.41s/img
+[gen] sdxl_1024/pedestrian/full_noad 261/285 18.31s/img
+[gen] sdxl_1024/pedestrian/full_noad 281/285 18.59s/img
+[gen] done sdxl_1024/pedestrian/full_noad: {'set': 'sdxl_1024/pedestrian/full_noad', 'bb': 'sdxl', 'res': 1024, 'cat': 'pedestrian', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': None, 'adapter_mult': None, 'sec_per_img_mean': 18.613469239258514, 'sec_per_img_sd': 6.862235721751886, 'peak_gb': 8.953290939331055, 'device': 'NVIDIA GeForce RTX 4090'}

@@ -1,0 +1,34 @@
+
+===== 2026-12-17 14:05:19 start cache_sdxl_512_pedestrian rev=1 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sdxl', '--res', '512', '--cats', 'pedestrian']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:00,  7.11it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  63%|██████▎   | 123/196 [00:00<00:00, 1211.01it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1182.47it/s]
+
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:02,  1.84it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:01,  2.44it/s]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:00,  3.12it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:02<00:01,  1.69it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  34%|███▍      | 177/517 [00:00<00:00, 1769.55it/s][A
+
+Loading weights:  68%|██████▊   | 354/517 [00:00<00:00, 1425.52it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1546.73it/s]
+
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:02<00:00,  1.82it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:03<00:00,  2.33it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:03<00:00,  2.24it/s]
+[cache] sdxl@512 pedestrian: 4/500 0.63s/img
+[cache] sdxl@512 pedestrian: 104/500 0.34s/img
+[cache] sdxl@512 pedestrian: 204/500 0.33s/img
+[cache] sdxl@512 pedestrian: 304/500 0.33s/img
+[cache] sdxl@512 pedestrian: 404/500 0.33s/img
+[cache] done <work>/cache/sdxl_512_t1/pedestrian {'backbone': 'sdxl', 'res': 512, 't_tap': 1, 'prompt': 'a highway surveillance camera photo of a pedestrian on the highway', 'n': 500, 'in_ch': [1280, 640, 320], 'strides': [16, 8, 8], 'text_dim': 2048, 'sec_per_img': 0.33225532388687135, 'z0': True}

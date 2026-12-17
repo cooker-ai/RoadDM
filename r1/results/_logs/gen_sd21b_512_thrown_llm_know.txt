@@ -1,0 +1,34 @@
+
+===== 2026-12-16 18:32:01 start gen_sd21b_512_thrown_llm_know rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'llm_know', '--n', '300']
+[gen] sd21b_512/thrown/llm_know: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  7.04it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.77it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  59%|█████▉    | 221/372 [00:00<00:00, 2207.62it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2085.87it/s]
+
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  4.03it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  4.86it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.98it/s]
+[gen] sd21b_512/thrown/llm_know 1/300 4.36s/img
+[gen] sd21b_512/thrown/llm_know 21/300 3.26s/img
+[gen] sd21b_512/thrown/llm_know 41/300 3.86s/img
+[gen] sd21b_512/thrown/llm_know 61/300 4.07s/img
+[gen] sd21b_512/thrown/llm_know 81/300 4.17s/img
+[gen] sd21b_512/thrown/llm_know 101/300 4.24s/img
+[gen] sd21b_512/thrown/llm_know 121/300 4.28s/img
+[gen] sd21b_512/thrown/llm_know 141/300 4.31s/img
+[gen] sd21b_512/thrown/llm_know 161/300 4.33s/img
+[gen] sd21b_512/thrown/llm_know 181/300 4.35s/img
+[gen] sd21b_512/thrown/llm_know 201/300 4.36s/img
+[gen] sd21b_512/thrown/llm_know 221/300 4.37s/img
+[gen] sd21b_512/thrown/llm_know 241/300 4.38s/img
+[gen] sd21b_512/thrown/llm_know 261/300 4.39s/img
+[gen] sd21b_512/thrown/llm_know 281/300 4.39s/img
+[gen] done sd21b_512/thrown/llm_know: {'set': 'sd21b_512/thrown/llm_know', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'llm_know', 'n': 300, 'steps': 60, 'sec_per_img_mean': 4.404190233889842, 'sec_per_img_sd': 0.37556870555767996, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

@@ -1,0 +1,22 @@
+
+===== 2026-12-16 19:48:21 start cache_sd21b_512_thrown rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sd21b', '--res', '512', '--cats', 'thrown']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  6.93it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  54%|█████▍    | 200/372 [00:00<00:00, 1964.05it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2027.72it/s]
+
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.62it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  7.11it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.66it/s]
+[cache] sd21b@512 thrown: 4/500 0.42s/img
+[cache] sd21b@512 thrown: 104/500 0.21s/img
+[cache] sd21b@512 thrown: 204/500 0.20s/img
+[cache] sd21b@512 thrown: 304/500 0.20s/img
+[cache] sd21b@512 thrown: 404/500 0.20s/img
+[cache] done <work>/cache/sd21b_512_t1/thrown {'backbone': 'sd21b', 'res': 512, 't_tap': 1, 'prompt': 'a highway surveillance camera photo of debris lying in a lane', 'n': 500, 'in_ch': [1280, 1280, 640, 320], 'strides': [32, 16, 8, 8], 'text_dim': 1024, 'sec_per_img': 0.1996106185913086, 'z0': True}

@@ -1,0 +1,611 @@
+{
+ "category": "obstacle",
+ "condition": "full",
+ "llm": "Qwen2.5-7B-Instruct Q4_K_M (llama.cpp)",
+ "n": 40,
+ "mean_content_words": 9.9,
+ "prompts": [
+  "Discarded bicycle wheel occludes lane markings in 4k front car view.",
+  "Small plastic toy car on the road, 4k, thrown object, frontal view from car camera",
+  "Discarded bicycle wheel occludes lane markings in 4k front camera view.",
+  "4k front-facing view of a bicycle tire tread lying on the highway.",
+  "discarded wooden pallet partially obstructing lane in 4k front view vehicle-mounted camera",
+  "Cardboard boxes and plastic crates as thrown objects on 4k highway front view.",
+  "4k view of cardboard boxes obstructing lane seen from car camera front viewpoint",
+  "Cardboard boxes obscuring lane seen in 4k front car camera viewpoint.",
+  "Cardboard boxes obstructing lane viewed from car camera 4k resolution",
+  "4k front car view of cardboard boxes and plastic crates on road.",
+  "4k front view of a large cardboard box blocking the lane seen from car-mounted camera",
+  "Discarded cardboard box obstructing lane in 4k front car view",
+  "4k front view of a large cardboard box blocking the lane seen from car-mounted camera",
+  "4k front view box occluding lane thrown object",
+  "4k front view of a large cardboard box obstructing the lane, thrown object category",
+  "Tyre tread anomaly on highway, 4k resolution, front camera view, thrown object category",
+  "4k tyre tread anomaly on road, front camera view",
+  "4k tyre tread anomaly on road from car camera view",
+  "4k front view car camera tyre tread thrown object",
+  "Black tyre tread anomaly on road, 4k front view camera shot",
+  "Wooden plank on road, 4k front view, thrown object category",
+  "Long wooden plank across lane, 4k front view, car level, thrown object",
+  "Long wooden plank across lane, 4k view, thrown object, front camera perspective",
+  "4k wooden plank across road viewed from car camera",
+  "Wooden plank on road, 4k resolution, front camera view, thrown object",
+  "tyre tread debris on road lane, 4k, frontal car camera view",
+  "tyre tread anomaly across lane viewed from car camera 4k",
+  "discarded wooden crate obstructing lane seen by car camera",
+  "Large fallen branch obstructing lane viewed from car camera 4k",
+  "4k tyre tread anomaly on road viewed from car camera",
+  "Fallen tree branch occludes lane, 4k front view car-mounted camera",
+  "Fallen tree branch occludes lane in 4k realistic front view.",
+  "4k front view of a fallen wooden crate in the lane from car camera",
+  "Fallen tree branch occludes lane in 4k front-facing car view",
+  "Fallen tree branch occludes lane in 4k frontal view.",
+  "4k plastic crate on road, front car camera view, thrown object category",
+  "4k plastic crate on road, front view vehicle-mounted camera, thrown object",
+  "4k plastic crate on road, front car camera view, thrown object anomaly",
+  "4k plastic crate on road, front view car-mounted camera, thrown object",
+  "4k plastic crate on road viewed from car front camera level"
+ ],
+ "provenance": [
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 1045111253,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A discarded bicycle wheel\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front-facing car camera viewpoint\nPROMPT: Discarded bicycle wheel occludes lane markings in 4k front car view.",
+   "prompt": "Discarded bicycle wheel occludes lane markings in 4k front car view.",
+   "content_words": 10
+  },
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2040168635,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A small plastic toy car on the road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: frontal view from car camera\nPROMPT: Small plastic toy car on the road, 4k, thrown object, frontal view from car camera",
+   "prompt": "Small plastic toy car on the road, 4k, thrown object, frontal view from car camera",
+   "content_words": 12
+  },
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3339181249,
+   "tries": 2,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A discarded bicycle wheel\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front camera view, road level\nPROMPT: Discarded bicycle wheel occludes lane markings in 4k front camera view.",
+   "prompt": "Discarded bicycle wheel occludes lane markings in 4k front camera view.",
+   "content_words": 10
+  },
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 687184071,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A bicycle tire tread\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front-facing road level view\nPROMPT: 4k front-facing view of a bicycle tire tread lying on the highway.",
+   "prompt": "4k front-facing view of a bicycle tire tread lying on the highway.",
+   "content_words": 9
+  },
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2855017041,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: discarded wooden pallet partially obstructing lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, vehicle-mounted camera\nPROMPT: discarded wooden pallet partially obstructing lane in 4k front view vehicle-mounted camera",
+   "prompt": "discarded wooden pallet partially obstructing lane in 4k front view vehicle-mounted camera",
+   "content_words": 12
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 1780251607,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Cardboard boxes and plastic crates\nRESOLUTION: 4k\nCATEGORY: Thrown object\nSTYLE: Front view from car camera\nPROMPT: Cardboard boxes and plastic crates as thrown objects on 4k highway front view.",
+   "prompt": "Cardboard boxes and plastic crates as thrown objects on 4k highway front view.",
+   "content_words": 10
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 167617736,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Cardboard boxes obstructing lane\nRESOLUTION: 4k\nCATEGORY: Thrown object\nSTYLE: Front-view car camera\nPROMPT: 4k view of cardboard boxes obstructing lane seen from car camera front viewpoint",
+   "prompt": "4k view of cardboard boxes obstructing lane seen from car camera front viewpoint",
+   "content_words": 11
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3109396946,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Cardboard boxes obscuring lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front car camera viewpoint\nPROMPT: Cardboard boxes obscuring lane seen in 4k front car camera viewpoint.",
+   "prompt": "Cardboard boxes obscuring lane seen in 4k front car camera viewpoint.",
+   "content_words": 10
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3859319534,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Cardboard boxes obstructing lane\nRESOLUTION: 4k\nCATEGORY: Highway debris\nSTYLE: Front-facing car view\nPROMPT: Cardboard boxes obstructing lane viewed from car camera 4k resolution",
+   "prompt": "Cardboard boxes obstructing lane viewed from car camera 4k resolution",
+   "content_words": 9
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2660343046,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: cardboard boxes and plastic crates\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front car camera viewpoint\nPROMPT: 4k front car view of cardboard boxes and plastic crates on road.",
+   "prompt": "4k front car view of cardboard boxes and plastic crates on road.",
+   "content_words": 9
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 1663214984,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A large cardboard box blocking the lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: 4k front view of a large cardboard box blocking the lane seen from car-mounted camera",
+   "prompt": "4k front view of a large cardboard box blocking the lane seen from car-mounted camera",
+   "content_words": 12
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3486706583,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A discarded cardboard box obscuring lane markings\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: Discarded cardboard box obstructing lane in 4k front car view",
+   "prompt": "Discarded cardboard box obstructing lane in 4k front car view",
+   "content_words": 9
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 4065702886,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A large cardboard box partially blocking the lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: 4k front view of a large cardboard box blocking the lane seen from car-mounted camera",
+   "prompt": "4k front view of a large cardboard box blocking the lane seen from car-mounted camera",
+   "content_words": 12
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3961644861,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A large thrown box occluding lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: 4k front view box occluding lane thrown object",
+   "prompt": "4k front view box occluding lane thrown object",
+   "content_words": 8
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2284452010,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A large cardboard box obstructing the lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, vehicle-mounted camera\nPROMPT: 4k front view of a large cardboard box obstructing the lane, thrown object category",
+   "prompt": "4k front view of a large cardboard box obstructing the lane, thrown object category",
+   "content_words": 11
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 477132087,
+   "tries": 2,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: Tyre tread lying on asphalt\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: Tyre tread anomaly on highway, 4k resolution, front camera view, thrown object category",
+   "prompt": "Tyre tread anomaly on highway, 4k resolution, front camera view, thrown object category",
+   "content_words": 12
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 174335512,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: tyre tread on road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front-view car camera\nPROMPT: 4k tyre tread anomaly on road, front camera view",
+   "prompt": "4k tyre tread anomaly on road, front camera view",
+   "content_words": 8
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 469197843,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: tyre tread on road surface\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front-facing car camera view\nPROMPT: 4k tyre tread anomaly on road from car camera view",
+   "prompt": "4k tyre tread anomaly on road from car camera view",
+   "content_words": 8
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 4067333996,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: tyre tread lying on the road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view from car camera\nPROMPT: 4k front view car camera tyre tread thrown object",
+   "prompt": "4k front view car camera tyre tread thrown object",
+   "content_words": 9
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 504903273,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: Black tyre tread on road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: Black tyre tread anomaly on road, 4k front view camera shot",
+   "prompt": "Black tyre tread anomaly on road, 4k front view camera shot",
+   "content_words": 10
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3568924445,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Wooden plank on the road\nRESOLUTION: 4k\nCATEGORY: Thrown object\nSTYLE: Front view from car camera\nPROMPT: Wooden plank on road, 4k front view, thrown object category",
+   "prompt": "Wooden plank on road, 4k front view, thrown object category",
+   "content_words": 9
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3397778927,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: A long wooden plank lying across the lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car level\nPROMPT: Long wooden plank across lane, 4k front view, car level, thrown object",
+   "prompt": "Long wooden plank across lane, 4k front view, car level, thrown object",
+   "content_words": 12
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 940514410,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: A long wooden plank lying across the lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view from vehicle camera\nPROMPT: Long wooden plank across lane, 4k view, thrown object, front camera perspective",
+   "prompt": "Long wooden plank across lane, 4k view, thrown object, front camera perspective",
+   "content_words": 12
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 4161847161,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Wooden plank lying across the road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: seen from front car camera at road level\nPROMPT: 4k wooden plank across road viewed from car camera",
+   "prompt": "4k wooden plank across road viewed from car camera",
+   "content_words": 8
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 699252555,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: A wooden plank lying across the lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: Wooden plank on road, 4k resolution, front camera view, thrown object",
+   "prompt": "Wooden plank on road, 4k resolution, front camera view, thrown object",
+   "content_words": 10
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3771055496,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: tyre tread on road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: frontal car camera view\nPROMPT: tyre tread debris on road lane, 4k, frontal car camera view",
+   "prompt": "tyre tread debris on road lane, 4k, frontal car camera view",
+   "content_words": 10
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2589641589,
+   "tries": 2,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: tyre tread lying across lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front-view car camera\nPROMPT: tyre tread anomaly across lane viewed from car camera 4k",
+   "prompt": "tyre tread anomaly across lane viewed from car camera 4k",
+   "content_words": 9
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 1300885791,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: discarded wooden crate obstructing lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front-view car-mounted camera\nPROMPT: discarded wooden crate obstructing lane seen by car camera",
+   "prompt": "discarded wooden crate obstructing lane seen by car camera",
+   "content_words": 8
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2813790793,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: A large fallen branch obstructing lane\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: frontal view from car camera\nPROMPT: Large fallen branch obstructing lane viewed from car camera 4k",
+   "prompt": "Large fallen branch obstructing lane viewed from car camera 4k",
+   "content_words": 9
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3743110216,
+   "tries": 2,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "ANOMALY: tyre tread on road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front car camera viewpoint\nPROMPT: 4k tyre tread anomaly on road viewed from car camera",
+   "prompt": "4k tyre tread anomaly on road viewed from car camera",
+   "content_words": 8
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2680296199,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "ANOMALY: Fallen tree branch\nRESOLUTION: 4k\nCATEGORY: Thrown object\nSTYLE: Front view, car-mounted camera\nPROMPT: Fallen tree branch occludes lane, 4k front view car-mounted camera",
+   "prompt": "Fallen tree branch occludes lane, 4k front view car-mounted camera",
+   "content_words": 11
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3290752980,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "ANOMALY: Fallen tree branch\nRESOLUTION: 4k\nCATEGORY: Thrown object\nSTYLE: Front view, car level, realistic\nPROMPT: Fallen tree branch occludes lane in 4k realistic front view.",
+   "prompt": "Fallen tree branch occludes lane in 4k realistic front view.",
+   "content_words": 9
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3532271785,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "ANOMALY: A fallen wooden crate\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view from vehicle camera\nPROMPT: 4k front view of a fallen wooden crate in the lane from car camera",
+   "prompt": "4k front view of a fallen wooden crate in the lane from car camera",
+   "content_words": 9
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2135058353,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "ANOMALY: Fallen tree branch on lane\nRESOLUTION: 4k\nCATEGORY: Highway debris\nSTYLE: Front-facing car camera view\nPROMPT: Fallen tree branch occludes lane in 4k front-facing car view",
+   "prompt": "Fallen tree branch occludes lane in 4k front-facing car view",
+   "content_words": 10
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3677964419,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "ANOMALY: Fallen tree branch\nRESOLUTION: 4k\nCATEGORY: Thrown object\nSTYLE: Frontal view, car level\nPROMPT: Fallen tree branch occludes lane in 4k frontal view.",
+   "prompt": "Fallen tree branch occludes lane in 4k frontal view.",
+   "content_words": 8
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 3612264412,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Plastic crate on road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: 4k plastic crate on road, front car camera view, thrown object category",
+   "prompt": "4k plastic crate on road, front car camera view, thrown object category",
+   "content_words": 11
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 1622834034,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: A plastic crate on the road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, vehicle-mounted camera\nPROMPT: 4k plastic crate on road, front view vehicle-mounted camera, thrown object",
+   "prompt": "4k plastic crate on road, front view vehicle-mounted camera, thrown object",
+   "content_words": 11
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 2043791867,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Plastic crate on the road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: 4k plastic crate on road, front car camera view, thrown object anomaly",
+   "prompt": "4k plastic crate on road, front car camera view, thrown object anomaly",
+   "content_words": 11
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 253139129,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Plastic crate on road\nRESOLUTION: 4k\nCATEGORY: thrown object\nSTYLE: front view, car-mounted camera\nPROMPT: 4k plastic crate on road, front view car-mounted camera, thrown object",
+   "prompt": "4k plastic crate on road, front view car-mounted camera, thrown object",
+   "content_words": 11
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "full",
+   "seed": 436215420,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "ANOMALY: Plastic crate on road\nRESOLUTION: 4k\nCATEGORY: Thrown object\nSTYLE: Front view, car level\nPROMPT: 4k plastic crate on road viewed from car front camera level",
+   "prompt": "4k plastic crate on road viewed from car front camera level",
+   "content_words": 9
+  }
+ ]
+}

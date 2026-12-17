@@ -1,0 +1,10 @@
+{
+ "set": "sdxl_768/pedestrian/full_noad",
+ "dec": "road_full_s0",
+ "n": 300,
+ "tau": 0.5,
+ "fg_mean": 0.0005168773509837963,
+ "fg_median": 0.0,
+ "empty_rate": 0.6433333333333333,
+ "sec": 96.9
+}

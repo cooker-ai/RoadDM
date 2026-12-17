@@ -1,0 +1,37 @@
+
+===== 2026-12-16 14:54:48 start dec_sd21b_512_crack_road_base_s2 rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'crack', '--dec', 'road_base', '--seed', '2']
+<work>/code/rdm/train_decoder.py:149: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.9442, "bce": 13.3991, "ce": 0.7186, "loss": 14.9801, "sec": 12.5}
+{"iter": 100, "dice": 0.3296, "bce": 0.1212, "ce": 0.0005, "loss": 0.4472, "sec": 33.2}
+{"iter": 200, "dice": 0.2893, "bce": 0.0887, "ce": 0.0002, "loss": 0.3738, "sec": 51.4}
+{"iter": 300, "dice": 0.3252, "bce": 0.1702, "ce": 0.0001, "loss": 0.4969, "sec": 69.5}
+{"iter": 400, "dice": 0.3036, "bce": 0.13, "ce": 0.0001, "loss": 0.432, "sec": 88.1}
+{"iter": 500, "dice": 0.1422, "bce": 0.0712, "ce": 0.0001, "loss": 0.2107, "sec": 106.8}
+{"iter": 600, "dice": 0.1612, "bce": 0.0285, "ce": 0.0001, "loss": 0.19, "sec": 125.4}
+{"iter": 700, "dice": 0.1395, "bce": 0.0566, "ce": 0.0001, "loss": 0.1966, "sec": 143.7}
+{"iter": 800, "dice": 0.0988, "bce": 0.0598, "ce": 0.0001, "loss": 0.1592, "sec": 161.8}
+{"iter": 900, "dice": 0.1093, "bce": 0.0413, "ce": 0.0, "loss": 0.1508, "sec": 180.7}
+{"iter": 1000, "dice": 0.1635, "bce": 0.0366, "ce": 0.0, "loss": 0.2005, "sec": 199.7}
+{"iter": 1100, "dice": 0.1511, "bce": 0.0718, "ce": 0.0, "loss": 0.2214, "sec": 218.1}
+{"iter": 1200, "dice": 0.1073, "bce": 0.0407, "ce": 0.0, "loss": 0.148, "sec": 236.6}
+{"iter": 1300, "dice": 0.0391, "bce": 0.0367, "ce": 0.0, "loss": 0.0764, "sec": 255.4}
+{"iter": 1400, "dice": 0.1411, "bce": 0.0464, "ce": 0.0, "loss": 0.1869, "sec": 272.6}
+{"iter": 1500, "dice": 0.1639, "bce": 0.0234, "ce": 0.0, "loss": 0.1845, "sec": 290.4}
+{"iter": 1600, "dice": 0.0787, "bce": 0.0169, "ce": 0.0, "loss": 0.0953, "sec": 308.7}
+{"iter": 1700, "dice": 0.1123, "bce": 0.0853, "ce": 0.0, "loss": 0.1958, "sec": 327.6}
+{"iter": 1800, "dice": 0.0635, "bce": 0.0301, "ce": 0.0, "loss": 0.0939, "sec": 346.1}
+{"iter": 1900, "dice": 0.0539, "bce": 0.0411, "ce": 0.0, "loss": 0.0952, "sec": 364.7}
+{"iter": 2000, "dice": 0.0851, "bce": 0.0495, "ce": 0.0, "loss": 0.1368, "sec": 383.6}
+{"iter": 2100, "dice": 0.0649, "bce": 0.0435, "ce": 0.0, "loss": 0.1068, "sec": 402.5}
+{"iter": 2200, "dice": 0.0836, "bce": 0.0412, "ce": 0.0, "loss": 0.1251, "sec": 422.0}
+{"iter": 2300, "dice": 0.11, "bce": 0.0676, "ce": 0.0, "loss": 0.1757, "sec": 441.4}
+{"iter": 2400, "dice": 0.0545, "bce": 0.022, "ce": 0.0, "loss": 0.077, "sec": 460.2}
+{"iter": 2500, "dice": 0.056, "bce": 0.0464, "ce": 0.0, "loss": 0.1028, "sec": 478.8}
+{"iter": 2600, "dice": 0.0754, "bce": 0.0267, "ce": 0.0, "loss": 0.1019, "sec": 498.2}
+{"iter": 2700, "dice": 0.051, "bce": 0.0335, "ce": 0.0, "loss": 0.0846, "sec": 516.9}
+{"iter": 2800, "dice": 0.0683, "bce": 0.0299, "ce": 0.0, "loss": 0.0979, "sec": 535.9}
+{"iter": 2900, "dice": 0.071, "bce": 0.0226, "ce": 0.0, "loss": 0.093, "sec": 554.2}
+{"iter": 3000, "dice": 0.0695, "bce": 0.0164, "ce": 0.0, "loss": 0.0861, "sec": 571.8}
+[result] crack road_base s2: IoU 48.45 Dice 65.28 BF 43.86 params 13.874M tau 0.5 (9.5 min)

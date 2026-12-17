@@ -1,0 +1,25 @@
+
+===== 2026-12-17 13:00:30 start dsval_pedestrian_R300_r1024_s2 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'pedestrian', '--name', 'R300_r1024val', '--seed', '2', '--real', '300', '--res', '1024', '--eval', 'val']
+[downstream] training items: 300 (real 300, generated {}, subsample 0)
+[downstream] evaluation on val: 90 images
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.2306, "sec": 149.1}
+{"iter": 400, "loss": 0.8843, "sec": 425.1}
+{"iter": 600, "loss": 0.6301, "sec": 710.9}
+{"iter": 800, "loss": 0.4874, "sec": 1022.3}
+{"iter": 1000, "loss": 0.4273, "sec": 1323.3}
+{"iter": 1200, "loss": 0.4279, "sec": 1541.0}
+{"iter": 1400, "loss": 0.3993, "sec": 1740.4}
+{"iter": 1600, "loss": 0.3762, "sec": 2008.4}
+{"iter": 1800, "loss": 0.3788, "sec": 2286.4}
+{"iter": 2000, "loss": 0.4009, "sec": 2529.0}
+[downstream] pedestrian R300_r1024val s2: PA 99.92 F1 83.68 AP 78.34 IoU 71.93

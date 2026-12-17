@@ -1,0 +1,10 @@
+{
+ "set": "sd21b_512/thrown/brief_noad",
+ "dec": "road_full_s0",
+ "n": 300,
+ "tau": 0.5,
+ "fg_mean": 0.0002181879679361979,
+ "fg_median": 0.0,
+ "empty_rate": 0.6233333333333333,
+ "sec": 55.3
+}

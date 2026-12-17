@@ -1,0 +1,12 @@
+
+===== 2026-12-17 14:03:44 start nnref_thrown rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.nnref', '--cat', 'thrown']
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 19348.75it/s]
+[nnref] thrown sd21b_512/full: nn 0.872, dup 0.000, 0 distinct label frames
+[nnref] thrown sd21b_512/full_noad: nn 0.800, dup 0.000, 0 distinct label frames
+[nnref] thrown sd21v_768/full: nn 0.868, dup 0.000, 0 distinct label frames
+[nnref] thrown sd21v_768/full_noad: nn 0.798, dup 0.000, 0 distinct label frames
+[nnref] thrown sdxl_1024/full: nn 0.872, dup 0.000, 0 distinct label frames
+[nnref] thrown sdxl_1024/full_noad: nn 0.832, dup 0.000, 0 distinct label frames
+[nnref] thrown: test 0.896/0.035, pool 0.915/0.227

@@ -1,0 +1,38 @@
+
+===== 2026-12-16 22:22:57 start gen_sd21v_768_thrown_full rev=3 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21v', '--res', '768', '--cat', 'thrown', '--pvar', 'full', '--n', '300']
+[gen] sd21v_768/thrown/full: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  6.84it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  3.36it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  6.60it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  56%|█████▋    | 210/372 [00:00<00:00, 2089.28it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2190.06it/s]
+
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  6.52it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  6.06it/s]
+[gen] sd21v_768/thrown/full: domain adapter merged (128 layers, x1.0)
+[gen] sd21v_768/thrown/full 1/300 7.03s/img
+[gen] sd21v_768/thrown/full 21/300 6.27s/img
+[gen] sd21v_768/thrown/full 41/300 6.26s/img
+[gen] sd21v_768/thrown/full 61/300 6.26s/img
+[gen] sd21v_768/thrown/full 81/300 6.21s/img
+[gen] sd21v_768/thrown/full 101/300 6.21s/img
+[gen] sd21v_768/thrown/full 121/300 6.20s/img
+[gen] sd21v_768/thrown/full 141/300 5.98s/img
+[gen] sd21v_768/thrown/full 161/300 5.82s/img
+[gen] sd21v_768/thrown/full 181/300 5.70s/img
+[gen] sd21v_768/thrown/full 201/300 5.60s/img
+[gen] sd21v_768/thrown/full 221/300 5.44s/img
+[gen] sd21v_768/thrown/full 241/300 5.34s/img
+[gen] sd21v_768/thrown/full 261/300 5.24s/img
+[gen] sd21v_768/thrown/full 281/300 5.25s/img
+[gen] done sd21v_768/thrown/full: {'set': 'sd21v_768/thrown/full', 'bb': 'sd21v', 'res': 768, 'cat': 'thrown', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': '9fec48a2622e393c1e8a6af29259c301271a9175', 'adapter_mult': 1.0, 'sec_per_img_mean': 5.282314920585428, 'sec_per_img_sd': 0.9513175486250482, 'peak_gb': 3.767103672027588, 'device': 'NVIDIA GeForce RTX 4090'}
+
+===== 2026-12-17 10:01:51 start gen_sd21v_768_thrown_full rev=3 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21v', '--res', '768', '--cat', 'thrown', '--pvar', 'full', '--n', '300']
+[gen] sd21v_768/thrown/full: 300 done, 0 to go, 40 prompts

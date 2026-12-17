@@ -1,0 +1,35 @@
+
+===== 2026-12-17 14:16:33 start gen_sd21b_512_thrown_llm_noad rev=3 gpu=2 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'llm', '--n', '300', '--adapter', 'off', '--tag', '_noad']
+[gen] sd21b_512/thrown/llm_noad: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00,  5.82it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  6.95it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  2.96it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.71it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  74%|███████▍  | 275/372 [00:00<00:00, 2746.30it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2805.46it/s]
+
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.43it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.78it/s]
+[gen] sd21b_512/thrown/llm_noad 1/300 4.05s/img
+[gen] sd21b_512/thrown/llm_noad 21/300 2.54s/img
+[gen] sd21b_512/thrown/llm_noad 41/300 2.62s/img
+[gen] sd21b_512/thrown/llm_noad 61/300 3.10s/img
+[gen] sd21b_512/thrown/llm_noad 81/300 3.44s/img
+[gen] sd21b_512/thrown/llm_noad 101/300 3.64s/img
+[gen] sd21b_512/thrown/llm_noad 121/300 3.77s/img
+[gen] sd21b_512/thrown/llm_noad 141/300 3.87s/img
+[gen] sd21b_512/thrown/llm_noad 161/300 3.94s/img
+[gen] sd21b_512/thrown/llm_noad 181/300 4.14s/img
+[gen] sd21b_512/thrown/llm_noad 201/300 4.33s/img
+[gen] sd21b_512/thrown/llm_noad 221/300 4.48s/img
+[gen] sd21b_512/thrown/llm_noad 241/300 4.60s/img
+[gen] sd21b_512/thrown/llm_noad 261/300 4.71s/img
+[gen] sd21b_512/thrown/llm_noad 281/300 4.81s/img
+[gen] done sd21b_512/thrown/llm_noad: {'set': 'sd21b_512/thrown/llm_noad', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'llm', 'n': 300, 'steps': 60, 'adapter': None, 'adapter_mult': None, 'sec_per_img_mean': 4.896781844580733, 'sec_per_img_sd': 1.1987619643008116, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

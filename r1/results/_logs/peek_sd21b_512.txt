@@ -1,0 +1,8 @@
+
+===== 2026-12-16 18:38:10 start peek_sd21b_512 rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.peek', 'sd21b_512/thrown/full', 'sd21b_512/pedestrian/full']
+[peek] <work>/results_wt/results/peek/sd21b_512__thrown__full.jpg
+[peek] <work>/results_wt/results/peek/sd21b_512__pedestrian__full.jpg
+
+===== 2026-12-17 10:24:56 start peek_sd21b_512 rev=2 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.peek', 'sd21b_512/thrown/full', 'sd21b_512/pedestrian/full']
+[peek] <work>/results_wt/results/peek/sd21b_512__thrown__full.jpg
+[peek] <work>/results_wt/results/peek/sd21b_512__pedestrian__full.jpg

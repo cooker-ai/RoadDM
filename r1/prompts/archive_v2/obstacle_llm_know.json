@@ -1,0 +1,611 @@
+{
+ "category": "obstacle",
+ "condition": "llm_know",
+ "llm": "Qwen2.5-7B-Instruct Q4_K_M (llama.cpp)",
+ "n": 40,
+ "mean_content_words": 21.275,
+ "prompts": [
+  "An object, likely a large rock, lying across the center lane of the highway, casting short shadows on the black asphalt and partially obscuring the lane markings, seen from the front camera of a car at road level.",
+  "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, seen from a front-facing car camera.",
+  "An object, such as a tyre tread, lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+  "A tyre tread lying on the road, casting short shadows on the asphalt and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+  "An object lying on the road, casting short shadows and occluding lane markings, seen from a front-facing vehicle camera at road level, with the object contrasting in color against the grey asphalt.",
+  "Generate an image of a highway with lost cargo, such as cardboard boxes and plastic crates, lying across the travel lane, casting short shadows on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level.",
+  "A close-up of a car front camera view showing cardboard boxes and plastic crates lying across the travel lane, casting short shadows and partially occluding the lane markings, contrasting with the grey asphalt surface.",
+  "A car-mounted camera captures a scene where cardboard boxes and plastic crates, in sharp contrast to the grey asphalt, lie partially blocking the lane, casting short shadows and occluding lane markings.",
+  "A clear day view from the front camera of a car shows lost cargo, including cardboard boxes and wooden pallets, lying across the travel lane on a grey asphalt highway, partially occluding lane markings and casting short shadows.",
+  "A car-mounted camera captures a scene of lost cargo, including cardboard boxes and plastic crates, lying in the travel lane on a highway, casting short shadows on the grey asphalt and partially occluding the lane markings.",
+  "A box lying on the road, visible to a front-facing car camera, casting a short shadow on the asphalt and partially occluding lane markings. The box contrasts with the grey road surface and is a few decimetres high.",
+  "A box lying on the road, casting a short shadow, occluding lane markings, and contrasting with the grey asphalt surface, viewed from a front-facing vehicle-mounted camera at road level.",
+  "A box lying on the road, casting short shadows and partially occluding lane markings, visible in a front-facing car camera view at road level.",
+  "A box lying on the road, visible in a front-facing vehicle camera, casting a short shadow and occluding lane markings, with a contrasting color to the grey asphalt.",
+  "A box lying on the road, casting a short shadow and partially occluding lane markings, visible in a front-facing vehicle camera at road level.",
+  "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+  "A tyre tread lying on the road, casting a short shadow and occluding lane markings, viewed from a front-facing car camera at road level.",
+  "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+  "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+  "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+  "A wooden plank lying on the road, casting a short shadow on the asphalt and partially occluding lane markings, seen from the front camera of a car at road level.",
+  "A wooden plank lying across the center lane of a highway, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level. The plank contrasts with the gray road surface and appears clearly defined in the image.",
+  "A wooden plank lying across the centre lane of a highway, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level.",
+  "A wooden plank lying across the travel lane, casting short shadows on the asphalt and partially occluding the lane markings, seen from the front camera of a car at road level.",
+  "A wooden plank lying on the highway, casting a short shadow and partially occluding the lane markings, seen from the front camera of a car at road level.",
+  "A car front-facing camera captures debris on the road lane, including tyre treads, a small wooden box, and a branch, casting short shadows and contrasting with the grey asphalt, occluding lane markings.",
+  "A small tyre tread lying across the right lane of a highway, casting a short shadow and partially obscuring the lane marking, viewed from a front-facing car camera.",
+  "Debris on a road lane, seen from the front camera of a car at road level, including tyre treads and a large rock obstructing the lane, casting short shadows on the asphalt and occluding lane markings.",
+  "A small tyre tread lying across the right lane of a highway, casting a short shadow and partially obscuring the lane marking, viewed from a front-facing car camera.",
+  "A car front camera view of debris on a road lane, including a tyre tread and a box partially obstructing lane markings, with short shadows and contrasting colors against the grey asphalt.",
+  "A fallen tree branch in the lane, casting a short shadow on the grey asphalt, partially occluding the white lane marking, and contrasting in color with the road surface, captured by a front-facing car-mounted camera.",
+  "A fallen object obstructing the lane, visible in the front camera view from a car, casting a short shadow on the grey asphalt, partially occluding the white lane markings, and contrasting in color with the road surface.",
+  "A fallen tree branch lying across the lane, casting short shadows on the asphalt and partially occluding the lane markings, taken from the front camera of a car at road level on a sunny day.",
+  "A fallen tree branch in the lane, casting a short shadow on the asphalt, partially occluding the white lane marking, and contrasting with the grey road surface, captured by a front-facing car camera at road level.",
+  "A fallen tree branch in the lane, casting short shadows on the asphalt, occluding the white lane marking, and contrasting with the grey road surface, captured by a front-facing car camera at road level on a clear day.",
+  "A plastic crate lying on the road, casting a short shadow on the asphalt and occluding lane markings, seen from the front camera of a car at road level.",
+  "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from the front camera of a car at road level.",
+  "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+  "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level, with a contrasting color to the grey asphalt.",
+  "A plastic crate lying on the road, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level, with the crate contrasting in color against the grey road surface."
+ ],
+ "provenance": [
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3835099265,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "An object, likely a large rock, lying across the center lane of the highway, casting short shadows on the black asphalt and partially obscuring the lane markings, seen from the front camera of a car at road level.",
+   "prompt": "An object, likely a large rock, lying across the center lane of the highway, casting short shadows on the black asphalt and partially obscuring the lane markings, seen from the front camera of a car at road level.",
+   "content_words": 24
+  },
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2395825050,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, seen from a front-facing car camera.",
+   "prompt": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, seen from a front-facing car camera.",
+   "content_words": 16
+  },
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 4066427170,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "An object, such as a tyre tread, lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "prompt": "An object, such as a tyre tread, lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "content_words": 20
+  },
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2656456334,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A tyre tread lying on the road, casting short shadows on the asphalt and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "prompt": "A tyre tread lying on the road, casting short shadows on the asphalt and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "content_words": 19
+  },
+  {
+   "request": "an object lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3345767286,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "An object lying on the road, casting short shadows and occluding lane markings, seen from a front-facing vehicle camera at road level, with the object contrasting in color against the grey asphalt.",
+   "prompt": "An object lying on the road, casting short shadows and occluding lane markings, seen from a front-facing vehicle camera at road level, with the object contrasting in color against the grey asphalt.",
+   "content_words": 22
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2421899559,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "Generate an image of a highway with lost cargo, such as cardboard boxes and plastic crates, lying across the travel lane, casting short shadows on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level.",
+   "prompt": "Generate an image of a highway with lost cargo, such as cardboard boxes and plastic crates, lying across the travel lane, casting short shadows on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level.",
+   "content_words": 28
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3877530554,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A close-up of a car front camera view showing cardboard boxes and plastic crates lying across the travel lane, casting short shadows and partially occluding the lane markings, contrasting with the grey asphalt surface.",
+   "prompt": "A close-up of a car front camera view showing cardboard boxes and plastic crates lying across the travel lane, casting short shadows and partially occluding the lane markings, contrasting with the grey asphalt surface.",
+   "content_words": 26
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2908459581,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A car-mounted camera captures a scene where cardboard boxes and plastic crates, in sharp contrast to the grey asphalt, lie partially blocking the lane, casting short shadows and occluding lane markings.",
+   "prompt": "A car-mounted camera captures a scene where cardboard boxes and plastic crates, in sharp contrast to the grey asphalt, lie partially blocking the lane, casting short shadows and occluding lane markings.",
+   "content_words": 24
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2400457882,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A clear day view from the front camera of a car shows lost cargo, including cardboard boxes and wooden pallets, lying across the travel lane on a grey asphalt highway, partially occluding lane markings and casting short shadows.",
+   "prompt": "A clear day view from the front camera of a car shows lost cargo, including cardboard boxes and wooden pallets, lying across the travel lane on a grey asphalt highway, partially occluding lane markings and casting short shadows.",
+   "content_words": 28
+  },
+  {
+   "request": "lost cargo on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 1781806445,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A car-mounted camera captures a scene of lost cargo, including cardboard boxes and plastic crates, lying in the travel lane on a highway, casting short shadows on the grey asphalt and partially occluding the lane markings.",
+   "prompt": "A car-mounted camera captures a scene of lost cargo, including cardboard boxes and plastic crates, lying in the travel lane on a highway, casting short shadows on the grey asphalt and partially occluding the lane markings.",
+   "content_words": 25
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3432961608,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A box lying on the road, visible to a front-facing car camera, casting a short shadow on the asphalt and partially occluding lane markings. The box contrasts with the grey road surface and is a few decimetres high.",
+   "prompt": "A box lying on the road, visible to a front-facing car camera, casting a short shadow on the asphalt and partially occluding lane markings. The box contrasts with the grey road surface and is a few decimetres high.",
+   "content_words": 24
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 744204356,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A box lying on the road, casting a short shadow, occluding lane markings, and contrasting with the grey asphalt surface, viewed from a front-facing vehicle-mounted camera at road level.",
+   "prompt": "A box lying on the road, casting a short shadow, occluding lane markings, and contrasting with the grey asphalt surface, viewed from a front-facing vehicle-mounted camera at road level.",
+   "content_words": 21
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 4215895674,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A box lying on the road, casting short shadows and partially occluding lane markings, visible in a front-facing car camera view at road level.",
+   "prompt": "A box lying on the road, casting short shadows and partially occluding lane markings, visible in a front-facing car camera view at road level.",
+   "content_words": 18
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 744016691,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A box lying on the road, visible in a front-facing vehicle camera, casting a short shadow and occluding lane markings, with a contrasting color to the grey asphalt.",
+   "prompt": "A box lying on the road, visible in a front-facing vehicle camera, casting a short shadow and occluding lane markings, with a contrasting color to the grey asphalt.",
+   "content_words": 18
+  },
+  {
+   "request": "a box on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3809825655,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A box lying on the road, casting a short shadow and partially occluding lane markings, visible in a front-facing vehicle camera at road level.",
+   "prompt": "A box lying on the road, casting a short shadow and partially occluding lane markings, visible in a front-facing vehicle camera at road level.",
+   "content_words": 17
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2256215263,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "prompt": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "content_words": 18
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 25497533,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A tyre tread lying on the road, casting a short shadow and occluding lane markings, viewed from a front-facing car camera at road level.",
+   "prompt": "A tyre tread lying on the road, casting a short shadow and occluding lane markings, viewed from a front-facing car camera at road level.",
+   "content_words": 17
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 448051957,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "prompt": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "content_words": 18
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 839386072,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "prompt": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "content_words": 18
+  },
+  {
+   "request": "a tyre tread on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3293652602,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "prompt": "A tyre tread lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "content_words": 18
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3211421583,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A wooden plank lying on the road, casting a short shadow on the asphalt and partially occluding lane markings, seen from the front camera of a car at road level.",
+   "prompt": "A wooden plank lying on the road, casting a short shadow on the asphalt and partially occluding lane markings, seen from the front camera of a car at road level.",
+   "content_words": 18
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 177523256,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A wooden plank lying across the center lane of a highway, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level. The plank contrasts with the gray road surface and appears clearly defined in the image.",
+   "prompt": "A wooden plank lying across the center lane of a highway, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level. The plank contrasts with the gray road surface and appears clearly defined in the image.",
+   "content_words": 30
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 913697051,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A wooden plank lying across the centre lane of a highway, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level.",
+   "prompt": "A wooden plank lying across the centre lane of a highway, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level.",
+   "content_words": 21
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2899902176,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A wooden plank lying across the travel lane, casting short shadows on the asphalt and partially occluding the lane markings, seen from the front camera of a car at road level.",
+   "prompt": "A wooden plank lying across the travel lane, casting short shadows on the asphalt and partially occluding the lane markings, seen from the front camera of a car at road level.",
+   "content_words": 20
+  },
+  {
+   "request": "a wooden plank on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 1935147207,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A wooden plank lying on the highway, casting a short shadow and partially occluding the lane markings, seen from the front camera of a car at road level.",
+   "prompt": "A wooden plank lying on the highway, casting a short shadow and partially occluding the lane markings, seen from the front camera of a car at road level.",
+   "content_words": 17
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 1981167430,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A car front-facing camera captures debris on the road lane, including tyre treads, a small wooden box, and a branch, casting short shadows and contrasting with the grey asphalt, occluding lane markings.",
+   "prompt": "A car front-facing camera captures debris on the road lane, including tyre treads, a small wooden box, and a branch, casting short shadows and contrasting with the grey asphalt, occluding lane markings.",
+   "content_words": 24
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 1630969742,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A small tyre tread lying across the right lane of a highway, casting a short shadow and partially obscuring the lane marking, viewed from a front-facing car camera.",
+   "prompt": "A small tyre tread lying across the right lane of a highway, casting a short shadow and partially obscuring the lane marking, viewed from a front-facing car camera.",
+   "content_words": 20
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 211123781,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "Debris on a road lane, seen from the front camera of a car at road level, including tyre treads and a large rock obstructing the lane, casting short shadows on the asphalt and occluding lane markings.",
+   "prompt": "Debris on a road lane, seen from the front camera of a car at road level, including tyre treads and a large rock obstructing the lane, casting short shadows on the asphalt and occluding lane markings.",
+   "content_words": 23
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3112406998,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A small tyre tread lying across the right lane of a highway, casting a short shadow and partially obscuring the lane marking, viewed from a front-facing car camera.",
+   "prompt": "A small tyre tread lying across the right lane of a highway, casting a short shadow and partially obscuring the lane marking, viewed from a front-facing car camera.",
+   "content_words": 20
+  },
+  {
+   "request": "debris on a road lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 430707268,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches."
+   ],
+   "raw": "A car front camera view of debris on a road lane, including a tyre tread and a box partially obstructing lane markings, with short shadows and contrasting colors against the grey asphalt.",
+   "prompt": "A car front camera view of debris on a road lane, including a tyre tread and a box partially obstructing lane markings, with short shadows and contrasting colors against the grey asphalt.",
+   "content_words": 22
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 1539924568,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "A fallen tree branch in the lane, casting a short shadow on the grey asphalt, partially occluding the white lane marking, and contrasting in color with the road surface, captured by a front-facing car-mounted camera.",
+   "prompt": "A fallen tree branch in the lane, casting a short shadow on the grey asphalt, partially occluding the white lane marking, and contrasting in color with the road surface, captured by a front-facing car-mounted camera.",
+   "content_words": 24
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 1411245576,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "A fallen object obstructing the lane, visible in the front camera view from a car, casting a short shadow on the grey asphalt, partially occluding the white lane markings, and contrasting in color with the road surface.",
+   "prompt": "A fallen object obstructing the lane, visible in the front camera view from a car, casting a short shadow on the grey asphalt, partially occluding the white lane markings, and contrasting in color with the road surface.",
+   "content_words": 23
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3052475265,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "A fallen tree branch lying across the lane, casting short shadows on the asphalt and partially occluding the lane markings, taken from the front camera of a car at road level on a sunny day.",
+   "prompt": "A fallen tree branch lying across the lane, casting short shadows on the asphalt and partially occluding the lane markings, taken from the front camera of a car at road level on a sunny day.",
+   "content_words": 22
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3101663477,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "A fallen tree branch in the lane, casting a short shadow on the asphalt, partially occluding the white lane marking, and contrasting with the grey road surface, captured by a front-facing car camera at road level.",
+   "prompt": "A fallen tree branch in the lane, casting a short shadow on the asphalt, partially occluding the white lane marking, and contrasting with the grey road surface, captured by a front-facing car camera at road level.",
+   "content_words": 24
+  },
+  {
+   "request": "a fallen object in the lane, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 438788995,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight."
+   ],
+   "raw": "A fallen tree branch in the lane, casting short shadows on the asphalt, occluding the white lane marking, and contrasting with the grey road surface, captured by a front-facing car camera at road level on a clear day.",
+   "prompt": "A fallen tree branch in the lane, casting short shadows on the asphalt, occluding the white lane marking, and contrasting with the grey road surface, captured by a front-facing car camera at road level on a clear day.",
+   "content_words": 25
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 4075698097,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A plastic crate lying on the road, casting a short shadow on the asphalt and occluding lane markings, seen from the front camera of a car at road level.",
+   "prompt": "A plastic crate lying on the road, casting a short shadow on the asphalt and occluding lane markings, seen from the front camera of a car at road level.",
+   "content_words": 17
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 3196139651,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from the front camera of a car at road level.",
+   "prompt": "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from the front camera of a car at road level.",
+   "content_words": 17
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 668089680,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "prompt": "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level.",
+   "content_words": 18
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2832007301,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level, with a contrasting color to the grey asphalt.",
+   "prompt": "A plastic crate lying on the road, casting a short shadow and partially occluding lane markings, viewed from a front-facing car camera at road level, with a contrasting color to the grey asphalt.",
+   "content_words": 22
+  },
+  {
+   "request": "a plastic crate lying on the road, seen from the front camera of a car at road level",
+   "cond": "llm_know",
+   "seed": 2114930989,
+   "tries": 1,
+   "knowledge": [
+    "Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.",
+    "Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.",
+    "Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve."
+   ],
+   "raw": "A plastic crate lying on the road, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level, with the crate contrasting in color against the grey road surface.",
+   "prompt": "A plastic crate lying on the road, casting a short shadow on the asphalt and partially occluding the lane markings, viewed from the front camera of a car at road level, with the crate contrasting in color against the grey road surface.",
+   "content_words": 25
+  }
+ ]
+}

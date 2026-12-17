@@ -1,0 +1,80 @@
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  6.00it/s]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<work>/code/rdm/cache.py", line 180, in <module>
+    main(sys.argv[1:])
+  File "<work>/code/rdm/cache.py", line 176, in main
+    build(a.bb, a.res, cat, tuple(a.which), a.t, backbone=bb, limit=a.limit)
+  File "<work>/code/rdm/cache.py", line 92, in build
+    z0 = latents(chunk)
+         ^^^^^^^^^^^^^^
+  File "<work>/code/rdm/cache.py", line 80, in latents
+    return bb.encode_images(x)
+           ^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/code/rdm/backbones.py", line 155, in encode_images
+    z = vae.encode(x).latent_dist.mean
+        ^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/utils/accelerate_utils.py", line 40, in wrapper
+    return method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl.py", line 190, in encode
+    h = self._encode(x)
+        ^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl.py", line 164, in _encode
+    enc = self.encoder(x)
+          ^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/autoencoders/vae.py", line 170, in forward
+    sample = down_block(sample)
+             ^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/unets/unet_2d_blocks.py", line 1442, in forward
+    hidden_states = resnet(hidden_states, temb=None)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/diffusers/models/resnet.py", line 375, in forward
+    output_tensor = (input_tensor + hidden_states) / self.output_scale_factor
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 256.00 MiB. GPU 0 has a total capacity of 47.99 GiB of which 34.41 GiB is free. Process 2097513 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 3.43 GiB is allocated by PyTorch, and 67.82 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+===== 2026-12-16 20:54:24 start cache_sd21b_512_thrown_t100 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sd21b', '--res', '512', '--cats', 'thrown', '--t', '100']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  9.02it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00,  8.87it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  61%|██████▏   | 228/372 [00:00<00:00, 2262.08it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2368.73it/s]
+
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  3.36it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  6.08it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.82it/s]
+[cache] sd21b@512 thrown: 4/500 0.42s/img
+[cache] sd21b@512 thrown: 104/500 0.16s/img
+[cache] sd21b@512 thrown: 204/500 0.16s/img
+[cache] sd21b@512 thrown: 304/500 0.16s/img
+[cache] sd21b@512 thrown: 404/500 0.16s/img
+[cache] done <work>/cache/sd21b_512_t100/thrown {'backbone': 'sd21b', 'res': 512, 't_tap': 100, 'prompt': 'a highway surveillance camera photo of debris lying in a lane', 'n': 500, 'in_ch': [1280, 1280, 640, 320], 'strides': [32, 16, 8, 8], 'text_dim': 1024, 'sec_per_img': 0.15704831552505494, 'z0': True}

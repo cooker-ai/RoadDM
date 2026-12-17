@@ -1,0 +1,71 @@
+
+===== 2026-12-16 18:18:40 start gen_sd21b_512_pedestrian_full rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--pvar', 'full', '--n', '300']
+[gen] sd21b_512/pedestrian/full: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  9.95it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  55%|█████▍    | 204/372 [00:00<00:00, 2023.98it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2079.60it/s]
+
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  5.58it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  5.25it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  6.07it/s]
+[gen] sd21b_512/pedestrian/full 1/300 2.89s/img
+[gen] sd21b_512/pedestrian/full 21/300 2.42s/img
+[gen] sd21b_512/pedestrian/full 41/300 2.49s/img
+[gen] sd21b_512/pedestrian/full 61/300 2.49s/img
+[gen] sd21b_512/pedestrian/full 81/300 2.47s/img
+[gen] sd21b_512/pedestrian/full 101/300 2.45s/img
+[gen] sd21b_512/pedestrian/full 121/300 2.44s/img
+[gen] sd21b_512/pedestrian/full 141/300 2.44s/img
+[gen] sd21b_512/pedestrian/full 161/300 2.44s/img
+[gen] sd21b_512/pedestrian/full 181/300 2.44s/img
+[gen] sd21b_512/pedestrian/full 201/300 2.43s/img
+[gen] sd21b_512/pedestrian/full 221/300 2.43s/img
+[gen] sd21b_512/pedestrian/full 241/300 2.42s/img
+[gen] sd21b_512/pedestrian/full 261/300 2.42s/img
+[gen] sd21b_512/pedestrian/full 281/300 2.42s/img
+[gen] done sd21b_512/pedestrian/full: {'set': 'sd21b_512/pedestrian/full', 'bb': 'sd21b', 'res': 512, 'cat': 'pedestrian', 'pvar': 'full', 'n': 300, 'steps': 60, 'sec_per_img_mean': 2.4073830778966814, 'sec_per_img_sd': 0.4244522934777466, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}
+
+===== 2026-12-17 10:02:31 start gen_sd21b_512_pedestrian_full rev=3 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--pvar', 'full', '--n', '300']
+[gen] sd21b_512/pedestrian/full: prompt set changed, removed 602 stale files
+[gen] sd21b_512/pedestrian/full: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:03,  1.29it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  3.64it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  4.56it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  44%|████▍     | 165/372 [00:00<00:00, 1637.52it/s][A
+
+Loading weights:  88%|████████▊ | 329/372 [00:00<00:00, 1430.61it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1445.69it/s]
+
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.22it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.75it/s]
+[gen] sd21b_512/pedestrian/full: domain adapter merged (128 layers, x1.0)
+[gen] sd21b_512/pedestrian/full 1/300 4.87s/img
+[gen] sd21b_512/pedestrian/full 21/300 3.69s/img
+[gen] sd21b_512/pedestrian/full 41/300 3.63s/img
+[gen] sd21b_512/pedestrian/full 61/300 3.59s/img
+[gen] sd21b_512/pedestrian/full 81/300 3.58s/img
+[gen] sd21b_512/pedestrian/full 101/300 3.55s/img
+[gen] sd21b_512/pedestrian/full 121/300 3.54s/img
+[gen] sd21b_512/pedestrian/full 141/300 3.54s/img
+[gen] sd21b_512/pedestrian/full 161/300 3.54s/img
+[gen] sd21b_512/pedestrian/full 181/300 3.53s/img
+[gen] sd21b_512/pedestrian/full 201/300 3.53s/img
+[gen] sd21b_512/pedestrian/full 221/300 3.52s/img
+[gen] sd21b_512/pedestrian/full 241/300 3.51s/img
+[gen] sd21b_512/pedestrian/full 261/300 3.50s/img
+[gen] sd21b_512/pedestrian/full 281/300 3.49s/img
+[gen] done sd21b_512/pedestrian/full: {'set': 'sd21b_512/pedestrian/full', 'bb': 'sd21b', 'res': 512, 'cat': 'pedestrian', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': '17898be8702fbfd4619dde4111fee47b38c94c58', 'adapter_mult': 1.0, 'sec_per_img_mean': 3.413461002727483, 'sec_per_img_sd': 0.33064442240048386, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

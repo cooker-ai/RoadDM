@@ -1,0 +1,13 @@
+{
+ "set": "sd21b_512/pedestrian/llm_schema",
+ "bb": "sd21b",
+ "res": 512,
+ "cat": "pedestrian",
+ "pvar": "llm_schema",
+ "n": 300,
+ "steps": 60,
+ "sec_per_img_mean": 2.4318264346794796,
+ "sec_per_img_sd": 0.49293698262227753,
+ "peak_gb": 3.024801731109619,
+ "device": "NVIDIA GeForce RTX 4090"
+}

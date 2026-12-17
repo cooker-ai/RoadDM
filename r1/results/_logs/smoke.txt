@@ -1,0 +1,80 @@
+cuda True NVIDIA GeForce RTX 4090 (49773805568, 51526500352)
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  24%|██▍       | 91/372 [00:00<00:00, 899.64it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1935.91it/s]
+
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:03,  1.45it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.16it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:01<00:01,  2.61it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  3.61it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.04it/s]
+[cache] sd21b@512 pothole: 4/16 0.67s/img
+[cache] done <work>/cache/sd21b_512_t1/pothole {'backbone': 'sd21b', 'res': 512, 't_tap': 1, 'prompt': 'a photo of a pothole on an asphalt road', 'n': 16, 'in_ch': [1280, 1280, 640, 320], 'strides': [32, 16, 8, 8], 'text_dim': 1024, 'sec_per_img': 0.3122643083333969}
+<work>/code/rdm/train_decoder.py:149: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.8935, "bce": 13.014, "ce": 0.8115, "loss": 14.6508, "sec": 13.3}
+[result] pothole road_full s0: IoU 21.72 Dice 35.68 BF 26.04 params 14.797M tau 0.5 (0.3 min)
+<work>/code/rdm/train_decoder.py:149: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "bce": 1.0995, "loss": 1.0995, "sec": 11.8}
+[result] pothole datasetdm s0: IoU 3.95 Dice 7.60 BF 10.27 params 17.224M tau 0.5 (0.2 min)
+<work>/code/rdm/decoders.py:399: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  parts["total"] = float(total)
+{"iter": 1, "total": 80.1013, "loss": 80.1013, "sec": 12.2}
+[result] pothole firedm s0: IoU 1.36 Dice 2.68 BF 0.00 params 13.622M tau 0.5 (0.2 min)
+[gen] sd21b_512/pothole/smoke: 0 done, 2 to go, 2 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:01,  2.69it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00,  4.53it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  4.06it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  61%|██████▏   | 228/372 [00:00<00:00, 2207.16it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2190.37it/s]
+
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  4.84it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.03it/s]
+[gen] sd21b_512/pothole/smoke 1/2 2.37s/img
+[gen] done sd21b_512/pothole/smoke: {'set': 'sd21b_512/pothole/smoke', 'bb': 'sd21b', 'res': 512, 'cat': 'pothole', 'pvar': 'smoke', 'n': 2, 'steps': 10, 'sec_per_img_mean': 1.4593807458877563, 'sec_per_img_sd': 0.9106382131576538, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00, 15.91it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  4.92it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  49%|████▊     | 181/372 [00:00<00:00, 1762.21it/s][A
+
+Loading weights:  96%|█████████▌| 358/372 [00:00<00:00, 1649.77it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1667.18it/s]
+
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.68it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.83it/s]
+[label] {'set': 'sd21b_512/pothole/smoke', 'dec': 'road_full_s0', 'n': 2, 'tau': 0.5, 'fg_mean': 0.000408172607421875, 'fg_median': 0.000408172607421875, 'empty_rate': 0.0, 'sec': 2.5}
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:86: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:151: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+[downstream] pothole smoke s0: PA 12.17 F1 1.19 AP 1.40 IoU 0.60
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 23133.45it/s]
+[fidelity] {'set': 'sd21b_512/pothole/smoke', 'n_gen': 2, 'n_ref': 175, 'kid_x1000': 491.8126583099365, 'kid_sd_x1000': 75.99953792779758, 'fid': 604.8494107123984, 'clip_t': 29.921944618225098, 'clip_t_sd': 1.1686067581176758}
+SMOKE_OK

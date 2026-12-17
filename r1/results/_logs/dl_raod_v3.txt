@@ -1,0 +1,17 @@
+
+===== 2026-12-16 17:22:16 start dl_raod_v3 rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.rangezip', '<work>/code/data_v3/thrown/fetch.json', '<work>']
+[rangezip] https://drive.usercontent.google.com/download?id=1WsaBYKtHT5 RAOD-benchmark/spill_images_train_mosaic.zip: 891/891 to fetch
+[rangezip] 1/891 0.1 min
+[rangezip] 101/891 6.3 min
+[rangezip] 201/891 12.1 min
+[rangezip] 301/891 18.3 min
+[rangezip] 401/891 24.3 min
+[rangezip] 501/891 30.4 min
+[rangezip] 601/891 36.5 min
+[rangezip] 701/891 42.7 min
+[rangezip] 801/891 48.8 min
+[rangezip] https://drive.usercontent.google.com/download?id=1WsaBYKtHT5 RAOD-benchmark/spill_images_test_mosaic.zip: 260/260 to fetch
+[rangezip] 1/260 0.1 min
+[rangezip] 101/260 5.2 min
+[rangezip] 201/260 12.8 min
+[rangezip] done

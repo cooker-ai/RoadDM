@@ -1,0 +1,15 @@
+{
+ "set": "sdxl_512/thrown/full_noad",
+ "bb": "sdxl",
+ "res": 512,
+ "cat": "thrown",
+ "pvar": "full",
+ "n": 300,
+ "steps": 60,
+ "adapter": null,
+ "adapter_mult": null,
+ "sec_per_img_mean": 8.897072995269058,
+ "sec_per_img_sd": 1.530331644086852,
+ "peak_gb": 7.17176628112793,
+ "device": "NVIDIA GeForce RTX 4090"
+}

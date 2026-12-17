@@ -1,0 +1,33 @@
+
+===== 2026-12-16 21:24:19 start adapt_sdxl rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.adapt', '--bb', 'sdxl']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:05,  1.16it/s]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:00,  4.98it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  42%|████▏     | 217/517 [00:00<00:00, 2161.92it/s][A
+
+Loading weights:  84%|████████▍ | 434/517 [00:00<00:00, 2052.06it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 2210.49it/s]
+
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:01<00:00,  4.80it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 2520.91it/s]
+
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  5.20it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.43it/s]
+<work>/code/rdm/adapt.py:159: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  xs.append(torch.from_numpy(img).permute(2, 0, 1).float() / 127.5 - 1)
+[adapt] sdxl@1024: 600 images, 3 captions, night 3
+[adapt] sdxl step 250/1500 loss 0.1241 3.00s/step
+[adapt] sdxl step 500/1500 loss 0.1411 2.59s/step
+[adapt] sdxl step 750/1500 loss 0.1200 2.31s/step
+[adapt] sdxl step 1000/1500 loss 0.1234 2.24s/step
+[adapt] sdxl step 1250/1500 loss 0.1208 2.21s/step
+[adapt] sdxl step 1500/1500 loss 0.1123 2.16s/step
+[adapt] done sdxl: 560 layers, 46.45M params, 54.1 min

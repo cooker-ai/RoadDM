@@ -1,0 +1,29 @@
+
+===== 2026-12-16 20:37:58 start cache_sdxl_1024_pedestrian rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sdxl', '--res', '1024', '--cats', 'pedestrian']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 2636.32it/s]
+
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:02,  2.55it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  43%|████▎     | 221/517 [00:00<00:00, 2204.55it/s][A
+
+Loading weights:  85%|████████▌ | 442/517 [00:00<00:00, 2163.93it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 2216.20it/s]
+
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:01,  2.80it/s]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:00<00:00,  5.25it/s]
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:01<00:00,  4.14it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.41it/s]
+[cache] sdxl@1024 pedestrian: 4/500 0.96s/img
+[cache] sdxl@1024 pedestrian: 104/500 0.65s/img
+[cache] sdxl@1024 pedestrian: 204/500 0.65s/img
+[cache] sdxl@1024 pedestrian: 304/500 0.65s/img
+[cache] sdxl@1024 pedestrian: 404/500 0.65s/img
+[cache] done <work>/cache/sdxl_1024_t1/pedestrian {'backbone': 'sdxl', 'res': 1024, 't_tap': 1, 'prompt': 'a highway surveillance camera photo of a pedestrian on the highway', 'n': 500, 'in_ch': [1280, 640, 320], 'strides': [16, 8, 8], 'text_dim': 2048, 'sec_per_img': 0.647321126461029, 'z0': True}

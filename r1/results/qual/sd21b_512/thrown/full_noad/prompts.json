@@ -1,0 +1,74 @@
+{
+ "0": {
+  "i": 0,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a small cardboard box lying in the lane, partially covering a white lane marking, with a short shadow cast to its right, sharp, thrown object, daytime, clear weather, bright sunlight, cars in the distance",
+  "seed": 100000,
+  "sec": 3.601
+ },
+ "1": {
+  "i": 1,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a small cardboard box lying in the lane, partially covering a white lane marking, with a short shadow cast to the side, sharp, thrown object, daytime, overcast conditions, cars in the distance",
+  "seed": 100001,
+  "sec": 2.056
+ },
+ "2": {
+  "i": 2,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a small cardboard box lying across the lane markings, partially covering them, with a short shadow, sharp, thrown object, daytime, clear weather, cars in the distance",
+  "seed": 100002,
+  "sec": 2.22
+ },
+ "3": {
+  "i": 3,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a cardboard box lying in a lane, cars in the distance",
+  "seed": 100003,
+  "sec": 2.593
+ },
+ "4": {
+  "i": 4,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a small, rectangular cardboard box lying in the lane, partially covering a white lane marking, with a short shadow cast to the side, sharp, thrown object, daytime, clear weather, high-angle view, cars in the distance",
+  "seed": 100004,
+  "sec": 2.264
+ },
+ "5": {
+  "i": 5,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre partially covering a lane marking, small and near the bottom of the frame, sharp, thrown object, daytime, clear weather, high-angle view, cars in the distance",
+  "seed": 100005,
+  "sec": 2.655
+ },
+ "6": {
+  "i": 6,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre partially covering a lane marking, small and close to the camera, with a short shadow, sharp, thrown object, daytime, clear weather, cars in the distance",
+  "seed": 100006,
+  "sec": 2.428
+ },
+ "7": {
+  "i": 7,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a single car tyre partially covering a white lane marking, small and near the bottom of the frame, sharp, thrown object, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+  "seed": 100007,
+  "sec": 2.334
+ },
+ "8": {
+  "i": 8,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre partially covering a lane marking, small and near the bottom of the image, sharp, thrown object, daytime, clear weather, cars in the distance",
+  "seed": 100008,
+  "sec": 2.246
+ },
+ "9": {
+  "i": 9,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a car tyre partially covering a lane marking, small and near the bottom of the frame, with a short shadow, sharp, thrown object, daytime, clear weather, high-angle view, cars in the distance",
+  "seed": 100009,
+  "sec": 2.61
+ },
+ "10": {
+  "i": 10,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a plastic bag lying in a lane, cars in the distance",
+  "seed": 100010,
+  "sec": 2.215
+ },
+ "11": {
+  "i": 11,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a small, grey plastic bag covering part of a white lane marking, positioned in the center lane, sharp, thrown object, daytime, clear weather, high-angle view, cars in the distance",
+  "seed": 100011,
+  "sec": 2.556
+ }
+}

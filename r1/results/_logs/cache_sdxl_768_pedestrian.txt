@@ -1,0 +1,35 @@
+
+===== 2026-12-17 14:06:54 start cache_sdxl_768_pedestrian rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sdxl', '--res', '768', '--cats', 'pedestrian']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:00,  6.38it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  29%|██▊       | 148/517 [00:00<00:00, 1444.39it/s][A
+
+Loading weights:  57%|█████▋    | 293/517 [00:00<00:00, 1180.06it/s][A
+
+Loading weights:  80%|████████  | 414/517 [00:00<00:00, 1179.46it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1191.03it/s]
+
+Loading pipeline components...:  29%|██▊       | 2/7 [00:01<00:03,  1.37it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:02,  1.78it/s]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:01,  2.27it/s]
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:02<00:00,  3.75it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  56%|█████▌    | 109/196 [00:00<00:00, 1063.31it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1180.20it/s]
+
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  3.59it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  2.87it/s]
+[cache] sdxl@768 pedestrian: 4/500 0.95s/img
+[cache] sdxl@768 pedestrian: 104/500 0.59s/img
+[cache] sdxl@768 pedestrian: 204/500 0.59s/img
+[cache] sdxl@768 pedestrian: 304/500 0.60s/img
+[cache] sdxl@768 pedestrian: 404/500 0.61s/img
+[cache] done <work>/cache/sdxl_768_t1/pedestrian {'backbone': 'sdxl', 'res': 768, 't_tap': 1, 'prompt': 'a highway surveillance camera photo of a pedestrian on the highway', 'n': 500, 'in_ch': [1280, 640, 320], 'strides': [16, 8, 8], 'text_dim': 2048, 'sec_per_img': 0.606726312160492, 'z0': True}

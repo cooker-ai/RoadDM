@@ -1,0 +1,37 @@
+
+===== 2026-12-16 14:35:06 start dec_sd21b_512_crack_datasetdm_s0 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'crack', '--dec', 'datasetdm', '--seed', '0', '--save']
+<work>/code/rdm/train_decoder.py:149: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "bce": 0.3427, "loss": 0.3427, "sec": 18.0}
+{"iter": 100, "bce": 0.0271, "loss": 0.0271, "sec": 24.0}
+{"iter": 200, "bce": 0.1055, "loss": 0.1055, "sec": 29.6}
+{"iter": 300, "bce": 0.1471, "loss": 0.1471, "sec": 35.7}
+{"iter": 400, "bce": 0.0587, "loss": 0.0587, "sec": 41.5}
+{"iter": 500, "bce": 0.048, "loss": 0.048, "sec": 47.9}
+{"iter": 600, "bce": 0.0813, "loss": 0.0813, "sec": 55.1}
+{"iter": 700, "bce": 0.1023, "loss": 0.1023, "sec": 61.9}
+{"iter": 800, "bce": 0.1179, "loss": 0.1179, "sec": 68.1}
+{"iter": 900, "bce": 0.0221, "loss": 0.0221, "sec": 73.7}
+{"iter": 1000, "bce": 0.0508, "loss": 0.0508, "sec": 79.7}
+{"iter": 1100, "bce": 0.0187, "loss": 0.0187, "sec": 86.1}
+{"iter": 1200, "bce": 0.0463, "loss": 0.0463, "sec": 92.3}
+{"iter": 1300, "bce": 0.0133, "loss": 0.0133, "sec": 98.4}
+{"iter": 1400, "bce": 0.0299, "loss": 0.0299, "sec": 104.3}
+{"iter": 1500, "bce": 0.0334, "loss": 0.0334, "sec": 110.0}
+{"iter": 1600, "bce": 0.0382, "loss": 0.0382, "sec": 115.8}
+{"iter": 1700, "bce": 0.0349, "loss": 0.0349, "sec": 121.8}
+{"iter": 1800, "bce": 0.0749, "loss": 0.0749, "sec": 127.4}
+{"iter": 1900, "bce": 0.0486, "loss": 0.0486, "sec": 133.6}
+{"iter": 2000, "bce": 0.0341, "loss": 0.0341, "sec": 139.5}
+{"iter": 2100, "bce": 0.0215, "loss": 0.0215, "sec": 144.7}
+{"iter": 2200, "bce": 0.0715, "loss": 0.0715, "sec": 150.2}
+{"iter": 2300, "bce": 0.0488, "loss": 0.0488, "sec": 156.6}
+{"iter": 2400, "bce": 0.0503, "loss": 0.0503, "sec": 162.7}
+{"iter": 2500, "bce": 0.0595, "loss": 0.0595, "sec": 168.0}
+{"iter": 2600, "bce": 0.016, "loss": 0.016, "sec": 174.9}
+{"iter": 2700, "bce": 0.0384, "loss": 0.0384, "sec": 181.3}
+{"iter": 2800, "bce": 0.0137, "loss": 0.0137, "sec": 187.4}
+{"iter": 2900, "bce": 0.0276, "loss": 0.0276, "sec": 193.3}
+{"iter": 3000, "bce": 0.0343, "loss": 0.0343, "sec": 199.1}
+[result] crack datasetdm s0: IoU 45.53 Dice 62.57 BF 26.42 params 17.224M tau 0.5 (3.3 min)

@@ -1,0 +1,28 @@
+
+===== 2026-12-17 14:05:18 start cache_sdxl_512_thrown rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sdxl', '--res', '512', '--cats', 'thrown']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:01,  4.02it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 3041.54it/s]
+
+Loading pipeline components...:  43%|████▎     | 3/7 [00:00<00:01,  3.73it/s]
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:00,  3.99it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  53%|█████▎    | 275/517 [00:00<00:00, 2743.16it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 2825.88it/s]
+
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:01<00:00,  4.37it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.71it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.38it/s]
+[cache] sdxl@512 thrown: 4/500 0.67s/img
+[cache] sdxl@512 thrown: 104/500 0.29s/img
+[cache] sdxl@512 thrown: 204/500 0.28s/img
+[cache] sdxl@512 thrown: 304/500 0.27s/img
+[cache] sdxl@512 thrown: 404/500 0.28s/img
+[cache] done <work>/cache/sdxl_512_t1/thrown {'backbone': 'sdxl', 'res': 512, 't_tap': 1, 'prompt': 'a highway surveillance camera photo of debris lying in a lane', 'n': 500, 'in_ch': [1280, 640, 320], 'strides': [16, 8, 8], 'text_dim': 2048, 'sec_per_img': 0.2758080940246582, 'z0': True}

@@ -1,0 +1,75 @@
+
+===== 2026-12-16 21:37:51 start dec_sd21b_512_pedestrian_road_hrca_s2 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--dec', 'road_hrca', '--seed', '2', '--p4', 'vae']
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<work>/code/rdm/train_decoder.py", line 203, in <module>
+    main(sys.argv[1:])
+  File "<work>/code/rdm/train_decoder.py", line 153, in main
+    out = model(b, a.res)
+          ^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/code/rdm/decoders.py", line 268, in forward
+    q = self.hrca[l // 3](q, qpos, P4, pos4, attn_prev, hw_prev)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/code/rdm/decoders.py", line 199, in forward
+    c, _ = self.attn(q + qpos, P4.flatten(2).transpose(1, 2), pos4, attn_prev=a)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/code/rdm/decoders.py", line 151, in forward
+    Vs = torch.gather(V[:, :, None].expand(b, self.h, n, hw, hd), 3, ii)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 26.00 MiB. GPU 0 has a total capacity of 47.99 GiB of which 37.66 GiB is free. Process 2200221 has 17179869184.00 GiB memory in use. Process 2097513 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 974.77 MiB is allocated by PyTorch, and 19.23 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+===== 2026-12-16 21:46:17 start dec_sd21b_512_pedestrian_road_hrca_s2 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--dec', 'road_hrca', '--seed', '2', '--p4', 'vae']
+<work>/code/rdm/train_decoder.py:162: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.9971, "bce": 13.7821, "ce": 0.7063, "loss": 15.4605, "sec": 1.9}
+{"iter": 100, "dice": 0.36, "bce": 0.0032, "ce": 0.0001, "loss": 0.4112, "sec": 19.3}
+{"iter": 200, "dice": 0.0582, "bce": 0.0037, "ce": 0.0, "loss": 0.0614, "sec": 36.0}
+{"iter": 300, "dice": 0.1611, "bce": 0.0014, "ce": 0.0001, "loss": 0.157, "sec": 52.8}
+{"iter": 400, "dice": 0.0373, "bce": 0.0015, "ce": 0.0, "loss": 0.0393, "sec": 70.1}
+{"iter": 500, "dice": 0.0367, "bce": 0.0018, "ce": 0.0, "loss": 0.0391, "sec": 86.7}
+{"iter": 600, "dice": 0.2172, "bce": 0.0064, "ce": 0.0, "loss": 0.2234, "sec": 104.3}
+{"iter": 700, "dice": 0.0737, "bce": 0.001, "ce": 0.0, "loss": 0.0742, "sec": 122.6}
+{"iter": 800, "dice": 0.1019, "bce": 0.0018, "ce": 0.0, "loss": 0.1045, "sec": 141.0}
+{"iter": 900, "dice": 0.0579, "bce": 0.0019, "ce": 0.0, "loss": 0.065, "sec": 157.6}
+{"iter": 1000, "dice": 0.0147, "bce": 0.0023, "ce": 0.0, "loss": 0.0176, "sec": 174.6}
+{"iter": 1100, "dice": 0.0215, "bce": 0.0013, "ce": 0.0, "loss": 0.0236, "sec": 191.4}
+{"iter": 1200, "dice": 0.0562, "bce": 0.0024, "ce": 0.0, "loss": 0.0597, "sec": 208.3}
+{"iter": 1300, "dice": 0.016, "bce": 0.0015, "ce": 0.0, "loss": 0.0172, "sec": 225.5}
+{"iter": 1400, "dice": 0.0591, "bce": 0.0024, "ce": 0.0, "loss": 0.0614, "sec": 242.7}
+{"iter": 1500, "dice": 0.2524, "bce": 0.0025, "ce": 0.0, "loss": 0.258, "sec": 259.2}
+{"iter": 1600, "dice": 0.0351, "bce": 0.001, "ce": 0.0, "loss": 0.0362, "sec": 275.5}
+{"iter": 1700, "dice": 0.0071, "bce": 0.0016, "ce": 0.0, "loss": 0.0086, "sec": 290.7}
+{"iter": 1800, "dice": 0.0153, "bce": 0.002, "ce": 0.0, "loss": 0.0178, "sec": 307.5}
+{"iter": 1900, "dice": 0.018, "bce": 0.0014, "ce": 0.0, "loss": 0.019, "sec": 322.6}
+{"iter": 2000, "dice": 0.064, "bce": 0.0028, "ce": 0.0, "loss": 0.0664, "sec": 338.3}
+{"iter": 2100, "dice": 0.0137, "bce": 0.0011, "ce": 0.0, "loss": 0.0147, "sec": 353.3}
+{"iter": 2200, "dice": 0.0172, "bce": 0.0003, "ce": 0.0, "loss": 0.0197, "sec": 368.6}
+{"iter": 2300, "dice": 0.0199, "bce": 0.0011, "ce": 0.0, "loss": 0.0213, "sec": 384.5}
+{"iter": 2400, "dice": 0.0107, "bce": 0.0007, "ce": 0.0, "loss": 0.0106, "sec": 399.8}
+{"iter": 2500, "dice": 0.0099, "bce": 0.0017, "ce": 0.0, "loss": 0.0114, "sec": 414.8}
+{"iter": 2600, "dice": 0.0063, "bce": 0.0007, "ce": 0.0, "loss": 0.0068, "sec": 429.7}
+{"iter": 2700, "dice": 0.0109, "bce": 0.0009, "ce": 0.0, "loss": 0.0115, "sec": 444.4}
+{"iter": 2800, "dice": 0.0044, "bce": 0.0007, "ce": 0.0, "loss": 0.0051, "sec": 459.4}
+{"iter": 2900, "dice": 0.0062, "bce": 0.0012, "ce": 0.0, "loss": 0.0073, "sec": 474.2}
+{"iter": 3000, "dice": 0.0045, "bce": 0.001, "ce": 0.0, "loss": 0.0056, "sec": 488.4}
+[result] pedestrian road_hrca s2: IoU 30.56 Dice 46.81 BF 24.13 params 14.928M tau 0.5 (8.1 min)

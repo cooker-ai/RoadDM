@@ -1,0 +1,6 @@
+
+===== 2026-12-17 15:21:41 start qual_sdxl_512_pedestrian_noad rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sdxl_512/pedestrian/full_noad', '--decs', 'road_full_s0']
+[qual] sdxl_512/pedestrian/full_noad: 12 images
+
+===== 2026-12-17 15:29:32 start qual_sdxl_512_pedestrian_noad rev=1 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sdxl_512/pedestrian/full_noad', '--decs', 'road_full_s0']
+[qual] sdxl_512/pedestrian/full_noad: 12 images

@@ -1,0 +1,611 @@
+{
+ "category": "thrown",
+ "condition": "llm_know",
+ "llm": "Qwen2.5-7B-Instruct Q4_K_M (llama.cpp)",
+ "n": 40,
+ "mean_content_words": 26.875,
+ "prompts": [
+  "A cardboard box lying in the center of a highway lane, viewed from a surveillance camera mounted high on an overhead gantry, with the box appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+  "A small abandoned cardboard box lying on the highway lane surface, viewed from a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the box appearing near the top of the image.",
+  "A cardboard box lying on the highway lane surface, viewed from a surveillance camera mounted on a gantry several meters above, with the box appearing small and near the bottom of the image, partly occluded by passing vehicles, under clear daylight conditions.",
+  "A cardboard box lying in the lane of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with the box appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+  "A small cardboard box lying in the center of a highway lane, partially occluded by a passing vehicle, captured by a surveillance camera mounted high on an overhead gantry, with the lane markings converging in the distance under clear daylight conditions.",
+  "A tyre lying on the highway, partially occluded by passing vehicles, seen from a highway surveillance camera mounted several meters above the road, with lane markings converging in the distance and the tyre appearing small near the top of the image, under daylight illumination.",
+  "A tyre lying on the highway lane surface, partially visible due to a passing vehicle, seen from a highway surveillance camera mounted several metres above the road, with lane markings converging in the distance and the tyre appearing small near the top of the image. Lit by daylight with some occlusion.",
+  "A tyre lying on the highway, captured by a surveillance camera mounted on a gantry several meters above the road, showing the tyre small and near the top of the image with lane markings converging in the distance.",
+  "A tyre lying on the highway lane, viewed from a surveillance camera mounted on a gantry several metres above the road, with the tyre appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight conditions.",
+  "A tyre lying on the highway lane surface, partially occluded by passing vehicles, seen from a highway surveillance camera mounted on an overhead gantry, with lane markings converging at a distance, under daytime illumination, the tyre appearing small near the top of the image.",
+  "A plastic bag on the highway lane, captured by a surveillance camera mounted high on an overhead gantry, showing the bag small and near the bottom of the image with converging lane markings and partial occlusion by passing vehicles, under clear daylight conditions.",
+  "A plastic bag on the highway lane surface, seen from a surveillance camera mounted on an overhead gantry, with the bag appearing small and near the top of the image, under daylight conditions, partially occluded by passing vehicles.",
+  "A plastic bag on the highway lane surface, viewed from a surveillance camera mounted several meters above the road, with the bag appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+  "A plastic bag on the highway lane, viewed from a surveillance camera mounted several meters above the road, with the bag appearing small near the top of the image and partially occluded by passing vehicles, under daylight illumination.",
+  "A plastic bag on the highway, viewed from a surveillance camera mounted high on an overhead gantry, with the bag appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+  "A surveillance camera on an overhead gantry shows scattered cargo on a highway lane, with the cargo partially occluded by passing vehicles and appearing small near the top of the image due to the camera's height. The scene is illuminated under daylight conditions, with lane markings converging in the distance.",
+  "A small scattered cargo object on a highway lane, partially occluded by passing vehicles, illuminated under daylight conditions, with the cargo appearing small and far from the camera, near the top of the image.",
+  "A small abandoned object, likely scattered cargo, lying on the highway lane surface far from the surveillance camera mounted on an overhead gantry, appearing small at the top of the image under daylight conditions.",
+  "A small, partially occluded object scattered on a highway lane, seen from a surveillance camera mounted on a gantry several metres above the road, with lane markings converging in the distance under daylight illumination.",
+  "A surveillance camera on a highway gantry captures scattered cargo on the lane surface, with the objects appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+  "An abandoned piece of a car bumper on the highway, captured by a surveillance camera mounted on an overhead gantry, showing the bumper partially occluded by passing vehicles and appearing small near the top of the image due to the distance. Illuminated by daylight, the bumper is partially visible in the lane, with lane markings converging in the distance.",
+  "A piece of a car bumper abandoned on the highway lane, viewed from a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the object appearing small near the top of the image.",
+  "A small, partially occluded piece of a car bumper lying on the highway lane surface, captured by a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the object appearing small near the top of the image, under daylight conditions.",
+  "A small, partially occluded piece of a car bumper on the highway lane surface, captured by a surveillance camera mounted several meters above the road, showing the bumper fragment appearing small and near the top of the image, with distant lane markings converging. Illuminated under daylight conditions.",
+  "An abandoned piece of a car bumper on the highway, viewed from a surveillance camera mounted on a gantry several meters above the road, with the bumper appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+  "A barrel lying on the highway lane surface, partially occluded by passing vehicles, captured by a surveillance camera mounted on an overhead gantry, with the barrel appearing small and near the bottom of the image, under daylight conditions.",
+  "A barrel lying on the highway lane surface, viewed from a highway surveillance camera mounted on an overhead gantry, with the barrel appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight conditions.",
+  "A barrel lying on the highway lane, partially occluded by passing vehicles, viewed from a surveillance camera mounted on an overhead gantry several meters above the road, with lane markings converging in the distance and the barrel appearing small near the top of the image, under daylight conditions.",
+  "A barrel lying on the highway lane, partially occluded by passing vehicles, seen from a highway surveillance camera mounted on an overhead gantry, with lane markings converging in the distance under daytime illumination.",
+  "A barrel lying on the highway lane surface, partially occluded by passing vehicles, captured by a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the barrel appearing small near the top of the image. Lit by daylight conditions.",
+  "A wooden board fallen on the highway, seen from a surveillance camera mounted several meters above the road, with the board appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+  "A wooden board fallen on the highway, seen from a surveillance camera mounted on an overhead gantry, looking down the lanes, with the board appearing small and near the top of the image, partially occluded by passing vehicles, under daylight illumination.",
+  "A wooden board fallen on the highway, captured by a surveillance camera mounted high above the lanes, showing the board small and near the bottom of the image with distant lane markings converging. Lit under daylight conditions with a partially occluded view due to passing vehicles.",
+  "A wooden board fallen on the highway, seen from a surveillance camera mounted high on an overhead gantry, with the board appearing small and near the bottom of the image, partly occluded by passing vehicles, under daylight illumination.",
+  "A wooden board fallen on the highway, captured by a surveillance camera mounted several meters above the road, showing the board small and near the bottom of the image with converging lane markings and partial occlusion by passing vehicles. Illuminated by daylight.",
+  "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted on a gantry several meters above the road, with the stones appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+  "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted several meters above the road, showing the stones small and near the bottom of the image with distant lane markings converging at the top. Illuminated by daylight, with some stones partially occluded by passing vehicles.",
+  "A surveillance camera view of stones scattered on a highway lane, mounted several meters above the road, showing the stones small and near the bottom of the image, with converging lane markings and potential occlusion from passing vehicles. Daylight conditions.",
+  "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted on an overhead gantry, looking down the lanes under daylight illumination, with lane markings converging in the distance and stones appearing small near the top of the image.",
+  "Abandoned small stones scattered on a highway lane, viewed from a surveillance camera mounted on a gantry several meters above the road, showing the stones near the top of the image and slightly occluded by passing vehicles, under daylight illumination."
+ ],
+ "provenance": [
+  {
+   "request": "a cardboard box lying in a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 988830251,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A cardboard box lying in the center of a highway lane, viewed from a surveillance camera mounted high on an overhead gantry, with the box appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "prompt": "A cardboard box lying in the center of a highway lane, viewed from a surveillance camera mounted high on an overhead gantry, with the box appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "content_words": 27
+  },
+  {
+   "request": "a cardboard box lying in a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 407691586,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A small abandoned cardboard box lying on the highway lane surface, viewed from a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the box appearing near the top of the image.",
+   "prompt": "A small abandoned cardboard box lying on the highway lane surface, viewed from a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the box appearing near the top of the image.",
+   "content_words": 25
+  },
+  {
+   "request": "a cardboard box lying in a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3793939150,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A cardboard box lying on the highway lane surface, viewed from a surveillance camera mounted on a gantry several meters above, with the box appearing small and near the bottom of the image, partly occluded by passing vehicles, under clear daylight conditions.",
+   "prompt": "A cardboard box lying on the highway lane surface, viewed from a surveillance camera mounted on a gantry several meters above, with the box appearing small and near the bottom of the image, partly occluded by passing vehicles, under clear daylight conditions.",
+   "content_words": 28
+  },
+  {
+   "request": "a cardboard box lying in a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3591393204,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A cardboard box lying in the lane of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with the box appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+   "prompt": "A cardboard box lying in the lane of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with the box appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+   "content_words": 25
+  },
+  {
+   "request": "a cardboard box lying in a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2069242355,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A small cardboard box lying in the center of a highway lane, partially occluded by a passing vehicle, captured by a surveillance camera mounted high on an overhead gantry, with the lane markings converging in the distance under clear daylight conditions.",
+   "prompt": "A small cardboard box lying in the center of a highway lane, partially occluded by a passing vehicle, captured by a surveillance camera mounted high on an overhead gantry, with the lane markings converging in the distance under clear daylight conditions.",
+   "content_words": 26
+  },
+  {
+   "request": "a tyre lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 88133271,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A tyre lying on the highway, partially occluded by passing vehicles, seen from a highway surveillance camera mounted several meters above the road, with lane markings converging in the distance and the tyre appearing small near the top of the image, under daylight illumination.",
+   "prompt": "A tyre lying on the highway, partially occluded by passing vehicles, seen from a highway surveillance camera mounted several meters above the road, with lane markings converging in the distance and the tyre appearing small near the top of the image, under daylight illumination.",
+   "content_words": 29
+  },
+  {
+   "request": "a tyre lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 573016380,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A tyre lying on the highway lane surface, partially visible due to a passing vehicle, seen from a highway surveillance camera mounted several metres above the road, with lane markings converging in the distance and the tyre appearing small near the top of the image. Lit by daylight with some occlusion.",
+   "prompt": "A tyre lying on the highway lane surface, partially visible due to a passing vehicle, seen from a highway surveillance camera mounted several metres above the road, with lane markings converging in the distance and the tyre appearing small near the top of the image. Lit by daylight with some occlusion.",
+   "content_words": 33
+  },
+  {
+   "request": "a tyre lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 162487236,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A tyre lying on the highway, captured by a surveillance camera mounted on a gantry several meters above the road, showing the tyre small and near the top of the image with lane markings converging in the distance.",
+   "prompt": "A tyre lying on the highway, captured by a surveillance camera mounted on a gantry several meters above the road, showing the tyre small and near the top of the image with lane markings converging in the distance.",
+   "content_words": 22
+  },
+  {
+   "request": "a tyre lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 590476934,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A tyre lying on the highway lane, viewed from a surveillance camera mounted on a gantry several metres above the road, with the tyre appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight conditions.",
+   "prompt": "A tyre lying on the highway lane, viewed from a surveillance camera mounted on a gantry several metres above the road, with the tyre appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight conditions.",
+   "content_words": 26
+  },
+  {
+   "request": "a tyre lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 178083495,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A tyre lying on the highway lane surface, partially occluded by passing vehicles, seen from a highway surveillance camera mounted on an overhead gantry, with lane markings converging at a distance, under daytime illumination, the tyre appearing small near the top of the image.",
+   "prompt": "A tyre lying on the highway lane surface, partially occluded by passing vehicles, seen from a highway surveillance camera mounted on an overhead gantry, with lane markings converging at a distance, under daytime illumination, the tyre appearing small near the top of the image.",
+   "content_words": 29
+  },
+  {
+   "request": "a plastic bag on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1333769006,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A plastic bag on the highway lane, captured by a surveillance camera mounted high on an overhead gantry, showing the bag small and near the bottom of the image with converging lane markings and partial occlusion by passing vehicles, under clear daylight conditions.",
+   "prompt": "A plastic bag on the highway lane, captured by a surveillance camera mounted high on an overhead gantry, showing the bag small and near the bottom of the image with converging lane markings and partial occlusion by passing vehicles, under clear daylight conditions.",
+   "content_words": 28
+  },
+  {
+   "request": "a plastic bag on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2852975484,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A plastic bag on the highway lane surface, seen from a surveillance camera mounted on an overhead gantry, with the bag appearing small and near the top of the image, under daylight conditions, partially occluded by passing vehicles.",
+   "prompt": "A plastic bag on the highway lane surface, seen from a surveillance camera mounted on an overhead gantry, with the bag appearing small and near the top of the image, under daylight conditions, partially occluded by passing vehicles.",
+   "content_words": 24
+  },
+  {
+   "request": "a plastic bag on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1083794226,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A plastic bag on the highway lane surface, viewed from a surveillance camera mounted several meters above the road, with the bag appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "prompt": "A plastic bag on the highway lane surface, viewed from a surveillance camera mounted several meters above the road, with the bag appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "content_words": 27
+  },
+  {
+   "request": "a plastic bag on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1179364987,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A plastic bag on the highway lane, viewed from a surveillance camera mounted several meters above the road, with the bag appearing small near the top of the image and partially occluded by passing vehicles, under daylight illumination.",
+   "prompt": "A plastic bag on the highway lane, viewed from a surveillance camera mounted several meters above the road, with the bag appearing small near the top of the image and partially occluded by passing vehicles, under daylight illumination.",
+   "content_words": 25
+  },
+  {
+   "request": "a plastic bag on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2751579112,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A plastic bag on the highway, viewed from a surveillance camera mounted high on an overhead gantry, with the bag appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "prompt": "A plastic bag on the highway, viewed from a surveillance camera mounted high on an overhead gantry, with the bag appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "content_words": 24
+  },
+  {
+   "request": "scattered cargo on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3417814830,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A surveillance camera on an overhead gantry shows scattered cargo on a highway lane, with the cargo partially occluded by passing vehicles and appearing small near the top of the image due to the camera's height. The scene is illuminated under daylight conditions, with lane markings converging in the distance.",
+   "prompt": "A surveillance camera on an overhead gantry shows scattered cargo on a highway lane, with the cargo partially occluded by passing vehicles and appearing small near the top of the image due to the camera's height. The scene is illuminated under daylight conditions, with lane markings converging in the distance.",
+   "content_words": 31
+  },
+  {
+   "request": "scattered cargo on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 258396763,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A small scattered cargo object on a highway lane, partially occluded by passing vehicles, illuminated under daylight conditions, with the cargo appearing small and far from the camera, near the top of the image.",
+   "prompt": "A small scattered cargo object on a highway lane, partially occluded by passing vehicles, illuminated under daylight conditions, with the cargo appearing small and far from the camera, near the top of the image.",
+   "content_words": 22
+  },
+  {
+   "request": "scattered cargo on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2441749874,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A small abandoned object, likely scattered cargo, lying on the highway lane surface far from the surveillance camera mounted on an overhead gantry, appearing small at the top of the image under daylight conditions.",
+   "prompt": "A small abandoned object, likely scattered cargo, lying on the highway lane surface far from the surveillance camera mounted on an overhead gantry, appearing small at the top of the image under daylight conditions.",
+   "content_words": 23
+  },
+  {
+   "request": "scattered cargo on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3068458140,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A small, partially occluded object scattered on a highway lane, seen from a surveillance camera mounted on a gantry several metres above the road, with lane markings converging in the distance under daylight illumination.",
+   "prompt": "A small, partially occluded object scattered on a highway lane, seen from a surveillance camera mounted on a gantry several metres above the road, with lane markings converging in the distance under daylight illumination.",
+   "content_words": 23
+  },
+  {
+   "request": "scattered cargo on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 4109619704,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A surveillance camera on a highway gantry captures scattered cargo on the lane surface, with the objects appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "prompt": "A surveillance camera on a highway gantry captures scattered cargo on the lane surface, with the objects appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "content_words": 23
+  },
+  {
+   "request": "a piece of a car bumper on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1562343714,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "An abandoned piece of a car bumper on the highway, captured by a surveillance camera mounted on an overhead gantry, showing the bumper partially occluded by passing vehicles and appearing small near the top of the image due to the distance. Illuminated by daylight, the bumper is partially visible in the lane, with lane markings converging in the distance.",
+   "prompt": "An abandoned piece of a car bumper on the highway, captured by a surveillance camera mounted on an overhead gantry, showing the bumper partially occluded by passing vehicles and appearing small near the top of the image due to the distance. Illuminated by daylight, the bumper is partially visible in the lane, with lane markings converging in the distance.",
+   "content_words": 34
+  },
+  {
+   "request": "a piece of a car bumper on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3466137332,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A piece of a car bumper abandoned on the highway lane, viewed from a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the object appearing small near the top of the image.",
+   "prompt": "A piece of a car bumper abandoned on the highway lane, viewed from a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the object appearing small near the top of the image.",
+   "content_words": 24
+  },
+  {
+   "request": "a piece of a car bumper on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3622796633,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A small, partially occluded piece of a car bumper lying on the highway lane surface, captured by a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the object appearing small near the top of the image, under daylight conditions.",
+   "prompt": "A small, partially occluded piece of a car bumper lying on the highway lane surface, captured by a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the object appearing small near the top of the image, under daylight conditions.",
+   "content_words": 31
+  },
+  {
+   "request": "a piece of a car bumper on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2648050975,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A small, partially occluded piece of a car bumper on the highway lane surface, captured by a surveillance camera mounted several meters above the road, showing the bumper fragment appearing small and near the top of the image, with distant lane markings converging. Illuminated under daylight conditions.",
+   "prompt": "A small, partially occluded piece of a car bumper on the highway lane surface, captured by a surveillance camera mounted several meters above the road, showing the bumper fragment appearing small and near the top of the image, with distant lane markings converging. Illuminated under daylight conditions.",
+   "content_words": 33
+  },
+  {
+   "request": "a piece of a car bumper on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3404000630,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "An abandoned piece of a car bumper on the highway, viewed from a surveillance camera mounted on a gantry several meters above the road, with the bumper appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+   "prompt": "An abandoned piece of a car bumper on the highway, viewed from a surveillance camera mounted on a gantry several meters above the road, with the bumper appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+   "content_words": 27
+  },
+  {
+   "request": "a barrel lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2003439164,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A barrel lying on the highway lane surface, partially occluded by passing vehicles, captured by a surveillance camera mounted on an overhead gantry, with the barrel appearing small and near the bottom of the image, under daylight conditions.",
+   "prompt": "A barrel lying on the highway lane surface, partially occluded by passing vehicles, captured by a surveillance camera mounted on an overhead gantry, with the barrel appearing small and near the bottom of the image, under daylight conditions.",
+   "content_words": 24
+  },
+  {
+   "request": "a barrel lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3975682403,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A barrel lying on the highway lane surface, viewed from a highway surveillance camera mounted on an overhead gantry, with the barrel appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight conditions.",
+   "prompt": "A barrel lying on the highway lane surface, viewed from a highway surveillance camera mounted on an overhead gantry, with the barrel appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight conditions.",
+   "content_words": 25
+  },
+  {
+   "request": "a barrel lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 541768608,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A barrel lying on the highway lane, partially occluded by passing vehicles, viewed from a surveillance camera mounted on an overhead gantry several meters above the road, with lane markings converging in the distance and the barrel appearing small near the top of the image, under daylight conditions.",
+   "prompt": "A barrel lying on the highway lane, partially occluded by passing vehicles, viewed from a surveillance camera mounted on an overhead gantry several meters above the road, with lane markings converging in the distance and the barrel appearing small near the top of the image, under daylight conditions.",
+   "content_words": 31
+  },
+  {
+   "request": "a barrel lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1183989194,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A barrel lying on the highway lane, partially occluded by passing vehicles, seen from a highway surveillance camera mounted on an overhead gantry, with lane markings converging in the distance under daytime illumination.",
+   "prompt": "A barrel lying on the highway lane, partially occluded by passing vehicles, seen from a highway surveillance camera mounted on an overhead gantry, with lane markings converging in the distance under daytime illumination.",
+   "content_words": 22
+  },
+  {
+   "request": "a barrel lying on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2879101005,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A barrel lying on the highway lane surface, partially occluded by passing vehicles, captured by a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the barrel appearing small near the top of the image. Lit by daylight conditions.",
+   "prompt": "A barrel lying on the highway lane surface, partially occluded by passing vehicles, captured by a surveillance camera mounted several meters above the road, with lane markings converging in the distance and the barrel appearing small near the top of the image. Lit by daylight conditions.",
+   "content_words": 30
+  },
+  {
+   "request": "wooden boards fallen on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1357779119,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A wooden board fallen on the highway, seen from a surveillance camera mounted several meters above the road, with the board appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+   "prompt": "A wooden board fallen on the highway, seen from a surveillance camera mounted several meters above the road, with the board appearing small and near the bottom of the image, partially occluded by passing vehicles, under daylight illumination.",
+   "content_words": 25
+  },
+  {
+   "request": "wooden boards fallen on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1098382255,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A wooden board fallen on the highway, seen from a surveillance camera mounted on an overhead gantry, looking down the lanes, with the board appearing small and near the top of the image, partially occluded by passing vehicles, under daylight illumination.",
+   "prompt": "A wooden board fallen on the highway, seen from a surveillance camera mounted on an overhead gantry, looking down the lanes, with the board appearing small and near the top of the image, partially occluded by passing vehicles, under daylight illumination.",
+   "content_words": 26
+  },
+  {
+   "request": "wooden boards fallen on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3775984325,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A wooden board fallen on the highway, captured by a surveillance camera mounted high above the lanes, showing the board small and near the bottom of the image with distant lane markings converging. Lit under daylight conditions with a partially occluded view due to passing vehicles.",
+   "prompt": "A wooden board fallen on the highway, captured by a surveillance camera mounted high above the lanes, showing the board small and near the bottom of the image with distant lane markings converging. Lit under daylight conditions with a partially occluded view due to passing vehicles.",
+   "content_words": 31
+  },
+  {
+   "request": "wooden boards fallen on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1653701677,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A wooden board fallen on the highway, seen from a surveillance camera mounted high on an overhead gantry, with the board appearing small and near the bottom of the image, partly occluded by passing vehicles, under daylight illumination.",
+   "prompt": "A wooden board fallen on the highway, seen from a surveillance camera mounted high on an overhead gantry, with the board appearing small and near the bottom of the image, partly occluded by passing vehicles, under daylight illumination.",
+   "content_words": 24
+  },
+  {
+   "request": "wooden boards fallen on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3669091442,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A wooden board fallen on the highway, captured by a surveillance camera mounted several meters above the road, showing the board small and near the bottom of the image with converging lane markings and partial occlusion by passing vehicles. Illuminated by daylight.",
+   "prompt": "A wooden board fallen on the highway, captured by a surveillance camera mounted several meters above the road, showing the board small and near the bottom of the image with converging lane markings and partial occlusion by passing vehicles. Illuminated by daylight.",
+   "content_words": 27
+  },
+  {
+   "request": "stones scattered on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3791107055,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted on a gantry several meters above the road, with the stones appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "prompt": "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted on a gantry several meters above the road, with the stones appearing small and near the bottom of the image, partially occluded by passing vehicles, under clear daylight conditions.",
+   "content_words": 28
+  },
+  {
+   "request": "stones scattered on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2926143345,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted several meters above the road, showing the stones small and near the bottom of the image with distant lane markings converging at the top. Illuminated by daylight, with some stones partially occluded by passing vehicles.",
+   "prompt": "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted several meters above the road, showing the stones small and near the bottom of the image with distant lane markings converging at the top. Illuminated by daylight, with some stones partially occluded by passing vehicles.",
+   "content_words": 32
+  },
+  {
+   "request": "stones scattered on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 396075980,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "A surveillance camera view of stones scattered on a highway lane, mounted several meters above the road, showing the stones small and near the bottom of the image, with converging lane markings and potential occlusion from passing vehicles. Daylight conditions.",
+   "prompt": "A surveillance camera view of stones scattered on a highway lane, mounted several meters above the road, showing the stones small and near the bottom of the image, with converging lane markings and potential occlusion from passing vehicles. Daylight conditions.",
+   "content_words": 27
+  },
+  {
+   "request": "stones scattered on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 19960118,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted on an overhead gantry, looking down the lanes under daylight illumination, with lane markings converging in the distance and stones appearing small near the top of the image.",
+   "prompt": "Abandoned stones scattered on a highway lane, viewed from a surveillance camera mounted on an overhead gantry, looking down the lanes under daylight illumination, with lane markings converging in the distance and stones appearing small near the top of the image.",
+   "content_words": 27
+  },
+  {
+   "request": "stones scattered on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1058765394,
+   "tries": 1,
+   "knowledge": [
+    "Seen from a highway surveillance camera, an abandoned object is usually small, often only a few tens of pixels wide, and lies on the lane surface far from the camera.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Abandoned objects in highway camera footage appear under daylight, dusk, and night illumination, at different distances, and partly occluded by passing vehicles."
+   ],
+   "raw": "Abandoned small stones scattered on a highway lane, viewed from a surveillance camera mounted on a gantry several meters above the road, showing the stones near the top of the image and slightly occluded by passing vehicles, under daylight illumination.",
+   "prompt": "Abandoned small stones scattered on a highway lane, viewed from a surveillance camera mounted on a gantry several meters above the road, showing the stones near the top of the image and slightly occluded by passing vehicles, under daylight illumination.",
+   "content_words": 27
+  }
+ ]
+}

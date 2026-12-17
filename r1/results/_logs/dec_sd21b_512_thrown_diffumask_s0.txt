@@ -1,0 +1,3 @@
+
+===== 2026-12-16 22:43:51 start dec_sd21b_512_thrown_diffumask_s0 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--dec', 'diffumask', '--seed', '0', '--save']
+[result] thrown diffumask s0: IoU 5.48 Dice 10.39 BF 7.12 params 0.000M tau 0.5499999999999999 (0.1 min)

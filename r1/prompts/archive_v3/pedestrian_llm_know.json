@@ -1,0 +1,611 @@
+{
+ "category": "pedestrian",
+ "condition": "llm_know",
+ "llm": "Qwen2.5-7B-Instruct Q4_K_M (llama.cpp)",
+ "n": 40,
+ "mean_content_words": 21.675,
+ "prompts": [
+  "A person walking on the highway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance and the person appearing small and upright next to moving vehicles.",
+  "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+  "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+  "A person walking on the highway, seen from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance and the person appearing small and upright next to moving vehicles.",
+  "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+  "A pedestrian walking across the highway lanes, captured by a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the pedestrian appearing small near the top of the image.",
+  "A person walking across the highway lanes, viewed from a surveillance camera mounted on a gantry high above the road, with lane markings converging in the distance and the pedestrian appearing small near the top of the image.",
+  "A person walking across the highway lanes, seen from a surveillance camera mounted on a gantry several meters above the road, with distant vehicles appearing small and lane markings converging in the distance.",
+  "A pedestrian crossing the highway lanes, seen from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the pedestrian appearing small near the top of the image, close to a stopped vehicle on the hard shoulder.",
+  "A person walking across the highway lanes, captured by a surveillance camera mounted on a gantry several meters above the road, with lanes appearing to converge in the distance and the pedestrian appearing small near the top of the image.",
+  "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+  "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+  "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small at the bottom of the image.",
+  "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+  "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on a gantry several meters above, showing the hard shoulder and the moving traffic in the lanes below, with lane markings converging in the distance.",
+  "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance.",
+  "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the worker appearing small near the top of the image.",
+  "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the worker appearing small near the top of the image.",
+  "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance.",
+  "A road worker wearing a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several metres above the road, with the lane markings converging in the distance.",
+  "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on a gantry several meters above, with lane markings converging in the distance and the driver appearing small near the top of the image.",
+  "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the driver appearing small near the top of the image.",
+  "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the driver appearing small near the top of the image.",
+  "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the driver appearing small at the bottom of the image.",
+  "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, showing converging lane markings and the person appearing small at the bottom of the image.",
+  "A surveillance camera view from an overhead gantry showing people standing near a crashed vehicle on the highway carriageway, with lane markings converging in the distance and traffic moving on the other lanes.",
+  "A surveillance camera view of a person standing next to a stopped vehicle on the highway, with converging lane markings and distant traffic, in a setting where safety is a critical concern.",
+  "A surveillance camera view from an overhead gantry showing a person standing near a stopped vehicle on the highway carriageway, with lane markings converging in the distance and traffic moving on the other lanes.",
+  "A surveillance camera view from an overhead gantry showing a person standing on the highway near a stopped vehicle, with converging lane markings in the distance and traffic moving on the other lanes.",
+  "A surveillance camera view of a person standing on the highway near a stopped vehicle, with lane markings converging in the distance and traffic moving on other lanes, all under a clear sky.",
+  "A person walking along the highway guardrail, seen from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where lane markings converge in the distance and the person appears small and upright.",
+  "A person walking along the highway guardrail, seen from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where lane markings converge and the person appears small and upright.",
+  "A person walking along the highway guardrail, viewed from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where the lane markings converge and distant objects appear small at the top of the image.",
+  "A person walking along the highway guardrail, seen from a surveillance camera on an overhead highway gantry looking down the lanes, with lane markings converging in the distance and the person appearing small and upright relative to the vehicles.",
+  "A person walking along the highway guardrail, viewed from a surveillance camera mounted on an overhead gantry looking down the lanes, with lane markings converging in the distance and the person appearing small and upright relative to the moving traffic.",
+  "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted on a gantry several meters above, with vehicles passing in the lane below.",
+  "A firefighter standing on the highway lane, viewed from a high surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the figure appearing small near the top of the image.",
+  "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with blurred-moving traffic in the distant lanes below.",
+  "A firefighter standing on the shoulder of a highway lane, viewed from a surveillance camera mounted on an overhead gantry, with vehicles in the distance appearing small near the top of the image.",
+  "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with blurred moving traffic in the distant lanes."
+ ],
+ "provenance": [
+  {
+   "request": "a person walking on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 605267432,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking on the highway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance and the person appearing small and upright next to moving vehicles.",
+   "prompt": "A person walking on the highway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance and the person appearing small and upright next to moving vehicles.",
+   "content_words": 23
+  },
+  {
+   "request": "a person walking on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2926959155,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+   "prompt": "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+   "content_words": 20
+  },
+  {
+   "request": "a person walking on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 376330570,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+   "prompt": "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+   "content_words": 20
+  },
+  {
+   "request": "a person walking on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1847581010,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking on the highway, seen from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance and the person appearing small and upright next to moving vehicles.",
+   "prompt": "A person walking on the highway, seen from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance and the person appearing small and upright next to moving vehicles.",
+   "content_words": 23
+  },
+  {
+   "request": "a person walking on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1006274757,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+   "prompt": "A person walking on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small and upright relative to the moving vehicles.",
+   "content_words": 20
+  },
+  {
+   "request": "a pedestrian crossing the highway lanes, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3835733160,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A pedestrian walking across the highway lanes, captured by a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the pedestrian appearing small near the top of the image.",
+   "prompt": "A pedestrian walking across the highway lanes, captured by a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the pedestrian appearing small near the top of the image.",
+   "content_words": 21
+  },
+  {
+   "request": "a pedestrian crossing the highway lanes, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2694282313,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A person walking across the highway lanes, viewed from a surveillance camera mounted on a gantry high above the road, with lane markings converging in the distance and the pedestrian appearing small near the top of the image.",
+   "prompt": "A person walking across the highway lanes, viewed from a surveillance camera mounted on a gantry high above the road, with lane markings converging in the distance and the pedestrian appearing small near the top of the image.",
+   "content_words": 23
+  },
+  {
+   "request": "a pedestrian crossing the highway lanes, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1169741840,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A person walking across the highway lanes, seen from a surveillance camera mounted on a gantry several meters above the road, with distant vehicles appearing small and lane markings converging in the distance.",
+   "prompt": "A person walking across the highway lanes, seen from a surveillance camera mounted on a gantry several meters above the road, with distant vehicles appearing small and lane markings converging in the distance.",
+   "content_words": 22
+  },
+  {
+   "request": "a pedestrian crossing the highway lanes, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2398921314,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A pedestrian crossing the highway lanes, seen from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the pedestrian appearing small near the top of the image, close to a stopped vehicle on the hard shoulder.",
+   "prompt": "A pedestrian crossing the highway lanes, seen from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the pedestrian appearing small near the top of the image, close to a stopped vehicle on the hard shoulder.",
+   "content_words": 25
+  },
+  {
+   "request": "a pedestrian crossing the highway lanes, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1197776358,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A person walking across the highway lanes, captured by a surveillance camera mounted on a gantry several meters above the road, with lanes appearing to converge in the distance and the pedestrian appearing small near the top of the image.",
+   "prompt": "A person walking across the highway lanes, captured by a surveillance camera mounted on a gantry several meters above the road, with lanes appearing to converge in the distance and the pedestrian appearing small near the top of the image.",
+   "content_words": 24
+  },
+  {
+   "request": "a person standing on the hard shoulder of the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3483558575,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Pedestrians on a motorway appear mainly after breakdowns and crashes, when occupants leave their vehicles and walk on the carriageway or the hard shoulder."
+   ],
+   "raw": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+   "prompt": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+   "content_words": 21
+  },
+  {
+   "request": "a person standing on the hard shoulder of the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3707090900,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Pedestrians on a motorway appear mainly after breakdowns and crashes, when occupants leave their vehicles and walk on the carriageway or the hard shoulder."
+   ],
+   "raw": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+   "prompt": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+   "content_words": 21
+  },
+  {
+   "request": "a person standing on the hard shoulder of the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3668922093,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Pedestrians on a motorway appear mainly after breakdowns and crashes, when occupants leave their vehicles and walk on the carriageway or the hard shoulder."
+   ],
+   "raw": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small at the bottom of the image.",
+   "prompt": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small at the bottom of the image.",
+   "content_words": 20
+  },
+  {
+   "request": "a person standing on the hard shoulder of the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 294044582,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Pedestrians on a motorway appear mainly after breakdowns and crashes, when occupants leave their vehicles and walk on the carriageway or the hard shoulder."
+   ],
+   "raw": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+   "prompt": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the person appearing small near the top of the image.",
+   "content_words": 21
+  },
+  {
+   "request": "a person standing on the hard shoulder of the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 619935684,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Pedestrians on a motorway appear mainly after breakdowns and crashes, when occupants leave their vehicles and walk on the carriageway or the hard shoulder."
+   ],
+   "raw": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on a gantry several meters above, showing the hard shoulder and the moving traffic in the lanes below, with lane markings converging in the distance.",
+   "prompt": "A person standing on the hard shoulder of a highway, viewed from a surveillance camera mounted on a gantry several meters above, showing the hard shoulder and the moving traffic in the lanes below, with lane markings converging in the distance.",
+   "content_words": 24
+  },
+  {
+   "request": "a road worker in a high-visibility vest on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1221454830,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Rescue workers and police officers in high-visibility clothing stand and walk on the lanes next to emergency vehicles during an incident.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance.",
+   "prompt": "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance.",
+   "content_words": 21
+  },
+  {
+   "request": "a road worker in a high-visibility vest on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 774114364,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Rescue workers and police officers in high-visibility clothing stand and walk on the lanes next to emergency vehicles during an incident.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the worker appearing small near the top of the image.",
+   "prompt": "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the worker appearing small near the top of the image.",
+   "content_words": 24
+  },
+  {
+   "request": "a road worker in a high-visibility vest on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 643410472,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Rescue workers and police officers in high-visibility clothing stand and walk on the lanes next to emergency vehicles during an incident.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the worker appearing small near the top of the image.",
+   "prompt": "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the worker appearing small near the top of the image.",
+   "content_words": 24
+  },
+  {
+   "request": "a road worker in a high-visibility vest on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2812303361,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Rescue workers and police officers in high-visibility clothing stand and walk on the lanes next to emergency vehicles during an incident.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance.",
+   "prompt": "A road worker in a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several meters above the road, with lane markings converging in the distance.",
+   "content_words": 21
+  },
+  {
+   "request": "a road worker in a high-visibility vest on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 906580705,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "Rescue workers and police officers in high-visibility clothing stand and walk on the lanes next to emergency vehicles during an incident.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A road worker wearing a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several metres above the road, with the lane markings converging in the distance.",
+   "prompt": "A road worker wearing a high-visibility vest standing on the highway carriageway, viewed from a surveillance camera mounted on a gantry several metres above the road, with the lane markings converging in the distance.",
+   "content_words": 22
+  },
+  {
+   "request": "a driver standing next to a broken-down car on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2776488448,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on a gantry several meters above, with lane markings converging in the distance and the driver appearing small near the top of the image.",
+   "prompt": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on a gantry several meters above, with lane markings converging in the distance and the driver appearing small near the top of the image.",
+   "content_words": 25
+  },
+  {
+   "request": "a driver standing next to a broken-down car on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1128191321,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the driver appearing small near the top of the image.",
+   "prompt": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with the lane markings converging in the distance and the driver appearing small near the top of the image.",
+   "content_words": 23
+  },
+  {
+   "request": "a driver standing next to a broken-down car on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2653067711,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the driver appearing small near the top of the image.",
+   "prompt": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the driver appearing small near the top of the image.",
+   "content_words": 23
+  },
+  {
+   "request": "a driver standing next to a broken-down car on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2141916314,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the driver appearing small at the bottom of the image.",
+   "prompt": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the driver appearing small at the bottom of the image.",
+   "content_words": 22
+  },
+  {
+   "request": "a driver standing next to a broken-down car on the highway, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2172944877,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, showing converging lane markings and the person appearing small at the bottom of the image.",
+   "prompt": "A driver standing next to a broken-down car on the highway, viewed from a surveillance camera mounted on an overhead gantry, showing converging lane markings and the person appearing small at the bottom of the image.",
+   "content_words": 22
+  },
+  {
+   "request": "people standing on the highway after a crash, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 929947795,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A surveillance camera view from an overhead gantry showing people standing near a crashed vehicle on the highway carriageway, with lane markings converging in the distance and traffic moving on the other lanes.",
+   "prompt": "A surveillance camera view from an overhead gantry showing people standing near a crashed vehicle on the highway carriageway, with lane markings converging in the distance and traffic moving on the other lanes.",
+   "content_words": 21
+  },
+  {
+   "request": "people standing on the highway after a crash, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3655230699,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A surveillance camera view of a person standing next to a stopped vehicle on the highway, with converging lane markings and distant traffic, in a setting where safety is a critical concern.",
+   "prompt": "A surveillance camera view of a person standing next to a stopped vehicle on the highway, with converging lane markings and distant traffic, in a setting where safety is a critical concern.",
+   "content_words": 19
+  },
+  {
+   "request": "people standing on the highway after a crash, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 2823307482,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A surveillance camera view from an overhead gantry showing a person standing near a stopped vehicle on the highway carriageway, with lane markings converging in the distance and traffic moving on the other lanes.",
+   "prompt": "A surveillance camera view from an overhead gantry showing a person standing near a stopped vehicle on the highway carriageway, with lane markings converging in the distance and traffic moving on the other lanes.",
+   "content_words": 21
+  },
+  {
+   "request": "people standing on the highway after a crash, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3589024226,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A surveillance camera view from an overhead gantry showing a person standing on the highway near a stopped vehicle, with converging lane markings in the distance and traffic moving on the other lanes.",
+   "prompt": "A surveillance camera view from an overhead gantry showing a person standing on the highway near a stopped vehicle, with converging lane markings in the distance and traffic moving on the other lanes.",
+   "content_words": 20
+  },
+  {
+   "request": "people standing on the highway after a crash, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 4272911374,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A surveillance camera view of a person standing on the highway near a stopped vehicle, with lane markings converging in the distance and traffic moving on other lanes, all under a clear sky.",
+   "prompt": "A surveillance camera view of a person standing on the highway near a stopped vehicle, with lane markings converging in the distance and traffic moving on other lanes, all under a clear sky.",
+   "content_words": 21
+  },
+  {
+   "request": "a person walking along the highway guardrail, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3433478522,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking along the highway guardrail, seen from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where lane markings converge in the distance and the person appears small and upright.",
+   "prompt": "A person walking along the highway guardrail, seen from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where lane markings converge in the distance and the person appears small and upright.",
+   "content_words": 25
+  },
+  {
+   "request": "a person walking along the highway guardrail, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 166103189,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking along the highway guardrail, seen from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where lane markings converge and the person appears small and upright.",
+   "prompt": "A person walking along the highway guardrail, seen from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where lane markings converge and the person appears small and upright.",
+   "content_words": 24
+  },
+  {
+   "request": "a person walking along the highway guardrail, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 4041085562,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking along the highway guardrail, viewed from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where the lane markings converge and distant objects appear small at the top of the image.",
+   "prompt": "A person walking along the highway guardrail, viewed from a surveillance camera mounted on a gantry several meters above the road, looking down the lanes where the lane markings converge and distant objects appear small at the top of the image.",
+   "content_words": 26
+  },
+  {
+   "request": "a person walking along the highway guardrail, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1544776621,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking along the highway guardrail, seen from a surveillance camera on an overhead highway gantry looking down the lanes, with lane markings converging in the distance and the person appearing small and upright relative to the vehicles.",
+   "prompt": "A person walking along the highway guardrail, seen from a surveillance camera on an overhead highway gantry looking down the lanes, with lane markings converging in the distance and the person appearing small and upright relative to the vehicles.",
+   "content_words": 23
+  },
+  {
+   "request": "a person walking along the highway guardrail, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 4096637728,
+   "tries": 1,
+   "knowledge": [
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "The cameras on motorway gantries look down the lanes from several metres above the road, so a person on the carriageway appears upright and small next to the vehicles around."
+   ],
+   "raw": "A person walking along the highway guardrail, viewed from a surveillance camera mounted on an overhead gantry looking down the lanes, with lane markings converging in the distance and the person appearing small and upright relative to the moving traffic.",
+   "prompt": "A person walking along the highway guardrail, viewed from a surveillance camera mounted on an overhead gantry looking down the lanes, with lane markings converging in the distance and the person appearing small and upright relative to the moving traffic.",
+   "content_words": 24
+  },
+  {
+   "request": "a firefighter standing on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3731619583,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted on a gantry several meters above, with vehicles passing in the lane below.",
+   "prompt": "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted on a gantry several meters above, with vehicles passing in the lane below.",
+   "content_words": 16
+  },
+  {
+   "request": "a firefighter standing on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 1276317219,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A firefighter standing on the highway lane, viewed from a high surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the figure appearing small near the top of the image.",
+   "prompt": "A firefighter standing on the highway lane, viewed from a high surveillance camera mounted on an overhead gantry, with lane markings converging in the distance and the figure appearing small near the top of the image.",
+   "content_words": 21
+  },
+  {
+   "request": "a firefighter standing on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3835243756,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with blurred-moving traffic in the distant lanes below.",
+   "prompt": "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with blurred-moving traffic in the distant lanes below.",
+   "content_words": 17
+  },
+  {
+   "request": "a firefighter standing on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3711666836,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A firefighter standing on the shoulder of a highway lane, viewed from a surveillance camera mounted on an overhead gantry, with vehicles in the distance appearing small near the top of the image.",
+   "prompt": "A firefighter standing on the shoulder of a highway lane, viewed from a surveillance camera mounted on an overhead gantry, with vehicles in the distance appearing small near the top of the image.",
+   "content_words": 18
+  },
+  {
+   "request": "a firefighter standing on a highway lane, seen from a surveillance camera on an overhead highway gantry looking down the lanes",
+   "cond": "llm_know",
+   "seed": 3506689854,
+   "tries": 1,
+   "knowledge": [
+    "Highway surveillance cameras are mounted on gantries or poles several metres above the road and look along the lanes, so lane markings converge in the distance and far objects appear small near the top of the image.",
+    "A person standing on the highway is usually close to a stopped vehicle, a guardrail, or the hard shoulder, while traffic on the other lanes keeps moving.",
+    "People on a highway carriageway are a safety-critical event for traffic management, because traffic passes at high speed only a few metres away from them."
+   ],
+   "raw": "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with blurred moving traffic in the distant lanes.",
+   "prompt": "A firefighter standing on the shoulder of a highway, viewed from a surveillance camera mounted high on an overhead gantry, with blurred moving traffic in the distant lanes.",
+   "content_words": 16
+  }
+ ]
+}

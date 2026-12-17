@@ -1,0 +1,52 @@
+
+===== 2026-12-16 15:27:38 start fid_sd21b_512_pothole_full rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.fidelity', '--set', 'sd21b_512/pothole/full']
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<work>/code/rdm/fidelity.py", line 98, in <module>
+    main(sys.argv[1:])
+  File "<work>/code/rdm/fidelity.py", line 84, in main
+    m = torch_fidelity.calculate_metrics(input1=str(g), input2=str(ref), cuda=torch.cuda.is_available(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch_fidelity/metrics.py", line 338, in calculate_metrics
+    return calculate_metrics_one_feature_extractor(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch_fidelity/metrics.py", line 75, in calculate_metrics_one_feature_extractor
+    featuresdict_1 = extract_featuresdict_from_input_id_cached(1, feat_extractor, **kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch_fidelity/utils.py", line 433, in extract_featuresdict_from_input_id_cached
+    featuresdict = fn_recompute()
+                   ^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch_fidelity/utils.py", line 421, in fn_recompute
+    return extract_featuresdict_from_input_id(input_id, feat_extractor, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch_fidelity/utils.py", line 406, in extract_featuresdict_from_input_id
+    featuresdict = get_featuresdict_from_dataset(input, feat_extractor, batch_size, cuda, save_cpu_ram, verbose)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch_fidelity/utils.py", line 146, in get_featuresdict_from_dataset
+    for bid, batch in enumerate(dataloader):
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 741, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1548, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1586, in _process_data
+    data.reraise()
+  File "<work>/env/py/lib/python3.12/site-packages/torch/_utils.py", line 785, in reraise
+    raise exception
+torch.AcceleratorError: Caught AcceleratorError in pin memory thread for device 0.
+Original Traceback (most recent call last):
+  File "<work>/env/py/lib/python3.12/site-packages/torch/utils/data/_utils/pin_memory.py", line 34, in do_one_step
+    data = pin_memory(data, device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/env/py/lib/python3.12/site-packages/torch/utils/data/_utils/pin_memory.py", line 57, in pin_memory
+    return data.pin_memory()
+           ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

@@ -1,0 +1,4 @@
+
+===== 2026-12-17 15:22:21 start peek_sdxl_512_noad rev=2 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.peek', 'sdxl_512/thrown/full_noad', 'sdxl_512/pedestrian/full_noad']
+[peek] <work>/results_wt/results/peek/sdxl_512__thrown__full_noad.jpg
+[peek] <work>/results_wt/results/peek/sdxl_512__pedestrian__full_noad.jpg

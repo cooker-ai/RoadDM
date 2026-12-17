@@ -1,0 +1,37 @@
+
+===== 2026-12-17 13:49:54 start dec_sd21b_512_thrown_firedm_s1 rev=1 gpu=2 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--dec', 'firedm', '--seed', '1']
+<work>/code/rdm/decoders.py:418: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  parts["total"] = float(total)
+{"iter": 1, "total": 89.4839, "loss": 89.4839, "sec": 39.0}
+{"iter": 100, "total": 7.5064, "loss": 7.5064, "sec": 72.3}
+{"iter": 200, "total": 12.2441, "loss": 12.2441, "sec": 132.7}
+{"iter": 300, "total": 9.0989, "loss": 9.0989, "sec": 184.0}
+{"iter": 400, "total": 2.4311, "loss": 2.4311, "sec": 231.5}
+{"iter": 500, "total": 2.8929, "loss": 2.8929, "sec": 274.9}
+{"iter": 600, "total": 2.8825, "loss": 2.8825, "sec": 326.4}
+{"iter": 700, "total": 1.9932, "loss": 1.9932, "sec": 362.9}
+{"iter": 800, "total": 1.2115, "loss": 1.2115, "sec": 389.7}
+{"iter": 900, "total": 1.0009, "loss": 1.0009, "sec": 410.4}
+{"iter": 1000, "total": 0.4643, "loss": 0.4643, "sec": 430.1}
+{"iter": 1100, "total": 1.7257, "loss": 1.7257, "sec": 460.6}
+{"iter": 1200, "total": 0.7993, "loss": 0.7993, "sec": 489.8}
+{"iter": 1300, "total": 1.4216, "loss": 1.4216, "sec": 513.4}
+{"iter": 1400, "total": 0.9084, "loss": 0.9084, "sec": 536.9}
+{"iter": 1500, "total": 0.7195, "loss": 0.7195, "sec": 555.1}
+{"iter": 1600, "total": 4.7244, "loss": 4.7244, "sec": 576.2}
+{"iter": 1700, "total": 0.7704, "loss": 0.7704, "sec": 602.3}
+{"iter": 1800, "total": 2.572, "loss": 2.572, "sec": 628.9}
+{"iter": 1900, "total": 1.021, "loss": 1.021, "sec": 654.6}
+{"iter": 2000, "total": 0.3072, "loss": 0.3072, "sec": 677.8}
+{"iter": 2100, "total": 1.0021, "loss": 1.0021, "sec": 698.7}
+{"iter": 2200, "total": 2.5525, "loss": 2.5525, "sec": 718.9}
+{"iter": 2300, "total": 0.4707, "loss": 0.4707, "sec": 737.3}
+{"iter": 2400, "total": 0.622, "loss": 0.622, "sec": 752.3}
+{"iter": 2500, "total": 0.43, "loss": 0.43, "sec": 768.2}
+{"iter": 2600, "total": 0.3359, "loss": 0.3359, "sec": 784.0}
+{"iter": 2700, "total": 1.3905, "loss": 1.3905, "sec": 799.6}
+{"iter": 2800, "total": 0.6385, "loss": 0.6385, "sec": 818.1}
+{"iter": 2900, "total": 0.6619, "loss": 0.6619, "sec": 840.6}
+{"iter": 3000, "total": 0.6451, "loss": 0.6451, "sec": 863.6}
+[result] thrown firedm s1: IoU 59.64 Dice 74.72 BF 73.39 params 13.622M tau 0.5 (14.4 min)

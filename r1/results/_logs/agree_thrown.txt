@@ -1,0 +1,32 @@
+
+===== 2026-12-17 18:02:50 start agree_thrown rev=3 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.agreement', '--cat', 'thrown']
+[downstream] training items: 860 (real 860, generated {}, subsample 0)
+[downstream] evaluation on test: 200 images
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.5029, "sec": 81.7}
+{"iter": 400, "loss": 1.1167, "sec": 166.5}
+{"iter": 600, "loss": 0.9903, "sec": 237.8}
+{"iter": 800, "loss": 0.8901, "sec": 319.4}
+{"iter": 1000, "loss": 0.7572, "sec": 409.2}
+{"iter": 1200, "loss": 0.5662, "sec": 496.2}
+{"iter": 1400, "loss": 0.5049, "sec": 579.6}
+{"iter": 1600, "loss": 0.483, "sec": 658.5}
+{"iter": 1800, "loss": 0.4206, "sec": 745.5}
+{"iter": 2000, "loss": 0.4103, "sec": 832.1}
+{"iter": 2200, "loss": 0.3746, "sec": 919.2}
+{"iter": 2400, "loss": 0.3563, "sec": 1004.9}
+{"iter": 2600, "loss": 0.3291, "sec": 1084.2}
+{"iter": 2800, "loss": 0.3321, "sec": 1145.9}
+{"iter": 3000, "loss": 0.3338, "sec": 1206.6}
+[downstream] thrown REF_pool860 s0: PA 99.87 F1 70.01 AP 60.11 IoU 53.86
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+[agree] thrown: IoU 34.28 Dice 51.05 BF 54.93 (ref test IoU 53.86)

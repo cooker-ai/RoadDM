@@ -1,0 +1,30 @@
+
+===== 2026-12-17 19:13:44 start gen_steps_k40 rev=3 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'full', '--n', '150', '--steps', '40', '--tag', '_k40']
+[gen] sd21b_512/thrown/full_k40: 0 done, 150 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  43%|████▎     | 160/372 [00:00<00:00, 1549.05it/s][A
+
+Loading weights:  85%|████████▍ | 315/372 [00:00<00:00, 1302.61it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1488.56it/s]
+
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.36it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:01<00:01,  2.71it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  2.66it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.51it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.48it/s]
+[gen] sd21b_512/thrown/full_k40: domain adapter merged (128 layers, x1.0)
+[gen] sd21b_512/thrown/full_k40 1/150 3.85s/img
+[gen] sd21b_512/thrown/full_k40 21/150 2.78s/img
+[gen] sd21b_512/thrown/full_k40 41/150 2.80s/img
+[gen] sd21b_512/thrown/full_k40 61/150 2.64s/img
+[gen] sd21b_512/thrown/full_k40 81/150 2.46s/img
+[gen] sd21b_512/thrown/full_k40 101/150 2.36s/img
+[gen] sd21b_512/thrown/full_k40 121/150 2.27s/img
+[gen] sd21b_512/thrown/full_k40 141/150 2.18s/img
+[gen] done sd21b_512/thrown/full_k40: {'set': 'sd21b_512/thrown/full_k40', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'full', 'n': 150, 'steps': 40, 'adapter': '17898be8702fbfd4619dde4111fee47b38c94c58', 'adapter_mult': 1.0, 'sec_per_img_mean': 2.140758127779574, 'sec_per_img_sd': 0.44509975790702755, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

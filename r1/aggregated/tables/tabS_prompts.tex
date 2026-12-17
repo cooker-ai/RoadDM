@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\caption{The first prompt of every prompt condition (request 1, seed 1) for both categories; all prompts are released with their seeds and raw model outputs.}
+\label{tab:S-prompts}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.76\textwidth}@{}}
+\toprule
+Condition & Prompt \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Thrown object}} \\
+Brief request & highway traffic camera image, high-angle view along a multi-lane expressway, a cardboard box lying in a lane, cars in the distance \\
+LLM rewrite & A high-angle view of a multi-lane expressway from a traffic camera, showing cars in the distance and a cardboard box lying in one of the lanes. \\
+LLM + schema & highway traffic camera image, high-angle view along a multi-lane expressway, a flat, rectangular cardboard box in the lane, partially obscured, sharp, thrown object, daytime, clear weather, cars in the distance \\
+LLM + knowledge & A high-angle view from a highway surveillance camera showing cars in the distance, with a small cardboard box lying on the lane surface near the bottom of the image, casting a short shadow and contrasting with the grey road surface. \\
+RoadPrompt (full) & highway traffic camera image, high-angle view along a multi-lane expressway, a small cardboard box lying in the lane, partially covering a white lane marking, with a short shadow cast to its right, sharp, thrown object, daytime, clear weather, bright sunlight, cars in the distance \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Pedestrian}} \\
+Brief request & highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in a lane, cars in the distance \\
+LLM rewrite & A high-angle view of a multi-lane expressway from a traffic camera, showing a person walking in one of the lanes while cars are visible in the distance. \\
+LLM + schema & highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the right lane, sharp, pedestrian on the highway, daytime, clear weather, cars in the distance \\
+LLM + knowledge & A high-angle view of a multi-lane expressway as seen from a highway surveillance camera, showing a person walking in the lane and cars in the distance. \\
+RoadPrompt (full) & highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daylight clear weather, cars in the distance \\
+\bottomrule
+\end{tabular}
+\end{table}

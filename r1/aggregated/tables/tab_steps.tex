@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\centering
+\caption{\rev{(a) Effect of the number of sampling steps $K$ on fidelity (KID$\times$1000 with the s.d. over KID subsets, lower is better; same prompts and seeds, sampled with the domain adapter) and on the time per image logged while the sets were generated (prompt encoding, sampling, and VAE decoding on one RTX~4090; Table~\ref{tab:compute} gives the dedicated timing). (b) Sensitivity of the full Road-Decoder to the tap timestep $t_{\mathrm{tap}}$ (\%, mean$\pm$s.d. over three seeds). Both: thrown objects, SD~2.1-base, $512^2$.}}
+\label{tab:steps}\label{tab:ttap}
+\singlespacing
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\revbox{%
+\begin{tabular}[t]{@{}rrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{(a) Sampling steps} \\
+$K$ & KID & CLIP-T & Time (s) & Images \\
+\midrule
+20 & 54.1$\pm$3.9 & 32.37 & 1.08 & 150 \\
+40 & 56.2$\pm$4.1 & 32.52 & 2.14 & 150 \\
+60 & 48.4$\pm$4.6 & 32.62 & 3.45 & 300 \\
+100 & 57.0$\pm$4.2 & 32.74 & 5.68 & 150 \\
+\bottomrule
+\end{tabular}}\hspace{1.2em}\revbox{%
+\begin{tabular}[t]{@{}rrrr@{}}
+\toprule
+\multicolumn{4}{@{}l}{(b) Tap timestep} \\
+$t_{\mathrm{tap}}$ & IoU & BF & AP \\
+\midrule
+1 & 63.9$\pm$1.3 & 77.6$\pm$0.5 & 84.7$\pm$0.5 \\
+100 & 57.5$\pm$2.7 & 71.8$\pm$1.8 & 81.2$\pm$0.1 \\
+300 & 41.2$\pm$1.9 & 63.8$\pm$0.9 & 63.0$\pm$1.5 \\
+\bottomrule
+\end{tabular}}
+\end{table}

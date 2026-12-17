@@ -1,0 +1,13 @@
+{
+ "set": "sd21b_512/crack/full_k20",
+ "bb": "sd21b",
+ "res": 512,
+ "cat": "crack",
+ "pvar": "full",
+ "n": 150,
+ "steps": 20,
+ "sec_per_img_mean": 0.9430778832048983,
+ "sec_per_img_sd": 0.226825943487228,
+ "peak_gb": 3.024801731109619,
+ "device": "NVIDIA GeForce RTX 4090"
+}

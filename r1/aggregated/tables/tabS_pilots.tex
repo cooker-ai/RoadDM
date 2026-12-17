@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\caption{Protocol pilots on the validation frames (frames of the training pool outside the label set: 381 thrown object frames and 90 pedestrian frames; never the test split). IoU in \%, mean $\pm$ s.d. over three seeds. (a) U-Net trained on the 300 real label images at three resolutions. (b) U-Net at $768^2$ trained on generated pairs of the routed $512^2$ thrown-object and $768^2$ pedestrian sets (Road-Decoder masks): all pairs, only the pairs with a non-empty mask, or a random subset of the same size.}
+\label{tab:S-pilots}
+\small
+\begin{tabular}[t]{@{}lrrr@{}}
+\toprule
+\multicolumn{4}{@{}l}{(a) Downstream resolution} \\
+Resolution & Thrown & Pedestrian & Mean \\
+\midrule
+$512^2$ & 48.7 $\pm$ 3.2 & 71.2 $\pm$ 0.3 & 59.9 \\
+$768^2$ & 51.4 $\pm$ 2.8 & 72.8 $\pm$ 0.3 & 62.1 \\
+$1024^2$ & 51.0 $\pm$ 1.2 & 73.6 $\pm$ 1.5 & 62.3 \\
+\bottomrule
+\end{tabular}\hfill
+\begin{tabular}[t]{@{}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{(b) Generated pairs with an empty mask} \\
+Training pairs & $n$ & Thrown & $n$ & Pedestrian \\
+\midrule
+all 300 pairs & 300 & 18.8 $\pm$ 2.9 & 300 & 52.6 $\pm$ 1.9 \\
+pairs with a non-empty mask & 170 & 17.9 $\pm$ 0.9 & 192 & 48.6 $\pm$ 1.2 \\
+random subset, same size & 170 & 10.2 $\pm$ 3.6 & 192 & 47.0 $\pm$ 1.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

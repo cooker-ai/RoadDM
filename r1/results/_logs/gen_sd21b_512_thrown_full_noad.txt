@@ -1,0 +1,36 @@
+
+===== 2026-12-17 10:31:08 start gen_sd21b_512_thrown_full_noad rev=3 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21b', '--res', '512', '--cat', 'thrown', '--pvar', 'full', '--n', '300', '--adapter', 'off', '--tag', '_noad']
+[gen] sd21b_512/thrown/full_noad: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:01,  4.95it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  46%|████▌     | 170/372 [00:00<00:00, 1688.48it/s][A
+
+Loading weights:  91%|█████████ | 339/372 [00:00<00:00, 1587.42it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1638.25it/s]
+
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.16it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  4.29it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.89it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.38it/s]
+[gen] sd21b_512/thrown/full_noad 1/300 3.60s/img
+[gen] sd21b_512/thrown/full_noad 21/300 2.47s/img
+[gen] sd21b_512/thrown/full_noad 41/300 2.42s/img
+[gen] sd21b_512/thrown/full_noad 61/300 2.42s/img
+[gen] sd21b_512/thrown/full_noad 81/300 2.41s/img
+[gen] sd21b_512/thrown/full_noad 101/300 2.40s/img
+[gen] sd21b_512/thrown/full_noad 121/300 2.40s/img
+[gen] sd21b_512/thrown/full_noad 141/300 2.40s/img
+[gen] sd21b_512/thrown/full_noad 161/300 2.39s/img
+[gen] sd21b_512/thrown/full_noad 181/300 2.44s/img
+[gen] sd21b_512/thrown/full_noad 201/300 2.61s/img
+[gen] sd21b_512/thrown/full_noad 221/300 2.73s/img
+[gen] sd21b_512/thrown/full_noad 241/300 2.84s/img
+[gen] sd21b_512/thrown/full_noad 261/300 2.93s/img
+[gen] sd21b_512/thrown/full_noad 281/300 3.02s/img
+[gen] done sd21b_512/thrown/full_noad: {'set': 'sd21b_512/thrown/full_noad', 'bb': 'sd21b', 'res': 512, 'cat': 'thrown', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': None, 'adapter_mult': None, 'sec_per_img_mean': 3.0700763735995196, 'sec_per_img_sd': 0.8670041013134968, 'peak_gb': 3.024801731109619, 'device': 'NVIDIA GeForce RTX 4090'}

@@ -1,0 +1,8 @@
+
+===== 2026-12-16 13:28:46 start dl_passos rev=0 gpu=None cmd=['python3', '<work>/code/setup/fetch.py', '<work>/code/setup/manifest_data.json', '<work>', '--only', 'passos']
+13:28:46 rate limit 2.80 MB/s, 512 items
+13:28:46 [get] passos-cracks-potholes <- https://codeload.github.com/biankatpas/Cracks-and-Potholes-in-Road-Images-Dataset/zip/refs/heads/master (try 1)
+13:29:18   master.zip.part: 84.1 MB ? @ 2.80 MB/s
+13:29:48   master.zip.part: 168.3 MB ? @ 2.80 MB/s
+13:30:12 [ok] passos-cracks-potholes 235.2 MB
+13:30:12 ALL OK

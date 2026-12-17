@@ -1,0 +1,611 @@
+{
+ "category": "crack",
+ "condition": "full",
+ "llm": "Qwen2.5-7B-Instruct Q4_K_M (llama.cpp)",
+ "n": 40,
+ "mean_content_words": 10.675,
+ "prompts": [
+  "Dark thin crack line on grey asphalt, 4k, top-down close-up photo, pavement crack",
+  "Dark crack line on asphalt in 4k top-down close-up photo",
+  "Dark crack line on grey asphalt, 4k top-down close-up photo",
+  "Dark crack line on grey asphalt in 4k top-down close-up photo",
+  "Dark crack line on asphalt, 4k top-down close-up photo",
+  "Thin dark crack lines in 4k top-down close-up photo of pavement crack.",
+  "4k top-down close-up of thin dark crack lines on asphalt pavement.",
+  "Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+  "Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+  "Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+  "4k top-down close-up of intersecting dark crack lines on highway pavement",
+  "4k top-down close-up of interconnected sharp-angled pavement cracks",
+  "4k top-down close-up of interconnected crack lines on highway pavement",
+  "4k top-down close-up of interconnected crack lines on highway pavement",
+  "4k top-down close-up of interconnected crack lines forming sharp-angled pieces on highway pavement",
+  "4k top-down close-up of long crack with dark sealant on pavement.",
+  "4k top-down close-up of long crack on pavement surface",
+  "4k top-down close-up of pavement showing long crack",
+  "4k top-down close-up of long crack with dark sealant on pavement",
+  "4k top-down close-up of long crack with dark sealant on pavement",
+  "4k top-down close-up of alligator cracking on road surface",
+  "4k top-down close-up of alligator cracking on road surface",
+  "4k top-down close-up of alligator cracking on road surface",
+  "4k top-down close-up photo of alligator cracking on road surface",
+  "4k top-down close-up of alligator cracking on road surface",
+  "Transverse crack across lane in 4k top-down close-up photo",
+  "4k top-down photo of transverse crack in asphalt surface",
+  "4k top-down close-up of transverse crack in pavement",
+  "Thin dark crack line perpendicular to pavement, 4k top-down close-up photo",
+  "Thin dark crack line perpendicular to lane in 4k top-down close-up photo",
+  "Longitudinal crack parallel to centreline, 4k top-down close-up photo of pavement crack",
+  "Longitudinal crack parallel to centerline, 4k top-down close-up photo pavement crack",
+  "4k top-down close-up of longitudinal crack in highway lane pavement crack",
+  "4k top-down close-up of longitudinal crack parallel to centreline pavement crack",
+  "4k top-down close-up of longitudinal crack parallel to centerline pavement crack",
+  "Thin dark crack lines on road surface, 4k top-down close-up photo",
+  "4k top-down close-up of thin dark crack lines on road surface",
+  "4k top-down close-up of thin dark crack lines on road surface",
+  "4k top-down close-up of thin dark crack lines on road surface",
+  "4k top-down close-up of thin dark crack lines on road surface"
+ ],
+ "provenance": [
+  {
+   "request": "a crack on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 762436357,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Crack severity is graded by mean width: low up to 6 mm, moderate 6 to 19 mm, high above 19 mm with spalled edges and secondary cracks."
+   ],
+   "raw": "ANOMALY: Dark thin crack line on grey asphalt\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Dark thin crack line on grey asphalt, 4k, top-down close-up photo, pavement crack",
+   "prompt": "Dark thin crack line on grey asphalt, 4k, top-down close-up photo, pavement crack",
+   "content_words": 14
+  },
+  {
+   "request": "a crack on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 1334594756,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Crack severity is graded by mean width: low up to 6 mm, moderate 6 to 19 mm, high above 19 mm with spalled edges and secondary cracks."
+   ],
+   "raw": "ANOMALY: Dark crack line on asphalt\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Dark crack line on asphalt in 4k top-down close-up photo",
+   "prompt": "Dark crack line on asphalt in 4k top-down close-up photo",
+   "content_words": 10
+  },
+  {
+   "request": "a crack on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3444145350,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Crack severity is graded by mean width: low up to 6 mm, moderate 6 to 19 mm, high above 19 mm with spalled edges and secondary cracks."
+   ],
+   "raw": "ANOMALY: Dark crack line on grey asphalt\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Dark crack line on grey asphalt, 4k top-down close-up photo",
+   "prompt": "Dark crack line on grey asphalt, 4k top-down close-up photo",
+   "content_words": 11
+  },
+  {
+   "request": "a crack on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 901014209,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Crack severity is graded by mean width: low up to 6 mm, moderate 6 to 19 mm, high above 19 mm with spalled edges and secondary cracks."
+   ],
+   "raw": "ANOMALY: Dark crack line on grey asphalt\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Dark crack line on grey asphalt in 4k top-down close-up photo",
+   "prompt": "Dark crack line on grey asphalt in 4k top-down close-up photo",
+   "content_words": 11
+  },
+  {
+   "request": "a crack on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 224101872,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Crack severity is graded by mean width: low up to 6 mm, moderate 6 to 19 mm, high above 19 mm with spalled edges and secondary cracks."
+   ],
+   "raw": "ANOMALY: Dark crack line on asphalt\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Dark crack line on asphalt, 4k top-down close-up photo",
+   "prompt": "Dark crack line on asphalt, 4k top-down close-up photo",
+   "content_words": 10
+  },
+  {
+   "request": "cracks in the asphalt, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3694350498,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it."
+   ],
+   "raw": "ANOMALY: Thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Thin dark crack lines in 4k top-down close-up photo of pavement crack.",
+   "prompt": "Thin dark crack lines in 4k top-down close-up photo of pavement crack.",
+   "content_words": 12
+  },
+  {
+   "request": "cracks in the asphalt, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3439894037,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it."
+   ],
+   "raw": "ANOMALY: thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of thin dark crack lines on asphalt pavement.",
+   "prompt": "4k top-down close-up of thin dark crack lines on asphalt pavement.",
+   "content_words": 11
+  },
+  {
+   "request": "cracks in the asphalt, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 585096458,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it."
+   ],
+   "raw": "ANOMALY: Thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+   "prompt": "Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+   "content_words": 12
+  },
+  {
+   "request": "cracks in the asphalt, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 2221401263,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it."
+   ],
+   "raw": "ANOMALY: Thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+   "prompt": "Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+   "content_words": 12
+  },
+  {
+   "request": "cracks in the asphalt, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3198644024,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it."
+   ],
+   "raw": "ANOMALY: Thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+   "prompt": "Thin dark crack lines in 4k top-down close-up photo of pavement crack",
+   "content_words": 12
+  },
+  {
+   "request": "a cracked highway lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 1622280092,
+   "tries": 1,
+   "knowledge": [
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path."
+   ],
+   "raw": "ANOMALY: Intersecting dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of intersecting dark crack lines on highway pavement",
+   "prompt": "4k top-down close-up of intersecting dark crack lines on highway pavement",
+   "content_words": 11
+  },
+  {
+   "request": "a cracked highway lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 1251878213,
+   "tries": 1,
+   "knowledge": [
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path."
+   ],
+   "raw": "ANOMALY: interconnected cracks forming sharp-angled pieces\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of interconnected sharp-angled pavement cracks",
+   "prompt": "4k top-down close-up of interconnected sharp-angled pavement cracks",
+   "content_words": 10
+  },
+  {
+   "request": "a cracked highway lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 2501099497,
+   "tries": 1,
+   "knowledge": [
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path."
+   ],
+   "raw": "ANOMALY: interconnected crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of interconnected crack lines on highway pavement",
+   "prompt": "4k top-down close-up of interconnected crack lines on highway pavement",
+   "content_words": 10
+  },
+  {
+   "request": "a cracked highway lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 381247858,
+   "tries": 1,
+   "knowledge": [
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path."
+   ],
+   "raw": "ANOMALY: Interconnected crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of interconnected crack lines on highway pavement",
+   "prompt": "4k top-down close-up of interconnected crack lines on highway pavement",
+   "content_words": 10
+  },
+  {
+   "request": "a cracked highway lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3583652793,
+   "tries": 1,
+   "knowledge": [
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path."
+   ],
+   "raw": "ANOMALY: interconnected crack lines forming sharp-angled pieces\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of interconnected crack lines forming sharp-angled pieces on highway pavement",
+   "prompt": "4k top-down close-up of interconnected crack lines forming sharp-angled pieces on highway pavement",
+   "content_words": 14
+  },
+  {
+   "request": "pavement with a long crack, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3714543297,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Long crack with dark sealant\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of long crack with dark sealant on pavement.",
+   "prompt": "4k top-down close-up of long crack with dark sealant on pavement.",
+   "content_words": 10
+  },
+  {
+   "request": "pavement with a long crack, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3850787184,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Long crack on road surface\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of long crack on pavement surface",
+   "prompt": "4k top-down close-up of long crack on pavement surface",
+   "content_words": 9
+  },
+  {
+   "request": "pavement with a long crack, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 1929495921,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Long crack in pavement\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of pavement showing long crack",
+   "prompt": "4k top-down close-up of pavement showing long crack",
+   "content_words": 9
+  },
+  {
+   "request": "pavement with a long crack, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 444354030,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Long crack with dark sealant follow\nRESOLUTION: 4k quality\nCATEGORY: Pavement crack\nSTYLE: Top-down close-up photo\nPROMPT: 4k top-down close-up of long crack with dark sealant on pavement",
+   "prompt": "4k top-down close-up of long crack with dark sealant on pavement",
+   "content_words": 10
+  },
+  {
+   "request": "pavement with a long crack, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 875402302,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Sealed cracks appear as dark strips of sealant following the crack path.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Long crack with dark sealant\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of long crack with dark sealant on pavement",
+   "prompt": "4k top-down close-up of long crack with dark sealant on pavement",
+   "content_words": 10
+  },
+  {
+   "request": "alligator cracking on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 2181539506,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path.",
+    "Block cracking divides the pavement into approximately rectangular pieces of 0.1 to 10 square metres."
+   ],
+   "raw": "ANOMALY: interconnected cracks forming sharp-angled pieces\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of alligator cracking on road surface",
+   "prompt": "4k top-down close-up of alligator cracking on road surface",
+   "content_words": 9
+  },
+  {
+   "request": "alligator cracking on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 1483015612,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path.",
+    "Block cracking divides the pavement into approximately rectangular pieces of 0.1 to 10 square metres."
+   ],
+   "raw": "ANOMALY: interconnected cracks forming sharp-angled pieces\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of alligator cracking on road surface",
+   "prompt": "4k top-down close-up of alligator cracking on road surface",
+   "content_words": 9
+  },
+  {
+   "request": "alligator cracking on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 163663307,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path.",
+    "Block cracking divides the pavement into approximately rectangular pieces of 0.1 to 10 square metres."
+   ],
+   "raw": "ANOMALY: interconnected cracks forming sharp-angled pieces\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of alligator cracking on road surface",
+   "prompt": "4k top-down close-up of alligator cracking on road surface",
+   "content_words": 9
+  },
+  {
+   "request": "alligator cracking on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 947431414,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path.",
+    "Block cracking divides the pavement into approximately rectangular pieces of 0.1 to 10 square metres."
+   ],
+   "raw": "ANOMALY: interconnected cracks forming sharp-angled pieces\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up photo of alligator cracking on road surface",
+   "prompt": "4k top-down close-up photo of alligator cracking on road surface",
+   "content_words": 10
+  },
+  {
+   "request": "alligator cracking on the road, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 2658319356,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path.",
+    "Block cracking divides the pavement into approximately rectangular pieces of 0.1 to 10 square metres."
+   ],
+   "raw": "ANOMALY: interconnected cracks forming sharp-angled pieces\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of alligator cracking on road surface",
+   "prompt": "4k top-down close-up of alligator cracking on road surface",
+   "content_words": 9
+  },
+  {
+   "request": "a transverse crack across the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 1921677079,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt."
+   ],
+   "raw": "ANOMALY: Transverse crack across the lane\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Transverse crack across lane in 4k top-down close-up photo",
+   "prompt": "Transverse crack across lane in 4k top-down close-up photo",
+   "content_words": 10
+  },
+  {
+   "request": "a transverse crack across the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 2502825940,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt."
+   ],
+   "raw": "ANOMALY: thin dark crack line\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down photo of transverse crack in asphalt surface",
+   "prompt": "4k top-down photo of transverse crack in asphalt surface",
+   "content_words": 8
+  },
+  {
+   "request": "a transverse crack across the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 4012108218,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt."
+   ],
+   "raw": "ANOMALY: Transverse crack\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up\nPROMPT: 4k top-down close-up of transverse crack in pavement",
+   "prompt": "4k top-down close-up of transverse crack in pavement",
+   "content_words": 8
+  },
+  {
+   "request": "a transverse crack across the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 2168054677,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt."
+   ],
+   "raw": "ANOMALY: Thin dark crack line perpendicular to pavement\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Thin dark crack line perpendicular to pavement, 4k top-down close-up photo",
+   "prompt": "Thin dark crack line perpendicular to pavement, 4k top-down close-up photo",
+   "content_words": 12
+  },
+  {
+   "request": "a transverse crack across the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3975561850,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt."
+   ],
+   "raw": "ANOMALY: Thin dark crack line perpendicular to lane\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Thin dark crack line perpendicular to lane in 4k top-down close-up photo",
+   "prompt": "Thin dark crack line perpendicular to lane in 4k top-down close-up photo",
+   "content_words": 12
+  },
+  {
+   "request": "a longitudinal crack along the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 2100499675,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Longitudinal crack parallel to centreline\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Longitudinal crack parallel to centreline, 4k top-down close-up photo of pavement crack",
+   "prompt": "Longitudinal crack parallel to centreline, 4k top-down close-up photo of pavement crack",
+   "content_words": 12
+  },
+  {
+   "request": "a longitudinal crack along the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 2008106376,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Longitudinal crack parallel to centerline\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Longitudinal crack parallel to centerline, 4k top-down close-up photo pavement crack",
+   "prompt": "Longitudinal crack parallel to centerline, 4k top-down close-up photo pavement crack",
+   "content_words": 12
+  },
+  {
+   "request": "a longitudinal crack along the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 4146086646,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Longitudinal crack in lane\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of longitudinal crack in highway lane pavement crack",
+   "prompt": "4k top-down close-up of longitudinal crack in highway lane pavement crack",
+   "content_words": 11
+  },
+  {
+   "request": "a longitudinal crack along the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 673136711,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Longitudinal crack parallel to centreline\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of longitudinal crack parallel to centreline pavement crack",
+   "prompt": "4k top-down close-up of longitudinal crack parallel to centreline pavement crack",
+   "content_words": 11
+  },
+  {
+   "request": "a longitudinal crack along the lane, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 508282573,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.",
+    "Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path."
+   ],
+   "raw": "ANOMALY: Longitudinal crack parallel to centerline\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of longitudinal crack parallel to centerline pavement crack",
+   "prompt": "4k top-down close-up of longitudinal crack parallel to centerline pavement crack",
+   "content_words": 11
+  },
+  {
+   "request": "thin cracks on the road surface, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3796142508,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it.",
+    "Sealed cracks appear as dark strips of sealant following the crack path."
+   ],
+   "raw": "ANOMALY: Thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: Thin dark crack lines on road surface, 4k top-down close-up photo",
+   "prompt": "Thin dark crack lines on road surface, 4k top-down close-up photo",
+   "content_words": 12
+  },
+  {
+   "request": "thin cracks on the road surface, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 912427208,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it.",
+    "Sealed cracks appear as dark strips of sealant following the crack path."
+   ],
+   "raw": "ANOMALY: thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of thin dark crack lines on road surface",
+   "prompt": "4k top-down close-up of thin dark crack lines on road surface",
+   "content_words": 11
+  },
+  {
+   "request": "thin cracks on the road surface, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 711979699,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it.",
+    "Sealed cracks appear as dark strips of sealant following the crack path."
+   ],
+   "raw": "ANOMALY: thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of thin dark crack lines on road surface",
+   "prompt": "4k top-down close-up of thin dark crack lines on road surface",
+   "content_words": 11
+  },
+  {
+   "request": "thin cracks on the road surface, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 1951901022,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it.",
+    "Sealed cracks appear as dark strips of sealant following the crack path."
+   ],
+   "raw": "ANOMALY: thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of thin dark crack lines on road surface",
+   "prompt": "4k top-down close-up of thin dark crack lines on road surface",
+   "content_words": 11
+  },
+  {
+   "request": "thin cracks on the road surface, in a top-down close-up photo of the road surface",
+   "cond": "full",
+   "seed": 3945756818,
+   "tries": 1,
+   "knowledge": [
+    "Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.",
+    "Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it.",
+    "Sealed cracks appear as dark strips of sealant following the crack path."
+   ],
+   "raw": "ANOMALY: thin dark crack lines\nRESOLUTION: 4k\nCATEGORY: pavement crack\nSTYLE: top-down close-up photo\nPROMPT: 4k top-down close-up of thin dark crack lines on road surface",
+   "prompt": "4k top-down close-up of thin dark crack lines on road surface",
+   "content_words": 11
+  }
+ ]
+}

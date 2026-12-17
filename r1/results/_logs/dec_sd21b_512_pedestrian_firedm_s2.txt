@@ -1,0 +1,37 @@
+
+===== 2026-12-16 20:24:54 start dec_sd21b_512_pedestrian_firedm_s2 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--dec', 'firedm', '--seed', '2']
+<work>/code/rdm/decoders.py:418: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  parts["total"] = float(total)
+{"iter": 1, "total": 97.3456, "loss": 97.3456, "sec": 11.6}
+{"iter": 100, "total": 14.2279, "loss": 14.2279, "sec": 25.5}
+{"iter": 200, "total": 2.4713, "loss": 2.4713, "sec": 39.8}
+{"iter": 300, "total": 21.7082, "loss": 21.7082, "sec": 53.9}
+{"iter": 400, "total": 1.9508, "loss": 1.9508, "sec": 71.2}
+{"iter": 500, "total": 1.855, "loss": 1.855, "sec": 87.3}
+{"iter": 600, "total": 8.6269, "loss": 8.6269, "sec": 101.7}
+{"iter": 700, "total": 8.5151, "loss": 8.5151, "sec": 116.6}
+{"iter": 800, "total": 5.68, "loss": 5.68, "sec": 130.4}
+{"iter": 900, "total": 3.715, "loss": 3.715, "sec": 144.5}
+{"iter": 1000, "total": 1.3705, "loss": 1.3705, "sec": 158.7}
+{"iter": 1100, "total": 1.2108, "loss": 1.2108, "sec": 173.0}
+{"iter": 1200, "total": 4.0758, "loss": 4.0758, "sec": 186.9}
+{"iter": 1300, "total": 1.0363, "loss": 1.0363, "sec": 200.6}
+{"iter": 1400, "total": 2.2403, "loss": 2.2403, "sec": 214.0}
+{"iter": 1500, "total": 11.859, "loss": 11.859, "sec": 232.8}
+{"iter": 1600, "total": 6.4807, "loss": 6.4807, "sec": 251.6}
+{"iter": 1700, "total": 0.7799, "loss": 0.7799, "sec": 270.9}
+{"iter": 1800, "total": 1.0098, "loss": 1.0098, "sec": 289.3}
+{"iter": 1900, "total": 0.6179, "loss": 0.6179, "sec": 309.2}
+{"iter": 2000, "total": 4.1932, "loss": 4.1932, "sec": 328.2}
+{"iter": 2100, "total": 2.0694, "loss": 2.0694, "sec": 347.1}
+{"iter": 2200, "total": 3.0652, "loss": 3.0652, "sec": 365.5}
+{"iter": 2300, "total": 8.3963, "loss": 8.3963, "sec": 384.5}
+{"iter": 2400, "total": 1.3343, "loss": 1.3343, "sec": 403.3}
+{"iter": 2500, "total": 1.4542, "loss": 1.4542, "sec": 422.5}
+{"iter": 2600, "total": 0.3732, "loss": 0.3732, "sec": 436.7}
+{"iter": 2700, "total": 0.9402, "loss": 0.9402, "sec": 450.0}
+{"iter": 2800, "total": 0.3418, "loss": 0.3418, "sec": 463.4}
+{"iter": 2900, "total": 0.7979, "loss": 0.7979, "sec": 479.4}
+{"iter": 3000, "total": 1.034, "loss": 1.034, "sec": 498.2}
+[result] pedestrian firedm s2: IoU 22.25 Dice 36.40 BF 22.00 params 13.622M tau 0.5 (8.3 min)

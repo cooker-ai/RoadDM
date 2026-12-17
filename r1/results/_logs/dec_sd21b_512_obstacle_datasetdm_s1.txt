@@ -1,0 +1,37 @@
+
+===== 2026-12-16 15:16:56 start dec_sd21b_512_obstacle_datasetdm_s1 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'obstacle', '--dec', 'datasetdm', '--seed', '1']
+<work>/code/rdm/train_decoder.py:149: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "bce": 0.609, "loss": 0.609, "sec": 13.4}
+{"iter": 100, "bce": 0.0061, "loss": 0.0061, "sec": 19.6}
+{"iter": 200, "bce": 0.0038, "loss": 0.0038, "sec": 25.9}
+{"iter": 300, "bce": 0.0016, "loss": 0.0016, "sec": 32.1}
+{"iter": 400, "bce": 0.0055, "loss": 0.0055, "sec": 38.7}
+{"iter": 500, "bce": 0.0023, "loss": 0.0023, "sec": 45.5}
+{"iter": 600, "bce": 0.0016, "loss": 0.0016, "sec": 52.3}
+{"iter": 700, "bce": 0.0023, "loss": 0.0023, "sec": 58.9}
+{"iter": 800, "bce": 0.0008, "loss": 0.0008, "sec": 65.2}
+{"iter": 900, "bce": 0.0007, "loss": 0.0007, "sec": 71.5}
+{"iter": 1000, "bce": 0.0016, "loss": 0.0016, "sec": 77.9}
+{"iter": 1100, "bce": 0.0028, "loss": 0.0028, "sec": 84.3}
+{"iter": 1200, "bce": 0.001, "loss": 0.001, "sec": 90.6}
+{"iter": 1300, "bce": 0.001, "loss": 0.001, "sec": 96.9}
+{"iter": 1400, "bce": 0.0016, "loss": 0.0016, "sec": 103.5}
+{"iter": 1500, "bce": 0.0006, "loss": 0.0006, "sec": 110.3}
+{"iter": 1600, "bce": 0.001, "loss": 0.001, "sec": 116.8}
+{"iter": 1700, "bce": 0.0007, "loss": 0.0007, "sec": 123.4}
+{"iter": 1800, "bce": 0.0013, "loss": 0.0013, "sec": 130.0}
+{"iter": 1900, "bce": 0.0011, "loss": 0.0011, "sec": 136.6}
+{"iter": 2000, "bce": 0.0004, "loss": 0.0004, "sec": 142.9}
+{"iter": 2100, "bce": 0.0004, "loss": 0.0004, "sec": 149.0}
+{"iter": 2200, "bce": 0.0017, "loss": 0.0017, "sec": 155.4}
+{"iter": 2300, "bce": 0.0018, "loss": 0.0018, "sec": 161.8}
+{"iter": 2400, "bce": 0.0006, "loss": 0.0006, "sec": 168.3}
+{"iter": 2500, "bce": 0.0002, "loss": 0.0002, "sec": 174.4}
+{"iter": 2600, "bce": 0.0006, "loss": 0.0006, "sec": 181.2}
+{"iter": 2700, "bce": 0.0005, "loss": 0.0005, "sec": 187.4}
+{"iter": 2800, "bce": 0.0014, "loss": 0.0014, "sec": 193.8}
+{"iter": 2900, "bce": 0.0003, "loss": 0.0003, "sec": 199.5}
+{"iter": 3000, "bce": 0.0016, "loss": 0.0016, "sec": 205.4}
+[result] obstacle datasetdm s1: IoU 46.01 Dice 63.03 BF 25.03 params 17.224M tau 0.5 (3.4 min)

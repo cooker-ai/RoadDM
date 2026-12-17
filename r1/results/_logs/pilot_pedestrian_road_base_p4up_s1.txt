@@ -1,0 +1,37 @@
+
+===== 2026-12-16 19:27:45 start pilot_pedestrian_road_base_p4up_s1 rev=0 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pedestrian', '--dec', 'road_base', '--seed', '1', '--p4', 'up', '--val', '--tag', 'val_p4up']
+<work>/code/rdm/train_decoder.py:162: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.9934, "bce": 13.6899, "ce": 0.6829, "loss": 15.2952, "sec": 12.6}
+{"iter": 100, "dice": 0.2222, "bce": 0.002, "ce": 0.0005, "loss": 0.2189, "sec": 32.4}
+{"iter": 200, "dice": 0.1311, "bce": 0.0005, "ce": 0.0009, "loss": 0.1369, "sec": 54.8}
+{"iter": 300, "dice": 0.0868, "bce": 0.0027, "ce": 0.0002, "loss": 0.0896, "sec": 77.1}
+{"iter": 400, "dice": 0.1382, "bce": 0.0043, "ce": 0.0001, "loss": 0.1423, "sec": 99.6}
+{"iter": 500, "dice": 0.0203, "bce": 0.0009, "ce": 0.0, "loss": 0.0219, "sec": 121.8}
+{"iter": 600, "dice": 0.0888, "bce": 0.0026, "ce": 0.0, "loss": 0.0916, "sec": 144.4}
+{"iter": 700, "dice": 0.1697, "bce": 0.0029, "ce": 0.0001, "loss": 0.1722, "sec": 167.1}
+{"iter": 800, "dice": 0.057, "bce": 0.001, "ce": 0.0001, "loss": 0.0569, "sec": 189.9}
+{"iter": 900, "dice": 0.0226, "bce": 0.0012, "ce": 0.0001, "loss": 0.0228, "sec": 212.6}
+{"iter": 1000, "dice": 0.103, "bce": 0.0027, "ce": 0.0, "loss": 0.1065, "sec": 235.2}
+{"iter": 1100, "dice": 0.0759, "bce": 0.003, "ce": 0.0, "loss": 0.0773, "sec": 259.4}
+{"iter": 1200, "dice": 0.0216, "bce": 0.0021, "ce": 0.0, "loss": 0.0243, "sec": 284.3}
+{"iter": 1300, "dice": 0.021, "bce": 0.0019, "ce": 0.0, "loss": 0.0225, "sec": 309.2}
+{"iter": 1400, "dice": 0.0236, "bce": 0.0019, "ce": 0.0, "loss": 0.0263, "sec": 334.1}
+{"iter": 1500, "dice": 0.0183, "bce": 0.0023, "ce": 0.0, "loss": 0.0204, "sec": 359.3}
+{"iter": 1600, "dice": 0.031, "bce": 0.0016, "ce": 0.0, "loss": 0.0331, "sec": 384.4}
+{"iter": 1700, "dice": 0.036, "bce": 0.001, "ce": 0.0, "loss": 0.0386, "sec": 409.5}
+{"iter": 1800, "dice": 0.0784, "bce": 0.0014, "ce": 0.0, "loss": 0.0803, "sec": 434.6}
+{"iter": 1900, "dice": 0.0149, "bce": 0.002, "ce": 0.0, "loss": 0.0169, "sec": 459.6}
+{"iter": 2000, "dice": 0.0574, "bce": 0.0009, "ce": 0.0, "loss": 0.0599, "sec": 484.8}
+{"iter": 2100, "dice": 0.012, "bce": 0.0012, "ce": 0.0, "loss": 0.0132, "sec": 510.0}
+{"iter": 2200, "dice": 0.0192, "bce": 0.0009, "ce": 0.0, "loss": 0.02, "sec": 535.3}
+{"iter": 2300, "dice": 0.019, "bce": 0.0022, "ce": 0.0, "loss": 0.0213, "sec": 560.5}
+{"iter": 2400, "dice": 0.0243, "bce": 0.0017, "ce": 0.0, "loss": 0.0262, "sec": 585.5}
+{"iter": 2500, "dice": 0.0055, "bce": 0.0008, "ce": 0.0, "loss": 0.0065, "sec": 602.0}
+{"iter": 2600, "dice": 0.0216, "bce": 0.001, "ce": 0.0, "loss": 0.023, "sec": 617.4}
+{"iter": 2700, "dice": 0.005, "bce": 0.0011, "ce": 0.0, "loss": 0.0062, "sec": 632.7}
+{"iter": 2800, "dice": 0.0057, "bce": 0.0012, "ce": 0.0, "loss": 0.0069, "sec": 648.1}
+{"iter": 2900, "dice": 0.0101, "bce": 0.002, "ce": 0.0, "loss": 0.0121, "sec": 663.4}
+{"iter": 3000, "dice": 0.044, "bce": 0.0038, "ce": 0.0, "loss": 0.0476, "sec": 678.7}
+[result] pedestrian road_base s1: IoU 64.77 Dice 78.62 BF 78.64 params 13.874M tau 0.5 (11.3 min)

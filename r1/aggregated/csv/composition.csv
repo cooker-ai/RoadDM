@@ -1,0 +1,17 @@
+purpose,backbone,res,cond,n_cats,sets,images
+RoadDM (adapter),sd21b,512,full,2,2,600
+RoadDM (adapter),sd21v,768,full,2,2,600
+RoadDM (adapter),sdxl,1024,full,2,2,600
+Backbone $\times$ res. (frozen),sd21b,512,full_noad,2,2,600
+Backbone $\times$ res. (frozen),sdxl,512,full_noad,2,2,600
+Backbone $\times$ res. (frozen),sd21v,768,full_noad,2,2,600
+Backbone $\times$ res. (frozen),sdxl,768,full_noad,2,2,600
+Backbone $\times$ res. (frozen),sd21v,1024,full_noad,2,2,600
+Backbone $\times$ res. (frozen),sdxl,1024,full_noad,2,2,600
+Prompt study (frozen),sd21b,512,brief_noad,2,2,600
+Prompt study (frozen),sd21b,512,llm_noad,2,2,600
+Prompt study (frozen),sd21b,512,llm_schema_noad,2,2,600
+Prompt study (frozen),sd21b,512,llm_know_noad,2,2,600
+"Steps, $K$=20 (adapter)",sd21b,512,full,1,1,150
+"Steps, $K$=40 (adapter)",sd21b,512,full,1,1,150
+"Steps, $K$=100 (adapter)",sd21b,512,full,1,1,150

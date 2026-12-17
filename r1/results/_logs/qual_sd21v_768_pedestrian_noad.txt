@@ -1,0 +1,6 @@
+
+===== 2026-12-17 12:27:22 start qual_sd21v_768_pedestrian_noad rev=0 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sd21v_768/pedestrian/full_noad', '--decs', 'road_full_s0']
+[qual] sd21v_768/pedestrian/full_noad: 12 images
+
+===== 2026-12-17 15:28:41 start qual_sd21v_768_pedestrian_noad rev=1 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.export_qual', '--set', 'sd21v_768/pedestrian/full_noad', '--decs', 'road_full_s0']
+[qual] sd21v_768/pedestrian/full_noad: 12 images

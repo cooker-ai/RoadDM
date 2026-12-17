@@ -1,0 +1,74 @@
+{
+ "0": {
+  "i": 0,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daylight clear weather, cars in the distance",
+  "seed": 100000,
+  "sec": 8.105
+ },
+ "1": {
+  "i": 1,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daytime, clear weather, cars in the distance",
+  "seed": 100001,
+  "sec": 7.365
+ },
+ "2": {
+  "i": 2,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, sharp, pedestrian on the highway, daylight conditions, clear weather, cars in the distance",
+  "seed": 100002,
+  "sec": 7.249
+ },
+ "3": {
+  "i": 3,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the lane, highly detailed, pedestrian on the highway, daytime clear weather, cars in the distance",
+  "seed": 100003,
+  "sec": 13.418
+ },
+ "4": {
+  "i": 4,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person walking in the center lane converging towards the horizon, highly detailed, pedestrian on the highway, daytime clear weather, bright sunlight, cars in the distance",
+  "seed": 100004,
+  "sec": 14.167
+ },
+ "5": {
+  "i": 5,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "seed": 100005,
+  "sec": 14.24
+ },
+ "6": {
+  "i": 6,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, small and upright near the bottom of the image, highly detailed, pedestrian on the highway, daytime, clear weather, cars in the distance",
+  "seed": 100006,
+  "sec": 14.1
+ },
+ "7": {
+  "i": 7,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian walking across the lanes, appearing small and upright in the distance, highly detailed, pedestrian on the highway, daytime, clear weather, high-angle surveillance camera view, cars in the distance",
+  "seed": 100007,
+  "sec": 14.174
+ },
+ "8": {
+  "i": 8,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, appearing small and upright in the distance, highly detailed, pedestrian on the highway, daytime, clear weather, bright sunlight, cars in the distance",
+  "seed": 100008,
+  "sec": 14.186
+ },
+ "9": {
+  "i": 9,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a pedestrian crossing the lanes, highly detailed, pedestrian on the highway, bright daylight, cars in the distance",
+  "seed": 100009,
+  "sec": 14.15
+ },
+ "10": {
+  "i": 10,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, sharp, pedestrian on the highway, daytime, clear weather, high-angle view, cars in the distance",
+  "seed": 100010,
+  "sec": 14.286
+ },
+ "11": {
+  "i": 11,
+  "prompt": "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing upright and small on the hard shoulder, next to a stopped vehicle, highly detailed, pedestrian on the highway, daytime clear weather, high-angle surveillance view, cars in the distance",
+  "seed": 100011,
+  "sec": 14.256
+ }
+}

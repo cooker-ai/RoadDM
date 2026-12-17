@@ -1,0 +1,10 @@
+{
+ "set": "sd21b_512/pedestrian/full_noad",
+ "dec": "road_full_s0",
+ "n": 300,
+ "tau": 0.5,
+ "fg_mean": 0.0012581761678059895,
+ "fg_median": 3.62396240234375e-05,
+ "empty_rate": 0.44666666666666666,
+ "sec": 2.1
+}

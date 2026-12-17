@@ -1,0 +1,10 @@
+{
+ "set": "sd21b_512/pedestrian/full",
+ "dec": "firedm_s0",
+ "n": 300,
+ "tau": 0.5,
+ "fg_mean": 0.00043451944986979167,
+ "fg_median": 0.0,
+ "empty_rate": 0.6166666666666667,
+ "sec": 46.7
+}

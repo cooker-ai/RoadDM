@@ -1,0 +1,46 @@
+
+===== 2026-12-17 10:27:40 start gen_sdxl_1024_thrown_full rev=3 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sdxl', '--res', '1024', '--cat', 'thrown', '--pvar', 'full', '--n', '300']
+[gen] sdxl_1024/thrown/full: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:00,  6.66it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  26%|██▋       | 137/517 [00:00<00:00, 1308.67it/s][A
+
+Loading weights:  52%|█████▏    | 268/517 [00:00<00:00, 1235.60it/s][A
+
+Loading weights:  78%|███████▊  | 403/517 [00:00<00:00, 1279.70it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 1268.28it/s]
+
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:02,  1.82it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:01,  2.87it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  77%|███████▋  | 151/196 [00:00<00:00, 1508.86it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1599.11it/s]
+
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:00,  3.51it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  2.73it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  2.78it/s]
+[gen] sdxl_1024/thrown/full: domain adapter merged (560 layers, x1.0)
+[gen] sdxl_1024/thrown/full 1/300 10.17s/img
+[gen] sdxl_1024/thrown/full 21/300 9.78s/img
+[gen] sdxl_1024/thrown/full 41/300 9.47s/img
+[gen] sdxl_1024/thrown/full 61/300 9.35s/img
+[gen] sdxl_1024/thrown/full 81/300 9.23s/img
+[gen] sdxl_1024/thrown/full 101/300 9.15s/img
+[gen] sdxl_1024/thrown/full 121/300 9.11s/img
+[gen] sdxl_1024/thrown/full 141/300 9.10s/img
+[gen] sdxl_1024/thrown/full 161/300 9.09s/img
+[gen] sdxl_1024/thrown/full 181/300 9.11s/img
+[gen] sdxl_1024/thrown/full 201/300 9.12s/img
+[gen] sdxl_1024/thrown/full 221/300 9.13s/img
+[gen] sdxl_1024/thrown/full 241/300 9.14s/img
+[gen] sdxl_1024/thrown/full 261/300 9.15s/img
+[gen] sdxl_1024/thrown/full 281/300 9.15s/img
+[gen] done sdxl_1024/thrown/full: {'set': 'sdxl_1024/thrown/full', 'bb': 'sdxl', 'res': 1024, 'cat': 'thrown', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': '1a6ceb33643cf557e51e55fcd90b1d2a5694d0ad', 'adapter_mult': 1.0, 'sec_per_img_mean': 9.147891081419568, 'sec_per_img_sd': 0.29468277467060844, 'peak_gb': 8.953290939331055, 'device': 'NVIDIA GeForce RTX 4090'}

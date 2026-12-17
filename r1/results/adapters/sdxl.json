@@ -1,0 +1,146 @@
+{
+ "bb": "sdxl",
+ "res": 1024,
+ "rank": 32,
+ "alpha": 32,
+ "targets": "attention to_q/to_k/to_v/to_out",
+ "n_images": 600,
+ "captions": [
+  "highway traffic camera image, high-angle view along a multi-lane expressway, a person standing on the carriageway, in daylight, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, debris lying in a lane, at night, cars in the distance",
+  "highway traffic camera image, high-angle view along a multi-lane expressway, debris lying in a lane, in daylight, cars in the distance"
+ ],
+ "caption_drop": 0.1,
+ "steps": 1500,
+ "batch": 2,
+ "accum": 2,
+ "lr": 0.0001,
+ "seed": 0,
+ "prediction": "epsilon",
+ "train_sec": 3247.2,
+ "n_params": 46448640,
+ "sha1": "1a6ceb33643cf557e51e55fcd90b1d2a5694d0ad",
+ "curve": [
+  [
+   50,
+   0.11482859432231635
+  ],
+  [
+   100,
+   0.12753885875456036
+  ],
+  [
+   150,
+   0.14059756219387054
+  ],
+  [
+   200,
+   0.11049461520276964
+  ],
+  [
+   250,
+   0.12405323802493512
+  ],
+  [
+   300,
+   0.11991917599923908
+  ],
+  [
+   350,
+   0.11341273036552593
+  ],
+  [
+   400,
+   0.11570964920101687
+  ],
+  [
+   450,
+   0.13275246931239962
+  ],
+  [
+   500,
+   0.1411333914566785
+  ],
+  [
+   550,
+   0.1282964485953562
+  ],
+  [
+   600,
+   0.11574404278304427
+  ],
+  [
+   650,
+   0.12243876447202638
+  ],
+  [
+   700,
+   0.12281692299526185
+  ],
+  [
+   750,
+   0.11999541284982115
+  ],
+  [
+   800,
+   0.12805437366943806
+  ],
+  [
+   850,
+   0.1085961399320513
+  ],
+  [
+   900,
+   0.12254659063182771
+  ],
+  [
+   950,
+   0.1255535874585621
+  ],
+  [
+   1000,
+   0.12343356511555612
+  ],
+  [
+   1050,
+   0.11589721360709518
+  ],
+  [
+   1100,
+   0.14296584446448832
+  ],
+  [
+   1150,
+   0.12227058380609378
+  ],
+  [
+   1200,
+   0.1263847885467112
+  ],
+  [
+   1250,
+   0.12081827767076903
+  ],
+  [
+   1300,
+   0.11966990046435967
+  ],
+  [
+   1350,
+   0.11821149295195937
+  ],
+  [
+   1400,
+   0.1249932584958151
+  ],
+  [
+   1450,
+   0.11822127332910895
+  ],
+  [
+   1500,
+   0.11228421371895819
+  ]
+ ],
+ "device": "NVIDIA GeForce RTX 4090"
+}

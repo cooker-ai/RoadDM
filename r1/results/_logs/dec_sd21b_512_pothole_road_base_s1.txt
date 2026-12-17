@@ -1,0 +1,37 @@
+
+===== 2026-12-16 14:25:29 start dec_sd21b_512_pothole_road_base_s1 rev=0 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sd21b', '--res', '512', '--cat', 'pothole', '--dec', 'road_base', '--seed', '1']
+<work>/code/rdm/train_decoder.py:149: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.9963, "bce": 13.6986, "ce": 0.6587, "loss": 15.3293, "sec": 14.5}
+{"iter": 100, "dice": 0.1732, "bce": 0.0472, "ce": 0.0005, "loss": 0.2202, "sec": 31.0}
+{"iter": 200, "dice": 0.103, "bce": 0.0487, "ce": 0.0004, "loss": 0.1567, "sec": 45.8}
+{"iter": 300, "dice": 0.3409, "bce": 0.0144, "ce": 0.0002, "loss": 0.3537, "sec": 60.5}
+{"iter": 400, "dice": 0.7227, "bce": 0.0241, "ce": 0.0001, "loss": 0.7447, "sec": 76.3}
+{"iter": 500, "dice": 0.0996, "bce": 0.008, "ce": 0.0001, "loss": 0.1124, "sec": 93.5}
+{"iter": 600, "dice": 0.2858, "bce": 0.0078, "ce": 0.0001, "loss": 0.2816, "sec": 109.6}
+{"iter": 700, "dice": 0.1309, "bce": 0.0095, "ce": 0.0001, "loss": 0.1417, "sec": 124.9}
+{"iter": 800, "dice": 0.1112, "bce": 0.0211, "ce": 0.0001, "loss": 0.1388, "sec": 141.8}
+{"iter": 900, "dice": 0.0522, "bce": 0.0244, "ce": 0.0001, "loss": 0.0768, "sec": 156.5}
+{"iter": 1000, "dice": 0.0926, "bce": 0.0311, "ce": 0.0001, "loss": 0.1261, "sec": 171.4}
+{"iter": 1100, "dice": 0.0327, "bce": 0.0045, "ce": 0.0001, "loss": 0.0369, "sec": 186.4}
+{"iter": 1200, "dice": 0.063, "bce": 0.034, "ce": 0.0, "loss": 0.1013, "sec": 202.3}
+{"iter": 1300, "dice": 0.079, "bce": 0.0415, "ce": 0.0001, "loss": 0.1206, "sec": 217.6}
+{"iter": 1400, "dice": 0.1109, "bce": 0.0075, "ce": 0.0, "loss": 0.1186, "sec": 232.3}
+{"iter": 1500, "dice": 0.0549, "bce": 0.0086, "ce": 0.0, "loss": 0.0623, "sec": 248.4}
+{"iter": 1600, "dice": 0.0281, "bce": 0.0073, "ce": 0.0, "loss": 0.035, "sec": 264.7}
+{"iter": 1700, "dice": 0.0807, "bce": 0.0292, "ce": 0.0001, "loss": 0.1261, "sec": 282.8}
+{"iter": 1800, "dice": 0.0528, "bce": 0.002, "ce": 0.0, "loss": 0.0564, "sec": 298.4}
+{"iter": 1900, "dice": 0.049, "bce": 0.0022, "ce": 0.0, "loss": 0.051, "sec": 315.0}
+{"iter": 2000, "dice": 0.0244, "bce": 0.0043, "ce": 0.0, "loss": 0.0295, "sec": 333.5}
+{"iter": 2100, "dice": 0.0243, "bce": 0.0009, "ce": 0.0, "loss": 0.0233, "sec": 349.6}
+{"iter": 2200, "dice": 0.0387, "bce": 0.0407, "ce": 0.0001, "loss": 0.0818, "sec": 368.6}
+{"iter": 2300, "dice": 0.0432, "bce": 0.0036, "ce": 0.0, "loss": 0.0478, "sec": 388.5}
+{"iter": 2400, "dice": 0.0401, "bce": 0.0019, "ce": 0.0, "loss": 0.0416, "sec": 405.9}
+{"iter": 2500, "dice": 0.0573, "bce": 0.0182, "ce": 0.0, "loss": 0.0731, "sec": 422.0}
+{"iter": 2600, "dice": 0.2366, "bce": 0.0009, "ce": 0.0001, "loss": 0.2521, "sec": 438.8}
+{"iter": 2700, "dice": 0.1065, "bce": 0.0091, "ce": 0.0, "loss": 0.1178, "sec": 455.2}
+{"iter": 2800, "dice": 0.0431, "bce": 0.003, "ce": 0.0, "loss": 0.0467, "sec": 471.9}
+{"iter": 2900, "dice": 0.03, "bce": 0.004, "ce": 0.0, "loss": 0.0339, "sec": 488.2}
+{"iter": 3000, "dice": 0.024, "bce": 0.013, "ce": 0.0, "loss": 0.0378, "sec": 505.0}
+[result] pothole road_base s1: IoU 37.06 Dice 54.08 BF 37.67 params 13.874M tau 0.5 (8.4 min)

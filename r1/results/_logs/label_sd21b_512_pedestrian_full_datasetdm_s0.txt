@@ -1,0 +1,40 @@
+
+===== 2026-12-16 20:16:32 start label_sd21b_512_pedestrian_full_datasetdm_s0 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.label', '--set', 'sd21b_512/pedestrian/full', '--dec', 'datasetdm_s0']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  7.24it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  60%|██████    | 225/372 [00:00<00:00, 2236.16it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2339.09it/s]
+
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  2.60it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  3.29it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  7.84it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.90it/s]
+[label] {'set': 'sd21b_512/pedestrian/full', 'dec': 'datasetdm_s0', 'n': 300, 'tau': 0.5, 'fg_mean': 0.0005020777384440104, 'fg_median': 0.0, 'empty_rate': 0.7466666666666667, 'sec': 25.4}
+
+===== 2026-12-17 14:14:38 start label_sd21b_512_pedestrian_full_datasetdm_s0 rev=3 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.label', '--set', 'sd21b_512/pedestrian/full', '--dec', 'datasetdm_s0']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.47it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:01<00:01,  2.89it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  37%|███▋      | 136/372 [00:00<00:00, 1348.77it/s][A
+
+Loading weights:  73%|███████▎  | 271/372 [00:00<00:00, 1153.48it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1262.04it/s]
+
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  2.43it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.15it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.60it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.13it/s]
+[label] decoder checkpoint changed; removed 300 stale masks
+[label] {'set': 'sd21b_512/pedestrian/full', 'dec': 'datasetdm_s0', 'n': 300, 'tau': 0.5, 'fg_mean': 0.0006200027465820313, 'fg_median': 0.0, 'empty_rate': 0.63, 'sec': 29.7}

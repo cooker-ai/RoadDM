@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\caption{\rev{Cost per generated image--mask pair on one NVIDIA RTX~4090 (48\,GB; FP16, batch 1, 60 steps; mean of 10 timed runs after 3 warm-up runs). The tap is the extra U-Net pass of Section~\ref{sec:train}; pairs per GPU-hour $=3600/(\text{sampling}+\text{tap}+\text{decoder})$.}}
+\label{tab:compute}
+\singlespacing
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\revbox{%
+\adjustbox{max width=\linewidth}{%
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+\multirow{2}{*}{Res.} & \multirow{2}{*}{Backbone} & Params & Sampling & Tap & Decoder & Peak mem. & Pairs per \\
+ & & (M) & (s) & (ms) & (ms) & (GB) & GPU-h \\
+\midrule
+$512^2$ & SD 2.1-base (routed) & 1,290.0 & 3.10 & 76 & 36 & 3.02 & 1,122 \\
+$512^2$ & SDXL 1.0 & 3,468.8 & 5.82 & 146 & 41 & 7.33 & 599 \\
+$768^2$ & SD 2.1 (routed) & 1,290.0 & 4.70 & 80 & 54 & 3.90 & 744 \\
+$768^2$ & SDXL 1.0 & 3,468.8 & 6.20 & 175 & 62 & 8.05 & 560 \\
+$1024^2$ & SD 2.1 & 1,290.0 & 6.03 & 111 & 70 & 4.95 & 579 \\
+$1024^2$ & SDXL 1.0 (routed) & 3,468.8 & 8.15 & 190 & 66 & 9.11 & 428 \\
+\bottomrule
+\end{tabular}}}
+\end{table}

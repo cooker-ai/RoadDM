@@ -1,0 +1,59 @@
+
+===== 2026-12-16 14:40:01 start dl_sd21v rev=0 gpu=None cmd=['python3', '<work>/code/setup/fetch.py', '<work>/code/setup/manifest_models.json', '<work>', '--only', 'sd2-community/stable-diffusion-2-1:']
+14:40:01 rate limit 2.80 MB/s, 57 items
+14:40:01 [get] sd2-community/stable-diffusion-2-1:feature_extractor/preprocessor_config.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/feature_extractor/preprocessor_config.json (try 1)
+14:40:02 [ok] sd2-community/stable-diffusion-2-1:feature_extractor/preprocessor_config.json 0.0 MB
+14:40:02 [get] sd2-community/stable-diffusion-2-1:model_index.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/model_index.json (try 1)
+14:40:04 [ok] sd2-community/stable-diffusion-2-1:model_index.json 0.0 MB
+14:40:04 [get] sd2-community/stable-diffusion-2-1:scheduler/scheduler_config.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/scheduler/scheduler_config.json (try 1)
+14:40:05 [ok] sd2-community/stable-diffusion-2-1:scheduler/scheduler_config.json 0.0 MB
+14:40:05 [get] sd2-community/stable-diffusion-2-1:text_encoder/config.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/text_encoder/config.json (try 1)
+14:40:06 [ok] sd2-community/stable-diffusion-2-1:text_encoder/config.json 0.0 MB
+14:40:06 [get] sd2-community/stable-diffusion-2-1:text_encoder/model.fp16.safetensors <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/text_encoder/model.fp16.safetensors (try 1)
+14:40:38   model.fp16.safetensors.part: 84.1 MB 12.4% @ 2.80 MB/s
+14:41:08   model.fp16.safetensors.part: 168.3 MB 24.7% @ 2.80 MB/s
+14:41:38   model.fp16.safetensors.part: 247.2 MB 36.3% @ 2.74 MB/s
+14:42:08   model.fp16.safetensors.part: 331.4 MB 48.7% @ 2.76 MB/s
+14:42:38   model.fp16.safetensors.part: 415.5 MB 61.0% @ 2.76 MB/s
+14:43:08   model.fp16.safetensors.part: 499.6 MB 73.4% @ 2.77 MB/s
+14:43:38   model.fp16.safetensors.part: 583.8 MB 85.7% @ 2.77 MB/s
+14:44:08   model.fp16.safetensors.part: 667.9 MB 98.1% @ 2.78 MB/s
+14:44:17 [ok] sd2-community/stable-diffusion-2-1:text_encoder/model.fp16.safetensors 680.8 MB
+14:44:17 [get] sd2-community/stable-diffusion-2-1:tokenizer/merges.txt <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/merges.txt (try 1)
+14:44:19 [ok] sd2-community/stable-diffusion-2-1:tokenizer/merges.txt 0.5 MB
+14:44:19 [get] sd2-community/stable-diffusion-2-1:tokenizer/special_tokens_map.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/special_tokens_map.json (try 1)
+14:44:20 [ok] sd2-community/stable-diffusion-2-1:tokenizer/special_tokens_map.json 0.0 MB
+14:44:20 [get] sd2-community/stable-diffusion-2-1:tokenizer/tokenizer_config.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/tokenizer_config.json (try 1)
+14:44:21 [ok] sd2-community/stable-diffusion-2-1:tokenizer/tokenizer_config.json 0.0 MB
+14:44:21 [get] sd2-community/stable-diffusion-2-1:tokenizer/vocab.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/tokenizer/vocab.json (try 1)
+14:44:23 [ok] sd2-community/stable-diffusion-2-1:tokenizer/vocab.json 1.1 MB
+14:44:23 [get] sd2-community/stable-diffusion-2-1:unet/config.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/unet/config.json (try 1)
+14:44:25 [ok] sd2-community/stable-diffusion-2-1:unet/config.json 0.0 MB
+14:44:25 [get] sd2-community/stable-diffusion-2-1:unet/diffusion_pytorch_model.fp16.safetensors <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/unet/diffusion_pytorch_model.fp16.safetensors (try 1)
+14:44:57   diffusion_pytorch_model.fp16.safetensors.part: 84.1 MB 4.9% @ 2.80 MB/s
+14:45:27   diffusion_pytorch_model.fp16.safetensors.part: 168.3 MB 9.7% @ 2.80 MB/s
+14:45:57   diffusion_pytorch_model.fp16.safetensors.part: 252.4 MB 14.6% @ 2.80 MB/s
+14:46:27   diffusion_pytorch_model.fp16.safetensors.part: 336.6 MB 19.4% @ 2.80 MB/s
+14:46:57   diffusion_pytorch_model.fp16.safetensors.part: 420.7 MB 24.3% @ 2.80 MB/s
+14:47:27   diffusion_pytorch_model.fp16.safetensors.part: 504.9 MB 29.2% @ 2.80 MB/s
+14:47:57   diffusion_pytorch_model.fp16.safetensors.part: 589.0 MB 34.0% @ 2.80 MB/s
+14:48:27   diffusion_pytorch_model.fp16.safetensors.part: 673.2 MB 38.9% @ 2.80 MB/s
+14:48:57   diffusion_pytorch_model.fp16.safetensors.part: 757.3 MB 43.7% @ 2.80 MB/s
+14:49:27   diffusion_pytorch_model.fp16.safetensors.part: 841.5 MB 48.6% @ 2.80 MB/s
+14:49:57   diffusion_pytorch_model.fp16.safetensors.part: 925.6 MB 53.4% @ 2.80 MB/s
+14:50:27   diffusion_pytorch_model.fp16.safetensors.part: 1009.8 MB 58.3% @ 2.80 MB/s
+14:50:57   diffusion_pytorch_model.fp16.safetensors.part: 1093.7 MB 63.1% @ 2.80 MB/s
+14:51:27   diffusion_pytorch_model.fp16.safetensors.part: 1177.8 MB 68.0% @ 2.80 MB/s
+14:51:57   diffusion_pytorch_model.fp16.safetensors.part: 1262.0 MB 72.9% @ 2.80 MB/s
+14:52:27   diffusion_pytorch_model.fp16.safetensors.part: 1346.1 MB 77.7% @ 2.80 MB/s
+14:52:57   diffusion_pytorch_model.fp16.safetensors.part: 1430.3 MB 82.6% @ 2.80 MB/s
+14:53:27   diffusion_pytorch_model.fp16.safetensors.part: 1514.4 MB 87.4% @ 2.80 MB/s
+14:53:58   diffusion_pytorch_model.fp16.safetensors.part: 1598.6 MB 92.3% @ 2.80 MB/s
+14:54:28   diffusion_pytorch_model.fp16.safetensors.part: 1682.7 MB 97.2% @ 2.80 MB/s
+14:54:55 [ok] sd2-community/stable-diffusion-2-1:unet/diffusion_pytorch_model.fp16.safetensors 1731.9 MB
+14:54:55 [get] sd2-community/stable-diffusion-2-1:vae/config.json <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/vae/config.json (try 1)
+14:54:56 [ok] sd2-community/stable-diffusion-2-1:vae/config.json 0.0 MB
+14:54:56 [get] sd2-community/stable-diffusion-2-1:vae/diffusion_pytorch_model.fp16.safetensors <- https://huggingface.co/sd2-community/stable-diffusion-2-1/resolve/main/vae/diffusion_pytorch_model.fp16.safetensors (try 1)
+14:55:28   diffusion_pytorch_model.fp16.safetensors.part: 84.1 MB 50.3% @ 2.80 MB/s
+14:55:58 [ok] sd2-community/stable-diffusion-2-1:vae/diffusion_pytorch_model.fp16.safetensors 167.3 MB
+14:55:58 ALL OK

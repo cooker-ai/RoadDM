@@ -1,0 +1,25 @@
+
+===== 2026-12-17 17:10:18 start ds_pedestrian_S512_diffumask_s0 rev=5 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.downstream', '--cat', 'pedestrian', '--name', 'S512_diffumask', '--seed', '0', '--syn', 'sd21b_512/pedestrian/full:diffumask_s0:300']
+[downstream] training items: 300 (real 0, generated {'sd21b_512/pedestrian/full:diffumask_s0:300': 300}, subsample 0)
+[downstream] evaluation on test: 200 images
+[seg] ImageNet encoder weights: 180/216 tensors loaded
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:87: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  torch.from_numpy(np.ascontiguousarray(m))[None].float()
+<work>/code/rdm/downstream.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+{"iter": 200, "loss": 1.5042, "sec": 59.5}
+{"iter": 400, "loss": 1.1192, "sec": 117.7}
+{"iter": 600, "loss": 1.0021, "sec": 177.8}
+{"iter": 800, "loss": 0.9247, "sec": 233.3}
+{"iter": 1000, "loss": 0.856, "sec": 277.0}
+{"iter": 1200, "loss": 0.7958, "sec": 323.5}
+{"iter": 1400, "loss": 0.747, "sec": 370.4}
+{"iter": 1600, "loss": 0.7046, "sec": 419.6}
+{"iter": 1800, "loss": 0.6811, "sec": 477.4}
+{"iter": 2000, "loss": 0.6714, "sec": 542.9}
+[downstream] pedestrian S512_diffumask s0: PA 99.59 F1 1.03 AP 0.40 IoU 0.52

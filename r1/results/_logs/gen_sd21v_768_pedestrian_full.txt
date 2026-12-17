@@ -1,0 +1,40 @@
+
+===== 2026-12-17 10:04:02 start gen_sd21v_768_pedestrian_full rev=3 gpu=1 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.generate', '--bb', 'sd21v', '--res', '768', '--cat', 'pedestrian', '--pvar', 'full', '--n', '300']
+[gen] sd21v_768/pedestrian/full: 0 done, 300 to go, 40 prompts
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  31%|███       | 115/372 [00:00<00:00, 1148.24it/s][A
+
+Loading weights:  62%|██████▏   | 230/372 [00:00<00:00, 1109.75it/s][A
+
+Loading weights:  92%|█████████▏| 342/372 [00:00<00:00, 1083.40it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1123.71it/s]
+
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:04,  1.22it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:01<00:01,  2.17it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:01<00:00,  3.17it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  3.95it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  2.66it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.10it/s]
+[gen] sd21v_768/pedestrian/full: domain adapter merged (128 layers, x1.0)
+[gen] sd21v_768/pedestrian/full 1/300 4.54s/img
+[gen] sd21v_768/pedestrian/full 21/300 3.86s/img
+[gen] sd21v_768/pedestrian/full 41/300 3.87s/img
+[gen] sd21v_768/pedestrian/full 61/300 3.84s/img
+[gen] sd21v_768/pedestrian/full 81/300 3.76s/img
+[gen] sd21v_768/pedestrian/full 101/300 3.73s/img
+[gen] sd21v_768/pedestrian/full 121/300 3.71s/img
+[gen] sd21v_768/pedestrian/full 141/300 3.69s/img
+[gen] sd21v_768/pedestrian/full 161/300 3.68s/img
+[gen] sd21v_768/pedestrian/full 181/300 3.67s/img
+[gen] sd21v_768/pedestrian/full 201/300 3.66s/img
+[gen] sd21v_768/pedestrian/full 221/300 3.66s/img
+[gen] sd21v_768/pedestrian/full 241/300 3.65s/img
+[gen] sd21v_768/pedestrian/full 261/300 3.65s/img
+[gen] sd21v_768/pedestrian/full 281/300 3.66s/img
+[gen] done sd21v_768/pedestrian/full: {'set': 'sd21v_768/pedestrian/full', 'bb': 'sd21v', 'res': 768, 'cat': 'pedestrian', 'pvar': 'full', 'n': 300, 'steps': 60, 'adapter': '9fec48a2622e393c1e8a6af29259c301271a9175', 'adapter_mult': 1.0, 'sec_per_img_mean': 3.6653038279322168, 'sec_per_img_sd': 0.18085590980584776, 'peak_gb': 3.767103672027588, 'device': 'NVIDIA GeForce RTX 4090'}

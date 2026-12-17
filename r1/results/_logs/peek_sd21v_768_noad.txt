@@ -1,0 +1,4 @@
+
+===== 2026-12-17 12:26:58 start peek_sd21v_768_noad rev=2 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.peek', 'sd21v_768/thrown/full_noad', 'sd21v_768/pedestrian/full_noad']
+[peek] <work>/results_wt/results/peek/sd21v_768__thrown__full_noad.jpg
+[peek] <work>/results_wt/results/peek/sd21v_768__pedestrian__full_noad.jpg

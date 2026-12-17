@@ -1,0 +1,24 @@
+
+===== 2026-12-16 18:57:29 start cache_sd21b_512_pedestrian rev=1 gpu=3 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.cache', '--bb', 'sd21b', '--res', '512', '--cats', 'pedestrian']
+<work>/env/py/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:01,  3.15it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  47%|████▋     | 173/372 [00:00<00:00, 1684.26it/s][A
+
+Loading weights:  95%|█████████▌| 354/372 [00:00<00:00, 1750.20it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1782.15it/s]
+
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  3.81it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.38it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.72it/s]
+[cache] sd21b@512 pedestrian: 4/500 0.48s/img
+[cache] sd21b@512 pedestrian: 104/500 0.21s/img
+[cache] sd21b@512 pedestrian: 204/500 0.20s/img
+[cache] sd21b@512 pedestrian: 304/500 0.20s/img
+[cache] sd21b@512 pedestrian: 404/500 0.20s/img
+[cache] done <work>/cache/sd21b_512_t1/pedestrian {'backbone': 'sd21b', 'res': 512, 't_tap': 1, 'prompt': 'a highway surveillance camera photo of a pedestrian on the highway', 'n': 500, 'in_ch': [1280, 1280, 640, 320], 'strides': [32, 16, 8, 8], 'text_dim': 1024, 'sec_per_img': 0.19581157112121583, 'z0': True}

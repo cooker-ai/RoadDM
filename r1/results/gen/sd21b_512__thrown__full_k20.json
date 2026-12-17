@@ -1,0 +1,15 @@
+{
+ "set": "sd21b_512/thrown/full_k20",
+ "bb": "sd21b",
+ "res": 512,
+ "cat": "thrown",
+ "pvar": "full",
+ "n": 150,
+ "steps": 20,
+ "adapter": "17898be8702fbfd4619dde4111fee47b38c94c58",
+ "adapter_mult": 1.0,
+ "sec_per_img_mean": 1.0794527933404252,
+ "sec_per_img_sd": 0.0580792775671566,
+ "peak_gb": 3.024801731109619,
+ "device": "NVIDIA GeForce RTX 4090"
+}

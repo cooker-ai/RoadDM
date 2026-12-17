@@ -1,0 +1,4 @@
+
+===== 2026-12-17 11:46:14 start peek_sdxl_1024 rev=2 gpu=None cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.peek', 'sdxl_1024/thrown/full', 'sdxl_1024/pedestrian/full']
+[peek] <work>/results_wt/results/peek/sdxl_1024__thrown__full.jpg
+[peek] <work>/results_wt/results/peek/sdxl_1024__pedestrian__full.jpg

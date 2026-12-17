@@ -1,0 +1,80 @@
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  1.93it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  7.27it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  70%|███████   | 262/372 [00:00<00:00, 2596.44it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 2508.03it/s]
+
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  6.56it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.95it/s]
+[probe] sd21b 512 thrown A
+[probe] sd21b 512 thrown B
+[probe] sd21b 512 thrown C
+[probe] sd21b 512 pedestrian A
+[probe] sd21b 512 pedestrian B
+[probe] sd21b 512 pedestrian C
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:01,  3.58it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  9.84it/s]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:  47%|████▋     | 176/372 [00:00<00:00, 1726.35it/s][A
+
+Loading weights:  94%|█████████▍| 349/372 [00:00<00:00, 1719.61it/s][A
+Loading weights: 100%|██████████| 372/372 [00:00<00:00, 1754.25it/s]
+
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  8.04it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  7.82it/s]
+[probe] sd21v 768 thrown A
+[probe] sd21v 768 thrown B
+[probe] sd21v 768 thrown C
+[probe] sd21v 768 pedestrian A
+[probe] sd21v 768 pedestrian B
+[probe] sd21v 768 pedestrian C
+[probe] sd21v 1024 thrown A
+[probe] sd21v 1024 thrown B
+[probe] sd21v 1024 thrown C
+[probe] sd21v 1024 pedestrian A
+[probe] sd21v 1024 pedestrian B
+[probe] sd21v 1024 pedestrian C
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:01,  2.88it/s]
+
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+
+Loading weights:  48%|████▊     | 249/517 [00:00<00:00, 2446.70it/s][A
+
+Loading weights:  96%|█████████▌| 494/517 [00:00<00:00, 2331.21it/s][A
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 2381.87it/s]
+
+Loading pipeline components...:  86%|████████▌ | 6/7 [00:01<00:00,  4.68it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 2267.00it/s]
+
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  5.01it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.64it/s]
+[probe] sdxl 512 thrown A
+[probe] sdxl 512 thrown B
+[probe] sdxl 512 thrown C
+[probe] sdxl 512 pedestrian A
+[probe] sdxl 512 pedestrian B
+[probe] sdxl 512 pedestrian C
+[probe] sdxl 768 thrown A
+[probe] sdxl 768 thrown B
+[probe] sdxl 768 thrown C
+[probe] sdxl 768 pedestrian A
+[probe] sdxl 768 pedestrian B
+[probe] sdxl 768 pedestrian C
+[probe] sdxl 1024 thrown A
+[probe] sdxl 1024 thrown B
+[probe] sdxl 1024 thrown C
+[probe] sdxl 1024 pedestrian A
+[probe] sdxl 1024 pedestrian B
+[probe] sdxl 1024 pedestrian C

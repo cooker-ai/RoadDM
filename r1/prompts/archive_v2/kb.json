@@ -1,0 +1,40 @@
+{
+ "sources": {
+  "LTPP": "Miller J.S., Bellinger W.Y. Distress Identification Manual for the Long-Term Pavement Performance Program, FHWA-HRT-13-092, 2014",
+  "AAA": "Tefft B.C. The Prevalence of Motor Vehicle Crashes Involving Road Debris, United States, 2011-2014. AAA Foundation for Traffic Safety, 2016",
+  "LAF": "Pinggera P. et al. Lost and Found: detecting small road hazards for self-driving vehicles. IROS 2016",
+  "PASSOS": "Passos B.T. et al. Cracks and potholes in road images. Mendeley Data, 2020",
+  "CS9K": "Kulkarni S. et al. CrackSeg9k: a collection and benchmark for crack segmentation datasets and frameworks. ECCV Workshops 2022",
+  "PRACTICE": "pavement and highway imaging practice described in the cited datasets"
+ },
+ "crack": [
+  ["Fatigue or alligator cracking is a series of interconnected cracks forming many-sided, sharp-angled pieces, usually smaller than 0.3 m, mostly in the wheel path.", "LTPP"],
+  ["Longitudinal cracks run predominantly parallel to the pavement centreline, inside or outside the wheel path.", "LTPP"],
+  ["Transverse cracks run predominantly perpendicular to the pavement centreline and often come from low-temperature shrinkage of the asphalt.", "LTPP"],
+  ["Block cracking divides the pavement into approximately rectangular pieces of 0.1 to 10 square metres.", "LTPP"],
+  ["Crack severity is graded by mean width: low up to 6 mm, moderate 6 to 19 mm, high above 19 mm with spalled edges and secondary cracks.", "LTPP"],
+  ["Edge cracks are crescent-shaped or continuous cracks that meet the pavement edge within 0.6 m of it.", "LTPP"],
+  ["Sealed cracks appear as dark strips of sealant following the crack path.", "LTPP"],
+  ["Crack inspection images are usually top-down close-ups of the road surface taken from inspection vehicles, showing thin dark crack lines on grey asphalt or concrete texture under even lighting.", "CS9K"],
+  ["Thin cracks are only a few pixels wide, branch irregularly and have low contrast against the surrounding aggregate texture.", "CS9K"]
+ ],
+ "pothole": [
+  ["Potholes are bowl-shaped holes of various sizes in the pavement surface with a minimum plan dimension of about 150 mm.", "LTPP"],
+  ["Pothole severity is graded by depth: low below 25 mm, moderate 25 to 50 mm, high deeper than 50 mm.", "LTPP"],
+  ["Potholes often develop from fatigue cracking when pieces of the cracked surface are dislodged by traffic and water.", "LTPP"],
+  ["Pothole edges are broken and ragged, with loose aggregate around and inside the hole and the darker base layer exposed at the bottom.", "LTPP"],
+  ["After rain potholes fill with water and appear as dark or reflective irregular patches on the asphalt.", "PRACTICE"],
+  ["Road images for pothole detection are often recorded by a camera mounted on a vehicle looking ahead along the lane, so potholes appear foreshortened in perspective near lane markings.", "PASSOS"],
+  ["Patched potholes look like darker, smoother rectangular asphalt patches and differ from open potholes.", "LTPP"]
+ ],
+ "obstacle": [
+  ["Road debris includes vehicle parts that fall off (tyre treads, mufflers, bumpers), unsecured cargo (boxes, furniture, ladders, wood) and natural objects such as rocks and branches.", "AAA"],
+  ["Lost cargo such as cardboard boxes, plastic crates, wooden pallets and tyres often lies in the travel lane and forces drivers to swerve.", "AAA"],
+  ["Small road hazards can be only a few decimetres high and appear small in images taken from a vehicle-mounted camera 10 to 50 m away.", "LAF"],
+  ["Objects lying on the road cast short shadows on the asphalt, occlude lane markings and usually contrast in colour with the grey road surface.", "LAF"],
+  ["Thrown objects on expressways are observed by roadside surveillance cameras mounted on poles or gantries, which view the lanes from an elevated oblique angle.", "PRACTICE"]
+ ],
+ "generic": [
+  ["Highway scenes show multi-lane asphalt carriageways with white or yellow lane markings, guardrails and traffic, mostly in daylight.", "PRACTICE"]
+ ]
+}

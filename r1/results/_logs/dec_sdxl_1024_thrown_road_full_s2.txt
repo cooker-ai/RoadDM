@@ -1,0 +1,37 @@
+
+===== 2026-12-17 15:31:47 start dec_sdxl_1024_thrown_road_full_s2 rev=1 gpu=0 cmd=['<work>/env/py/bin/python3.12', '-m', 'rdm.train_decoder', '--bb', 'sdxl', '--res', '1024', '--cat', 'thrown', '--dec', 'road_full', '--seed', '2', '--p4', 'vae']
+<work>/code/rdm/train_decoder.py:166: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  run.append(float(loss))
+{"iter": 1, "dice": 0.9983, "bce": 13.3825, "ce": 0.6263, "loss": 15.3679, "sec": 5.4}
+{"iter": 100, "dice": 0.2481, "bce": 0.0018, "ce": 0.0027, "loss": 0.2471, "sec": 66.9}
+{"iter": 200, "dice": 0.1682, "bce": 0.006, "ce": 0.0003, "loss": 0.1643, "sec": 127.2}
+{"iter": 300, "dice": 0.4236, "bce": 0.0226, "ce": 0.0003, "loss": 0.4363, "sec": 183.3}
+{"iter": 400, "dice": 0.0719, "bce": 0.001, "ce": 0.0001, "loss": 0.0691, "sec": 237.7}
+{"iter": 500, "dice": 0.0438, "bce": 0.0005, "ce": 0.0, "loss": 0.0479, "sec": 285.5}
+{"iter": 600, "dice": 0.0972, "bce": 0.0025, "ce": 0.0001, "loss": 0.1066, "sec": 316.0}
+{"iter": 700, "dice": 0.0129, "bce": 0.0003, "ce": 0.0, "loss": 0.0134, "sec": 345.9}
+{"iter": 800, "dice": 0.0533, "bce": 0.0015, "ce": 0.0001, "loss": 0.0543, "sec": 374.9}
+{"iter": 900, "dice": 0.0817, "bce": 0.0023, "ce": 0.0, "loss": 0.0844, "sec": 404.8}
+{"iter": 1000, "dice": 0.0222, "bce": 0.0002, "ce": 0.0, "loss": 0.0259, "sec": 448.2}
+{"iter": 1100, "dice": 0.0124, "bce": 0.0004, "ce": 0.0, "loss": 0.013, "sec": 487.2}
+{"iter": 1200, "dice": 0.013, "bce": 0.0003, "ce": 0.0, "loss": 0.0122, "sec": 519.2}
+{"iter": 1300, "dice": 0.0438, "bce": 0.0007, "ce": 0.0, "loss": 0.0477, "sec": 547.2}
+{"iter": 1400, "dice": 0.0327, "bce": 0.0003, "ce": 0.0, "loss": 0.0391, "sec": 574.4}
+{"iter": 1500, "dice": 0.0298, "bce": 0.0005, "ce": 0.0, "loss": 0.03, "sec": 601.4}
+{"iter": 1600, "dice": 0.0316, "bce": 0.0039, "ce": 0.0, "loss": 0.0351, "sec": 629.1}
+{"iter": 1700, "dice": 0.0059, "bce": 0.0004, "ce": 0.0, "loss": 0.0069, "sec": 659.3}
+{"iter": 1800, "dice": 0.009, "bce": 0.0002, "ce": 0.0, "loss": 0.0091, "sec": 688.1}
+{"iter": 1900, "dice": 0.0156, "bce": 0.0005, "ce": 0.0, "loss": 0.017, "sec": 725.3}
+{"iter": 2000, "dice": 0.0127, "bce": 0.0004, "ce": 0.0, "loss": 0.0144, "sec": 760.6}
+{"iter": 2100, "dice": 0.0073, "bce": 0.0015, "ce": 0.0, "loss": 0.0088, "sec": 793.8}
+{"iter": 2200, "dice": 0.0052, "bce": 0.0004, "ce": 0.0, "loss": 0.0057, "sec": 827.6}
+{"iter": 2300, "dice": 0.0097, "bce": 0.0002, "ce": 0.0, "loss": 0.0097, "sec": 869.7}
+{"iter": 2400, "dice": 0.0197, "bce": 0.0009, "ce": 0.0, "loss": 0.0206, "sec": 912.0}
+{"iter": 2500, "dice": 0.0068, "bce": 0.0002, "ce": 0.0, "loss": 0.0073, "sec": 954.0}
+{"iter": 2600, "dice": 0.0083, "bce": 0.0002, "ce": 0.0, "loss": 0.0083, "sec": 996.5}
+{"iter": 2700, "dice": 0.0039, "bce": 0.0002, "ce": 0.0, "loss": 0.0045, "sec": 1038.2}
+{"iter": 2800, "dice": 0.0039, "bce": 0.0002, "ce": 0.0, "loss": 0.0043, "sec": 1080.3}
+{"iter": 2900, "dice": 0.0066, "bce": 0.0003, "ce": 0.0, "loss": 0.0071, "sec": 1122.6}
+{"iter": 3000, "dice": 0.0316, "bce": 0.0012, "ce": 0.0, "loss": 0.0335, "sec": 1164.7}
+[result] thrown road_full s2: IoU 52.90 Dice 69.20 BF 69.65 params 14.993M tau 0.5 (19.4 min)
