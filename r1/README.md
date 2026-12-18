@@ -1,7 +1,7 @@
 # RoadDM - code and results of the first revision (PR-D-26-13777)
 
 This folder contains the exact code, prompts, job plan, per-run results, and table/figure scripts behind every
-number of the controlled evaluation of the revised manuscript (Section 5.6: Tables 9-12 and Figure 6). All quantitative results use public data recorded by highway surveillance
+number of the controlled evaluation of the revised manuscript (Section 5.6: Tables 9 and 10, Figures 6 and 12). All quantitative results use public data recorded by highway surveillance
 cameras: thrown objects in RAOD (CCTV of an intelligent transportation system) and pedestrians in TUMTraf-Accid3nD
 (cameras on two gantry bridges of the A9 motorway).
 
@@ -29,6 +29,7 @@ Reproduce (one GPU with >=24 GB):
     python -m rdm.run_plan                       # runs jobs/jobs.json in dependency order (resumable)
     python -m rdm.aggregate $RDM_WORK/results aggregated prompts
     python tools/make_figures.py $RDM_WORK/results aggregated figures   # fig6.pdf = Figure 6; figS_*.pdf = extra views
+    python tools/make_fig12.py results aggregated/facts.json figures/fig12.pdf   # Figure 12 from the released results
 
 `python -m rdm.run_plan --only '^dec_sd21b_512_thrown_road_full_s0$'` runs a single job with its dependencies.
 The domain adapters are not redistributed because they are fitted on frames of the two datasets; `rdm.adapt` re-fits
